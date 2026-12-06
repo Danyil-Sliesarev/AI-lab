@@ -1,0 +1,1847 @@
+[
+  {
+    "scenario": "normal",
+    "config": {},
+    "status": "done",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.020343300013337284,
+      "total": 0.05275889998301864
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 6,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "d24092df9bd445149c9091e15522a220",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 1,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.020343300013337284,
+            "total": 0.05275889998301864
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:08.216277+00:00",
+          "updated_at": "2026-12-06T15:25:08.269571+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "attempt_timeout",
+    "config": {
+      "LLM_TIMEOUT": ".045",
+      "MOCK_FIRST_DELAY_MS": "130"
+    },
+    "status": "failed",
+    "attempts": 2,
+    "elapsed": {
+      "total": 0.13711819995660335
+    },
+    "error": {
+      "kind": "attempt_timeout",
+      "message": "Перевищено час спроби."
+    },
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "status",
+        "data": {
+          "retry_in": 0.034,
+          "kind": "attempt_timeout"
+        }
+      },
+      {
+        "id": 5,
+        "event": "status",
+        "data": {
+          "attempt": 2,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 6,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 7,
+        "event": "error",
+        "data": {
+          "kind": "attempt_timeout",
+          "message": "Перевищено час спроби."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "idle_timeout",
+    "config": {
+      "LLM_IDLE_TIMEOUT": ".04",
+      "MOCK_FIRST_DELAY_MS": "130"
+    },
+    "status": "failed",
+    "attempts": 2,
+    "elapsed": {
+      "total": 0.12370480003301054
+    },
+    "error": {
+      "kind": "idle_timeout",
+      "message": "Довго немає фрагментів потоку."
+    },
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "status",
+        "data": {
+          "retry_in": 0.026,
+          "kind": "idle_timeout"
+        }
+      },
+      {
+        "id": 5,
+        "event": "status",
+        "data": {
+          "attempt": 2,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 6,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 7,
+        "event": "error",
+        "data": {
+          "kind": "idle_timeout",
+          "message": "Довго немає фрагментів потоку."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "total_timeout",
+    "config": {
+      "LLM_TOTAL_TIMEOUT": ".04",
+      "MOCK_FIRST_DELAY_MS": "130"
+    },
+    "status": "failed",
+    "attempts": 1,
+    "elapsed": {
+      "total": 0.04169209999963641
+    },
+    "error": {
+      "kind": "total_timeout",
+      "message": "Вичерпано загальний час."
+    },
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "error",
+        "data": {
+          "kind": "total_timeout",
+          "message": "Вичерпано загальний час."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "transient_retry",
+    "config": {
+      "MOCK_FAIL_FIRST": "1"
+    },
+    "status": "done",
+    "attempts": 2,
+    "elapsed": {
+      "first_chunk": 0.07013519998872653,
+      "total": 0.10295780003070831
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "status",
+        "data": {
+          "retry_in": 0.029,
+          "kind": "unavailable"
+        }
+      },
+      {
+        "id": 5,
+        "event": "status",
+        "data": {
+          "attempt": 2,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 6,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 12,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 13,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 14,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 15,
+        "event": "done",
+        "data": {
+          "draft_id": "2b690d1107ac45af825042ac4d1a22ed",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 2,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.07013519998872653,
+            "total": 0.10295780003070831
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:09.175642+00:00",
+          "updated_at": "2026-12-06T15:25:09.278822+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "permanent_error",
+    "config": {
+      "MOCK_FAILURE_RATE": "1"
+    },
+    "status": "failed",
+    "attempts": 2,
+    "elapsed": {
+      "total": 0.06915249995654449
+    },
+    "error": {
+      "kind": "unavailable",
+      "message": "Змодельований збій."
+    },
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "status",
+        "data": {
+          "retry_in": 0.031,
+          "kind": "unavailable"
+        }
+      },
+      {
+        "id": 5,
+        "event": "status",
+        "data": {
+          "attempt": 2,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 6,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 7,
+        "event": "error",
+        "data": {
+          "kind": "unavailable",
+          "message": "Змодельований збій."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "fallback",
+    "config": {
+      "MOCK_FAILURE_RATE": "1",
+      "LLM_FALLBACK": "template"
+    },
+    "status": "done",
+    "attempts": 3,
+    "elapsed": {
+      "first_chunk": 0.1379999999771826,
+      "total": 0.14262639998923987
+    },
+    "error": null,
+    "provider": "template",
+    "fallback": true,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "status",
+        "data": {
+          "retry_in": 0.028,
+          "kind": "unavailable"
+        }
+      },
+      {
+        "id": 5,
+        "event": "status",
+        "data": {
+          "attempt": 2,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 6,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 7,
+        "event": "status",
+        "data": {
+          "retry_in": 0.053,
+          "kind": "unavailable"
+        }
+      },
+      {
+        "id": 8,
+        "event": "status",
+        "data": {
+          "attempt": 3,
+          "provider": "template",
+          "fallback": true
+        }
+      },
+      {
+        "id": 9,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "Звернення отримано. Оператор перевірить факти та",
+          "delta": "Звернення отримано. Оператор перевірить факти та"
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " уточнить наступний крок.",
+          "delta": " уточнить наступний крок."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "f1c177ad614b472384157ab5744fbb10",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Звернення отримано. Оператор перевірить факти та уточнить наступний крок.",
+          "attempts": 3,
+          "provider": "template",
+          "model": "template-v1",
+          "fallback": true,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 34,
+            "total_tokens": 422
+          },
+          "elapsed": {
+            "first_chunk": 0.1379999999771826,
+            "total": 0.14262639998923987
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:09.649741+00:00",
+          "updated_at": "2026-12-06T15:25:09.792704+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "no_retry_auth",
+    "config": {
+      "MOCK_FAILURE_RATE": "1",
+      "MOCK_FAILURE_KIND": "auth"
+    },
+    "status": "failed",
+    "attempts": 1,
+    "elapsed": {
+      "total": 0.018473699979949743
+    },
+    "error": {
+      "kind": "auth",
+      "message": "Змодельований збій."
+    },
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "error",
+        "data": {
+          "kind": "auth",
+          "message": "Змодельований збій."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "retry_after",
+    "config": {
+      "MOCK_FAIL_FIRST": "1",
+      "MOCK_FAILURE_KIND": "rate_limit",
+      "MOCK_RETRY_AFTER": ".12"
+    },
+    "status": "done",
+    "attempts": 2,
+    "elapsed": {
+      "first_chunk": 0.15754470002138987,
+      "total": 0.19366699998499826
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "status",
+        "data": {
+          "retry_in": 0.12,
+          "kind": "rate_limit"
+        }
+      },
+      {
+        "id": 5,
+        "event": "status",
+        "data": {
+          "attempt": 2,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 6,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 12,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 13,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 14,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 15,
+        "event": "done",
+        "data": {
+          "draft_id": "ad1e4d9e0fe14b7499fe2080bf17882b",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 2,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.15754470002138987,
+            "total": 0.19366699998499826
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:10.112857+00:00",
+          "updated_at": "2026-12-06T15:25:10.306794+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "mid_stream",
+    "config": {
+      "MOCK_FAILURE_RATE": "1",
+      "MOCK_FAILURE_KIND": "mid_stream"
+    },
+    "status": "failed",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.018468000052962452,
+      "total": 0.022605600010138005
+    },
+    "error": {
+      "kind": "unavailable",
+      "message": "Потік обірвався."
+    },
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "error",
+        "data": {
+          "kind": "unavailable",
+          "message": "Потік обірвався."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "retry_exceeds_budget",
+    "config": {
+      "MOCK_FAIL_FIRST": "1",
+      "MOCK_FAILURE_KIND": "rate_limit",
+      "MOCK_RETRY_AFTER": "3",
+      "LLM_TOTAL_TIMEOUT": ".2"
+    },
+    "status": "failed",
+    "attempts": 1,
+    "elapsed": {
+      "total": 0.018513399991206825
+    },
+    "error": {
+      "kind": "total_timeout",
+      "message": "Пауза повтору не вміщується в бюджет часу."
+    },
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "error",
+        "data": {
+          "kind": "total_timeout",
+          "message": "Пауза повтору не вміщується в бюджет часу."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "cancel_running",
+    "config": {},
+    "status": "cancelled",
+    "attempts": 1,
+    "elapsed": {},
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "cancelled",
+        "data": {
+          "status": "cancelled"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "burst",
+    "config": {},
+    "status": "done",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.01846510003088042,
+      "total": 0.04844830004731193
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 6,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "3f5d5d0fd26349c9a5891c600dd5c460",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 1,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.01846510003088042,
+            "total": 0.04844830004731193
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:10.800308+00:00",
+          "updated_at": "2026-12-06T15:25:10.848805+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "burst",
+    "config": {},
+    "status": "done",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.036734300025273114,
+      "total": 0.07025990000693128
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 6,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "e9602ce42bb94f7fa89a455a0e827702",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 1,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.036734300025273114,
+            "total": 0.07025990000693128
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:10.800543+00:00",
+          "updated_at": "2026-12-06T15:25:10.870868+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "burst",
+    "config": {},
+    "status": "done",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.06635460001416504,
+      "total": 0.09803059999831021
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 6,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "a1e9b777f6bc44269f81400740e9b7c4",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 1,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.06635460001416504,
+            "total": 0.09803059999831021
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:10.800727+00:00",
+          "updated_at": "2026-12-06T15:25:10.898818+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "burst",
+    "config": {},
+    "status": "done",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.08820050000213087,
+      "total": 0.1206238999729976
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 6,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "1a81e59296664511a87c20b891158774",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 1,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.08820050000213087,
+            "total": 0.1206238999729976
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:10.800904+00:00",
+          "updated_at": "2026-12-06T15:25:10.921561+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "burst",
+    "config": {},
+    "status": "done",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.11630930000683293,
+      "total": 0.15184080001199618
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 6,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "a2f328ab5c56428cbce321c4049d1c4f",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 1,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.11630930000683293,
+            "total": 0.15184080001199618
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:10.801087+00:00",
+          "updated_at": "2026-12-06T15:25:10.952980+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "cancel_done",
+    "config": {},
+    "status": "done",
+    "attempts": 1,
+    "elapsed": {
+      "first_chunk": 0.01846510003088042,
+      "total": 0.04844830004731193
+    },
+    "error": null,
+    "provider": "mock",
+    "fallback": false,
+    "events": [
+      {
+        "id": 1,
+        "event": "status",
+        "data": {
+          "status": "queued"
+        }
+      },
+      {
+        "id": 2,
+        "event": "status",
+        "data": {
+          "attempt": 1,
+          "provider": "mock",
+          "fallback": false
+        }
+      },
+      {
+        "id": 3,
+        "event": "status",
+        "data": {
+          "status": "running"
+        }
+      },
+      {
+        "id": 4,
+        "event": "delta",
+        "data": {
+          "text": "Добрий день, Ірино! Заявку на повернення робота-",
+          "delta": "Добрий день, Ірино! Заявку на повернення робота-"
+        }
+      },
+      {
+        "id": 5,
+        "event": "delta",
+        "data": {
+          "text": "пилососа «Сіріус R10» із замовлення 10412 оформл",
+          "delta": "пилососа «Сіріус R10» із замовлення 10412 оформл"
+        }
+      },
+      {
+        "id": 6,
+        "event": "delta",
+        "data": {
+          "text": "ено, її номер — R-5001. Будь ласка, привезіть пи",
+          "delta": "ено, її номер — R-5001. Будь ласка, привезіть пи"
+        }
+      },
+      {
+        "id": 7,
+        "event": "delta",
+        "data": {
+          "text": "лосос на наш склад за адресою вул. Промислова, 7",
+          "delta": "лосос на наш склад за адресою вул. Промислова, 7"
+        }
+      },
+      {
+        "id": 8,
+        "event": "delta",
+        "data": {
+          "text": " до 13 жовтня в повній комплектації та з докумен",
+          "delta": " до 13 жовтня в повній комплектації та з докумен"
+        }
+      },
+      {
+        "id": 9,
+        "event": "delta",
+        "data": {
+          "text": "том про оплату. Після перевірки товару кошти пов",
+          "delta": "том про оплату. Після перевірки товару кошти пов"
+        }
+      },
+      {
+        "id": 10,
+        "event": "delta",
+        "data": {
+          "text": "ернуться на вашу картку протягом 7 робочих днів.",
+          "delta": "ернуться на вашу картку протягом 7 робочих днів."
+        }
+      },
+      {
+        "id": 11,
+        "event": "delta",
+        "data": {
+          "text": " З повагою, служба підтримки «Сузірʼя».",
+          "delta": " З повагою, служба підтримки «Сузірʼя»."
+        }
+      },
+      {
+        "id": 12,
+        "event": "done",
+        "data": {
+          "draft_id": "3f5d5d0fd26349c9a5891c600dd5c460",
+          "request_id": "d01",
+          "status": "done",
+          "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+          "attempts": 1,
+          "provider": "mock",
+          "model": "mock-v1",
+          "fallback": false,
+          "error": null,
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 167,
+            "total_tokens": 555
+          },
+          "elapsed": {
+            "first_chunk": 0.01846510003088042,
+            "total": 0.04844830004731193
+          },
+          "warnings": [],
+          "created_at": "2026-12-06T15:25:10.800308+00:00",
+          "updated_at": "2026-12-06T15:25:10.848805+00:00",
+          "cached": false,
+          "cost_usd": null
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "rate_limit",
+    "retry_after": 60
+  }
+]
