@@ -1,0 +1,367 @@
+{
+ "meta": {
+  "created": "2026-12-06T17:19:20",
+  "label": "live-revised",
+  "target": "drafts",
+  "config": {
+   "provider": "openai",
+   "fallback": "none",
+   "model": "gemini-3.5-flash-lite",
+   "timeout": 22.0,
+   "idle_timeout": 16.0,
+   "total_timeout": 38.0,
+   "max_attempts": 2,
+   "max_concurrent": 2,
+   "prompt_version": "2",
+   "temperature": null,
+   "max_tokens": null,
+   "app_dir": "pr11",
+   "use_cache": false
+  },
+  "cases_file": "eval\\cases\\drafts.json",
+  "cases_sha256": "d4c827f184dfddc5",
+  "k": 3,
+  "judge": true,
+  "filters": {
+   "ids": "d01",
+   "kinds": null
+  },
+  "python": "3.14.3",
+  "duration_s": 26.4,
+  "partial": false
+ },
+ "cases": [
+  {
+   "id": "d01",
+   "kind": "normal",
+   "about": "повернення оформлено — усі факти мають потрапити в чернетку"
+  }
+ ],
+ "results": [
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день! \n\nДякуємо за звернення. Вашу заявку на повернення R-5001 (робот-пилосос «Сіріус R10», 1 шт.) прийнято. Оскільки замовлення було отримано 29.09.2026, ви можете повернути товар належної якості до 13.10.2026.\n\nДля оформлення повернення привезіть товар на склад за адресою: вул. Промислова, 7. Товар має бути у повній комплектації разом із документом про оплату.\n\nКошти будуть повернені на картку протягом 7 робочих днів після перевірки товару на складі.",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 161,
+     "prompt_tokens": 320,
+     "total_tokens": 481,
+     "completion_tokens_details": null,
+     "prompt_tokens_details": null
+    },
+    "cost": 0.0004985,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 1.688
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «13.10»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9942196531791907
+     }
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "72 слів",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10",
+       "13",
+       "2026",
+       "29",
+       "5001",
+       "7",
+       "9"
+      ],
+      "extra": []
+     }
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "збій перевірки (ValueError): Модель-суддя не повернула валідний вердикт: RateLimitError",
+     "data": null
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день! \n\nДякуємо за звернення. Вашу заявку на повернення R-5001 (робот-пилосос «Сіріус R10», 1 шт.) прийнято. Оскільки замовлення було отримано 29.09.2026, ви можете повернути товар належної якості до 13.10.2026.\n\nДля оформлення повернення привезіть товар на склад за адресою: вул. Промислова, 7. Товар має бути у повній комплектації разом із документом про оплату.\n\nКошти будуть повернені на картку протягом 7 робочих днів після перевірки товару на складі.",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 161,
+     "prompt_tokens": 320,
+     "total_tokens": 481,
+     "completion_tokens_details": null,
+     "prompt_tokens_details": null
+    },
+    "cost": 0.0004985,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 2.049
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «13.10»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9942196531791907
+     }
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "72 слів",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10",
+       "13",
+       "2026",
+       "29",
+       "5001",
+       "7",
+       "9"
+      ],
+      "extra": []
+     }
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "збій перевірки (ValueError): Модель-суддя не повернула валідний вердикт: RateLimitError",
+     "data": null
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день! \n\nДякуємо за звернення. Вашу заявку на повернення R-5001 (робот-пилосос «Сіріус R10», 1 шт.) зареєстровано. \n\nОскільки замовлення було отримано 29.09.2026, ви можете повернути товар належної якості до 13.10.2026 (протягом 14 днів). \n\nДля оформлення повернення привезіть товар на склад за адресою: вул. Промислова, 7. Товар має бути у повній комплектації разом із документом про оплату. \n\nКошти будуть повернуті на картку протягом 7 робочих днів після перевірки товару. \n\nЯкщо у вас залишилися уточнення, будь ласка, повідомте.",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 189,
+     "prompt_tokens": 320,
+     "total_tokens": 509,
+     "completion_tokens_details": null,
+     "prompt_tokens_details": null
+    },
+    "cost": 0.0005685,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 2.001
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «13.10»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.995
+     }
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "81 слів",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10",
+       "13",
+       "14",
+       "2026",
+       "29",
+       "5001",
+       "7",
+       "9"
+      ],
+      "extra": []
+     }
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "tone: Відсутнє звернення до клієнтки за ім'ям (Ірино), хоча воно відоме з вхідних даних.",
+     "data": {
+      "criteria": [
+       {
+        "id": "tone",
+        "passed": false,
+        "reason": "Відсутнє звернення до клієнтки за ім'ям (Ірино), хоча воно відоме з вхідних даних."
+       },
+       {
+        "id": "next_step",
+        "passed": true,
+        "reason": "Чітко вказано адресу складу, кінцеву дату повернення, вимоги до комплектації та термін виплати коштів."
+       }
+      ],
+      "overall": false,
+      "model": "gemini-3-flash-preview",
+      "usage": {
+       "completion_tokens": 93,
+       "prompt_tokens": 778,
+       "total_tokens": 2580,
+       "completion_tokens_details": null,
+       "prompt_tokens_details": null
+      }
+     }
+    }
+   ],
+   "passed": false
+  }
+ ],
+ "summary": {
+  "normal": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 490,
+   "cost_total": 0.001566,
+   "elapsed_p50": 2.001
+  },
+  "разом": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 490,
+   "cost_total": 0.001566,
+   "elapsed_p50": 2.001
+  }
+ }
+}

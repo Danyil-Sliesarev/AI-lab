@@ -76,7 +76,7 @@ def setup() -> dict:
     config["prompt_version"] = getattr(drafting, "PROMPT_VERSION", None)
     config["temperature"] = getattr(gateway, "TEMPERATURE", None)
     config["max_tokens"] = getattr(gateway, "MAX_TOKENS", None)
-    config["app_dir"] = str(APP_DIR)
+    config["app_dir"] = APP_DIR.name
     config["use_cache"] = USE_CACHE
     return config
 

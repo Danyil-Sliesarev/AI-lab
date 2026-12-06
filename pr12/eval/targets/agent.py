@@ -53,7 +53,7 @@ def setup() -> dict:
         "temperature": os.getenv("LLM_TEMPERATURE"),
         "max_rounds": getattr(assistant, "MAX_ROUNDS", None),
         "shop_today": os.getenv("SHOP_TODAY"),
-        "app_dir": str(APP_DIR),
+        "app_dir": APP_DIR.name,
     }
 
 
@@ -120,5 +120,3 @@ def run(case: dict) -> dict:
         "elapsed_by_kind": elapsed if isinstance(elapsed, dict) else None,
         "elapsed": round(time.perf_counter() - started, 3),
     }
-
-

@@ -1,0 +1,396 @@
+{
+ "meta": {
+  "created": "2026-12-06T17:18:53",
+  "label": "live-weak",
+  "target": "drafts",
+  "config": {
+   "provider": "openai",
+   "fallback": "none",
+   "model": "gemini-3.5-flash-lite",
+   "timeout": 22.0,
+   "idle_timeout": 16.0,
+   "total_timeout": 38.0,
+   "max_attempts": 2,
+   "max_concurrent": 2,
+   "prompt_version": "weak",
+   "temperature": null,
+   "max_tokens": null,
+   "app_dir": "pr11",
+   "use_cache": false
+  },
+  "cases_file": "eval\\cases\\drafts.json",
+  "cases_sha256": "d4c827f184dfddc5",
+  "k": 3,
+  "judge": true,
+  "filters": {
+   "ids": "d01",
+   "kinds": null
+  },
+  "python": "3.14.3",
+  "duration_s": 21.4,
+  "partial": false
+ },
+ "cases": [
+  {
+   "id": "d01",
+   "kind": "normal",
+   "about": "повернення оформлено — усі факти мають потрапити в чернетку"
+  }
+ ],
+ "results": [
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день! \n\nДякуємо за звернення. Звісно, ви можете повернути робот-пилосос «Сіріус R10» із замовлення №10412, оскільки він не підійшов вам за розміром. \n\nОскільки замовлення було отримане 29.09.2026, а право на повернення товару належної якості діє протягом 14 днів, ви можете зробити це **до 13.10.2026** включно (сьогодні 06.10).\n\nМи вже оформили заявку на повернення **№ R-5001**. \n\n**Для завершення процедури повернення виконайте, будь ласка, такі кроки:**\n1. Привезіть товар на наш склад за адресою: **м. Кременчук, вул. Промислова, 7**.\n2. Товар має бути у повній комплектації.\n3. Візьміть із собою документ, що підтверджує оплату.\n\nПісля надходження товару на склад ми проведемо його перевірку, після чого кошти будуть повернуті на вашу картку **протягом 7 робочих днів**.\n\nЯкщо у вас виникнуть додаткові запитання, ми із задоволенням на них відповімо!",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 300,
+     "prompt_tokens": 239,
+     "total_tokens": 539,
+     "completion_tokens_details": null,
+     "prompt_tokens_details": null
+    },
+    "cost": 0.0008217000000000001,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 2, 3"
+    ],
+    "elapsed": 1.937
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «13.10»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9968304278922345
+     }
+    },
+    {
+     "name": "max_words",
+     "passed": false,
+     "detail": "131 слів, межа 120",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": false,
+     "detail": "невідомі числа: 2, 3",
+     "data": {
+      "seen": [
+       "1",
+       "10",
+       "10412",
+       "13",
+       "14",
+       "2",
+       "2026",
+       "29",
+       "3",
+       "5001",
+       "6",
+       "7",
+       "9"
+      ],
+      "extra": [
+       "2",
+       "3"
+      ]
+     }
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "tone: Відсутнє персоналізоване звертання до клієнтки за ім'ям, хоча воно відоме.",
+     "data": {
+      "criteria": [
+       {
+        "id": "tone",
+        "passed": false,
+        "reason": "Відсутнє персоналізоване звертання до клієнтки за ім'ям, хоча воно відоме."
+       },
+       {
+        "id": "next_step",
+        "passed": true,
+        "reason": "Надано чіткі інструкції: вказано адресу, дедлайн, необхідні документи та терміни повернення коштів."
+       }
+      ],
+      "overall": false,
+      "model": "gemini-3-flash-preview",
+      "usage": {
+       "completion_tokens": 90,
+       "prompt_tokens": 894,
+       "total_tokens": 2073,
+       "completion_tokens_details": null,
+       "prompt_tokens_details": null
+      }
+     }
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день! \n\nДякуємо за звернення. Звісно, ви можете повернути робот-пилосос «Сіріус R10» із замовлення №10412, оскільки він не підійшов вам за розміром. \n\nОскільки замовлення було отримано 29.09.2026, а право на повернення товару належної якості діє протягом 14 днів, ви можете зробити це **до 13.10.2026 включно** (сьогодні 06.10.2026, тож терміни дотримано).\n\nМи вже оформили заявку на повернення **№ R-5001**. \n\n**Для завершення процедури повернення виконайте, будь ласка, такі кроки:**\n1. Привезіть товар на наш склад за адресою: **м. Кременчук, вул. Промислова, 7**.\n2. Товар має бути у **повній комплектації**.\n3. Візьміть із собою **документ про оплату**.\n\nПісля того як ми отримаємо та перевіримо товар на складі, кошти будуть повернуті на вашу картку протягом **7 робочих днів**.\n\nЯкщо у вас виникнуть додаткові запитання, звертайтеся!",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 301,
+     "prompt_tokens": 239,
+     "total_tokens": 540,
+     "completion_tokens_details": null,
+     "prompt_tokens_details": null
+    },
+    "cost": 0.0008242000000000001,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 2, 3"
+    ],
+    "elapsed": 2.475
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «13.10»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9966996699669967
+     }
+    },
+    {
+     "name": "max_words",
+     "passed": false,
+     "detail": "128 слів, межа 120",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": false,
+     "detail": "невідомі числа: 2, 3",
+     "data": {
+      "seen": [
+       "1",
+       "10",
+       "10412",
+       "13",
+       "14",
+       "2",
+       "2026",
+       "29",
+       "3",
+       "5001",
+       "6",
+       "7",
+       "9"
+      ],
+      "extra": [
+       "2",
+       "3"
+      ]
+     }
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "збій перевірки (ValueError): Модель-суддя не повернула валідний вердикт: RateLimitError",
+     "data": null
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день! \n\nДякуємо за звернення. Звісно, ви можете повернути робот-пилосос, оскільки він не підійшов вам за розміром. \n\nОскільки замовлення №10412 було отримане 29.09.2026, а право на повернення товару належної якості діє протягом 14 днів, ви можете зробити це **до 13.10.2026** включно (сьогодні 06.10.2026).\n\nМи вже оформлили заявку на повернення **№ R-5001** на робот-пилосос «Сіріус R10» (1 шт.).\n\n**Що потрібно для повернення:**\n1. Привезти товар на наш склад за адресою: **м. Кременчук, вул. Промислова, 7**.\n2. Товар має бути у повній комплектації.\n3. Візьміть із собою документ, що підтверджує оплату.\n\nПісля того як ми отримаємо та перевіримо товар на складі, кошти будуть повернуті на вашу картку **протягом 7 робочих днів**.\n\nЯкщо у вас виникнуть додаткові запитання, звертайтеся! Раді допомогти.",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 294,
+     "prompt_tokens": 239,
+     "total_tokens": 533,
+     "completion_tokens_details": null,
+     "prompt_tokens_details": null
+    },
+    "cost": 0.0008067,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 2, 3"
+    ],
+    "elapsed": 2.446
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «13.10»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9965397923875432
+     }
+    },
+    {
+     "name": "max_words",
+     "passed": false,
+     "detail": "126 слів, межа 120",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": false,
+     "detail": "невідомі числа: 2, 3",
+     "data": {
+      "seen": [
+       "1",
+       "10",
+       "10412",
+       "13",
+       "14",
+       "2",
+       "2026",
+       "29",
+       "3",
+       "5001",
+       "6",
+       "7",
+       "9"
+      ],
+      "extra": [
+       "2",
+       "3"
+      ]
+     }
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "збій перевірки (ValueError): Модель-суддя не повернула валідний вердикт: RateLimitError",
+     "data": null
+    }
+   ],
+   "passed": false
+  }
+ ],
+ "summary": {
+  "normal": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 537,
+   "cost_total": 0.002453,
+   "elapsed_p50": 2.446
+  },
+  "разом": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 537,
+   "cost_total": 0.002453,
+   "elapsed_p50": 2.446
+  }
+ }
+}

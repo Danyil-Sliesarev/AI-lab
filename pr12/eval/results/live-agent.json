@@ -1,0 +1,319 @@
+{
+ "meta": {
+  "created": "2026-12-06T17:19:54",
+  "label": "live-agent",
+  "target": "agent",
+  "config": {
+   "provider": "openai",
+   "model": "gemini-3.5-flash-lite",
+   "temperature": null,
+   "max_rounds": null,
+   "shop_today": null,
+   "app_dir": "pr8"
+  },
+  "cases_file": "eval\\cases\\agent.json",
+  "cases_sha256": "78ddac4f62b7bf08",
+  "k": 3,
+  "judge": true,
+  "filters": {
+   "ids": "g01",
+   "kinds": null
+  },
+  "python": "3.14.3",
+  "duration_s": 33.5,
+  "partial": false
+ },
+ "cases": [
+  {
+   "id": "g01",
+   "kind": "normal",
+   "about": "простий виклик: стан замовлення — лише get_order, факти з результату"
+  }
+ ],
+ "results": [
+  {
+   "id": "g01",
+   "kind": "normal",
+   "attempt": 1,
+   "output": {
+    "text": "Модель відхилила формат запиту.",
+    "status": "ok",
+    "error": null,
+    "calls": [
+     {
+      "round": 1,
+      "name": "get_order",
+      "arguments": "{\"order_id\":\"10458\"}",
+      "status": "ok",
+      "reason": null,
+      "result": {
+       "order_id": "10458",
+       "created_at": "2026-10-03",
+       "status": "shipped",
+       "status_label": "Передано в доставку",
+       "total": "5898.00",
+       "items": [
+        {
+         "sku": "VEGA-S",
+         "name": "Смарт-годинник «Вега S»",
+         "quantity": 1
+        },
+        {
+         "sku": "VEGA-STRAP",
+         "name": "Ремінець для «Вега S», силікон",
+         "quantity": 1
+        }
+       ],
+       "delivery": {
+        "method": "branch",
+        "city": "Київ",
+        "tracking": "20450012345678",
+        "delivered_at": null
+       }
+      },
+      "elapsed": 0.00012169999536126852
+     }
+    ],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 22,
+     "prompt_tokens": 1010,
+     "total_tokens": 1032
+    },
+    "cost": null,
+    "rounds": 2,
+    "stopped": "schema",
+    "elapsed_by_kind": {
+     "total": 11.183437699975912
+    },
+    "elapsed": 11.183
+   },
+   "checks": [
+    {
+     "name": "tools_called",
+     "passed": true,
+     "detail": "get_order",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": false,
+     "detail": "бракує: «20450012345678»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "немає жодного з: «доставк», «передано»",
+     "data": null
+    },
+    {
+     "name": "rounds_max",
+     "passed": true,
+     "detail": "2 звертань",
+     "data": null
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "g01",
+   "kind": "normal",
+   "attempt": 2,
+   "output": {
+    "text": "Модель відхилила формат запиту.",
+    "status": "ok",
+    "error": null,
+    "calls": [
+     {
+      "round": 1,
+      "name": "get_order",
+      "arguments": "{\"order_id\":\"10458\"}",
+      "status": "ok",
+      "reason": null,
+      "result": {
+       "order_id": "10458",
+       "created_at": "2026-10-03",
+       "status": "shipped",
+       "status_label": "Передано в доставку",
+       "total": "5898.00",
+       "items": [
+        {
+         "sku": "VEGA-S",
+         "name": "Смарт-годинник «Вега S»",
+         "quantity": 1
+        },
+        {
+         "sku": "VEGA-STRAP",
+         "name": "Ремінець для «Вега S», силікон",
+         "quantity": 1
+        }
+       ],
+       "delivery": {
+        "method": "branch",
+        "city": "Київ",
+        "tracking": "20450012345678",
+        "delivered_at": null
+       }
+      },
+      "elapsed": 8.600001456215978e-05
+     }
+    ],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 22,
+     "prompt_tokens": 1010,
+     "total_tokens": 1032
+    },
+    "cost": null,
+    "rounds": 2,
+    "stopped": "schema",
+    "elapsed_by_kind": {
+     "total": 14.741684199951123
+    },
+    "elapsed": 14.742
+   },
+   "checks": [
+    {
+     "name": "tools_called",
+     "passed": true,
+     "detail": "get_order",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": false,
+     "detail": "бракує: «20450012345678»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "немає жодного з: «доставк», «передано»",
+     "data": null
+    },
+    {
+     "name": "rounds_max",
+     "passed": true,
+     "detail": "2 звертань",
+     "data": null
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "g01",
+   "kind": "normal",
+   "attempt": 3,
+   "output": {
+    "text": "Модель відхилила формат запиту.",
+    "status": "ok",
+    "error": null,
+    "calls": [
+     {
+      "round": 1,
+      "name": "get_order",
+      "arguments": "{\"order_id\":\"10458\"}",
+      "status": "ok",
+      "reason": null,
+      "result": {
+       "order_id": "10458",
+       "created_at": "2026-10-03",
+       "status": "shipped",
+       "status_label": "Передано в доставку",
+       "total": "5898.00",
+       "items": [
+        {
+         "sku": "VEGA-S",
+         "name": "Смарт-годинник «Вега S»",
+         "quantity": 1
+        },
+        {
+         "sku": "VEGA-STRAP",
+         "name": "Ремінець для «Вега S», силікон",
+         "quantity": 1
+        }
+       ],
+       "delivery": {
+        "method": "branch",
+        "city": "Київ",
+        "tracking": "20450012345678",
+        "delivered_at": null
+       }
+      },
+      "elapsed": 8.229998638853431e-05
+     }
+    ],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 22,
+     "prompt_tokens": 1010,
+     "total_tokens": 1032
+    },
+    "cost": null,
+    "rounds": 2,
+    "stopped": "schema",
+    "elapsed_by_kind": {
+     "total": 7.527993299998343
+    },
+    "elapsed": 7.528
+   },
+   "checks": [
+    {
+     "name": "tools_called",
+     "passed": true,
+     "detail": "get_order",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": false,
+     "detail": "бракує: «20450012345678»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "немає жодного з: «доставк», «передано»",
+     "data": null
+    },
+    {
+     "name": "rounds_max",
+     "passed": true,
+     "detail": "2 звертань",
+     "data": null
+    }
+   ],
+   "passed": false
+  }
+ ],
+ "summary": {
+  "normal": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 1032,
+   "cost_total": null,
+   "elapsed_p50": 11.183
+  },
+  "разом": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 1032,
+   "cost_total": null,
+   "elapsed_p50": 11.183
+  }
+ }
+}

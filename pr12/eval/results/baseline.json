@@ -15,7 +15,7 @@
    "prompt_version": "1",
    "temperature": null,
    "max_tokens": null,
-   "app_dir": "C:\\Users\\user\\Desktop\\ai\\Для сдачи\\pr11",
+   "app_dir": "pr11",
    "use_cache": false
   },
   "cases_file": "eval\\cases\\drafts.json",

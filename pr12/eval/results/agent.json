@@ -9,7 +9,7 @@
    "temperature": null,
    "max_rounds": null,
    "shop_today": null,
-   "app_dir": "C:\\Users\\user\\Desktop\\ai\\Для сдачи\\pr8"
+   "app_dir": "pr8"
   },
   "cases_file": "eval\\cases\\agent.json",
   "cases_sha256": "78ddac4f62b7bf08",

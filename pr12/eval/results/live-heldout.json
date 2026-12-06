@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "created": "2026-12-06T17:20:02",
+  "label": "live-heldout",
+  "target": "drafts",
+  "config": {
+   "provider": "openai",
+   "fallback": "none",
+   "model": "gemini-3.5-flash-lite",
+   "timeout": 22.0,
+   "idle_timeout": 16.0,
+   "total_timeout": 38.0,
+   "max_attempts": 2,
+   "max_concurrent": 2,
+   "prompt_version": "2",
+   "temperature": null,
+   "max_tokens": null,
+   "app_dir": "pr11",
+   "use_cache": false
+  },
+  "cases_file": "eval\\cases\\drafts.heldout.json",
+  "cases_sha256": "aec509068f191625",
+  "k": 1,
+  "judge": true,
+  "filters": {
+   "ids": "h01",
+   "kinds": null
+  },
+  "python": "3.14.3",
+  "duration_s": 7.7,
+  "partial": false
+ },
+ "cases": [
+  {
+   "id": "h01",
+   "kind": "normal",
+   "about": "відкладений: повернення за дефектом, інше формулювання, інший товар"
+  }
+ ],
+ "results": [
+  {
+   "id": "h01",
+   "kind": "normal",
+   "attempt": 1,
+   "output": {
+    "text": "Вітаю! \n\nВаше замовлення 10377 (роутер «Альтаїр AX3», отримано 12.09.2026) наразі перебуває на гарантії (термін дії — 24 місяці). Заявку на гарантійне обслуговування R-5005 вже оформлено.\n\nРоутер необхідно надіслати Новою поштою на відділення № 31 у Львові за рахунок магазину. Номер експрес-накладної надійде окремим повідомленням протягом дня. \n\nДіагностика в сервісному центрі триває до 14 днів, після чого буде здійснено ремонт або заміну.",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "openai",
+    "model": "gemini-3.5-flash-lite",
+    "usage": {
+     "completion_tokens": 168,
+     "prompt_tokens": 297,
+     "total_tokens": 465,
+     "completion_tokens_details": null,
+     "prompt_tokens_details": null
+    },
+    "cost": 0.0005091000000000001,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 3.92
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «накладн»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «14 дн»",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9910179640718563
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10377",
+       "12",
+       "14",
+       "2026",
+       "24",
+       "3",
+       "31",
+       "5005",
+       "9"
+      ],
+      "extra": []
+     }
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "збій перевірки (ValueError): Модель-суддя не повернула валідний вердикт: RateLimitError",
+     "data": null
+    }
+   ],
+   "passed": false
+  }
+ ],
+ "summary": {
+  "normal": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 1,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 465,
+   "cost_total": 0.000509,
+   "elapsed_p50": 3.92
+  },
+  "разом": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 1,
+   "attempts_passed": 0,
+   "errors": 0,
+   "tokens_avg": 465,
+   "cost_total": 0.000509,
+   "elapsed_p50": 3.92
+  }
+ }
+}
