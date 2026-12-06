@@ -1,0 +1,894 @@
+[
+  {
+    "cache_enabled": false,
+    "calls": [
+      {
+        "time": "2026-12-06T15:26:57.909753+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 34.416,
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 167,
+          "total_tokens": 555
+        },
+        "cost_usd": 0.0005339,
+        "request_id": "run-0-1",
+        "sample_id": "d01",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:57.947793+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 32.331,
+        "usage": {
+          "prompt_tokens": 295,
+          "completion_tokens": 147,
+          "total_tokens": 442
+        },
+        "cost_usd": 0.000456,
+        "request_id": "run-0-2",
+        "sample_id": "d02",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:57.987702+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 34.19,
+        "usage": {
+          "prompt_tokens": 298,
+          "completion_tokens": 170,
+          "total_tokens": 468
+        },
+        "cost_usd": 0.0005143999999999999,
+        "request_id": "run-0-3",
+        "sample_id": "d03",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.035295+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 42.13,
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 224,
+          "total_tokens": 601
+        },
+        "cost_usd": 0.0006731,
+        "request_id": "run-0-4",
+        "sample_id": "d04",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.068958+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 28.463,
+        "usage": {
+          "prompt_tokens": 253,
+          "completion_tokens": 115,
+          "total_tokens": 368
+        },
+        "cost_usd": 0.0003634,
+        "request_id": "run-0-5",
+        "sample_id": "d05",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.108279+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 33.787,
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 167,
+          "total_tokens": 555
+        },
+        "cost_usd": 0.0005339,
+        "request_id": "run-0-6",
+        "sample_id": "d01",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.144952+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 31.456,
+        "usage": {
+          "prompt_tokens": 295,
+          "completion_tokens": 147,
+          "total_tokens": 442
+        },
+        "cost_usd": 0.000456,
+        "request_id": "run-0-7",
+        "sample_id": "d02",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.183539+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 33.588,
+        "usage": {
+          "prompt_tokens": 298,
+          "completion_tokens": 170,
+          "total_tokens": 468
+        },
+        "cost_usd": 0.0005143999999999999,
+        "request_id": "run-0-8",
+        "sample_id": "d03",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.230370+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 41.227,
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 224,
+          "total_tokens": 601
+        },
+        "cost_usd": 0.0006731,
+        "request_id": "run-0-9",
+        "sample_id": "d04",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.264506+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 28.71,
+        "usage": {
+          "prompt_tokens": 253,
+          "completion_tokens": 115,
+          "total_tokens": 368
+        },
+        "cost_usd": 0.0003634,
+        "request_id": "run-0-10",
+        "sample_id": "d05",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.305196+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 34.942,
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 167,
+          "total_tokens": 555
+        },
+        "cost_usd": 0.0005339,
+        "request_id": "run-0-11",
+        "sample_id": "d01",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.342578+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 31.693,
+        "usage": {
+          "prompt_tokens": 295,
+          "completion_tokens": 147,
+          "total_tokens": 442
+        },
+        "cost_usd": 0.000456,
+        "request_id": "run-0-12",
+        "sample_id": "d02",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.383382+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 35.138,
+        "usage": {
+          "prompt_tokens": 298,
+          "completion_tokens": 170,
+          "total_tokens": 468
+        },
+        "cost_usd": 0.0005143999999999999,
+        "request_id": "run-0-13",
+        "sample_id": "d03",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.429929+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 41.334,
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 224,
+          "total_tokens": 601
+        },
+        "cost_usd": 0.0006731,
+        "request_id": "run-0-14",
+        "sample_id": "d04",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.464866+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 29.751,
+        "usage": {
+          "prompt_tokens": 253,
+          "completion_tokens": 115,
+          "total_tokens": 368
+        },
+        "cost_usd": 0.0003634,
+        "request_id": "run-0-15",
+        "sample_id": "d05",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.505316+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 34.732,
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 167,
+          "total_tokens": 555
+        },
+        "cost_usd": 0.0005339,
+        "request_id": "run-0-16",
+        "sample_id": "d01",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.541558+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 30.892,
+        "usage": {
+          "prompt_tokens": 295,
+          "completion_tokens": 147,
+          "total_tokens": 442
+        },
+        "cost_usd": 0.000456,
+        "request_id": "run-0-17",
+        "sample_id": "d02",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.580329+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 33.407,
+        "usage": {
+          "prompt_tokens": 298,
+          "completion_tokens": 170,
+          "total_tokens": 468
+        },
+        "cost_usd": 0.0005143999999999999,
+        "request_id": "run-0-18",
+        "sample_id": "d03",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.627259+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 41.461,
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 224,
+          "total_tokens": 601
+        },
+        "cost_usd": 0.0006731,
+        "request_id": "run-0-19",
+        "sample_id": "d04",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.660998+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 28.349,
+        "usage": {
+          "prompt_tokens": 253,
+          "completion_tokens": 115,
+          "total_tokens": 368
+        },
+        "cost_usd": 0.0003634,
+        "request_id": "run-0-20",
+        "sample_id": "d05",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      }
+    ],
+    "rows": [
+      {
+        "id": "d01",
+        "elapsed": 0.04008329997304827,
+        "cached": false,
+        "cost": 0.0005339
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.03824429999804124,
+        "cached": false,
+        "cost": 0.000456
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.03954850003356114,
+        "cached": false,
+        "cost": 0.0005143999999999999
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.04753869998967275,
+        "cached": false,
+        "cost": 0.0006731
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.033644999959506094,
+        "cached": false,
+        "cost": 0.0003634
+      },
+      {
+        "id": "d01",
+        "elapsed": 0.03929099999368191,
+        "cached": false,
+        "cost": 0.0005339
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.03663230000529438,
+        "cached": false,
+        "cost": 0.000456
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.03852670005289838,
+        "cached": false,
+        "cost": 0.0005143999999999999
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.046796999988146126,
+        "cached": false,
+        "cost": 0.0006731
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.03407549997791648,
+        "cached": false,
+        "cost": 0.0003634
+      },
+      {
+        "id": "d01",
+        "elapsed": 0.040673899988178164,
+        "cached": false,
+        "cost": 0.0005339
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.03731709998100996,
+        "cached": false,
+        "cost": 0.000456
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.040761000011116266,
+        "cached": false,
+        "cost": 0.0005143999999999999
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.04651339998235926,
+        "cached": false,
+        "cost": 0.0006731
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.03496009996160865,
+        "cached": false,
+        "cost": 0.0003634
+      },
+      {
+        "id": "d01",
+        "elapsed": 0.04032019997248426,
+        "cached": false,
+        "cost": 0.0005339
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.03632920002564788,
+        "cached": false,
+        "cost": 0.000456
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.03863149997778237,
+        "cached": false,
+        "cost": 0.0005143999999999999
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.046929100004490465,
+        "cached": false,
+        "cost": 0.0006731
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.03370620001805946,
+        "cached": false,
+        "cost": 0.0003634
+      }
+    ],
+    "budget": {
+      "spent_usd": 0.0101632,
+      "reserved_usd": 0.0,
+      "limit_usd": 1.0,
+      "remaining_usd": 0.9898368,
+      "resets_at": "2026-12-07T00:00:00Z",
+      "warn": false,
+      "exceeded": false
+    }
+  },
+  {
+    "cache_enabled": true,
+    "calls": [
+      {
+        "time": "2026-12-06T15:26:58.714919+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 34.623,
+        "usage": {
+          "prompt_tokens": 388,
+          "completion_tokens": 167,
+          "total_tokens": 555
+        },
+        "cost_usd": 0.0005339,
+        "request_id": "run-1-1",
+        "sample_id": "d01",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.757562+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 32.218,
+        "usage": {
+          "prompt_tokens": 295,
+          "completion_tokens": 147,
+          "total_tokens": 442
+        },
+        "cost_usd": 0.000456,
+        "request_id": "run-1-2",
+        "sample_id": "d02",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.800835+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 33.132,
+        "usage": {
+          "prompt_tokens": 298,
+          "completion_tokens": 170,
+          "total_tokens": 468
+        },
+        "cost_usd": 0.0005143999999999999,
+        "request_id": "run-1-3",
+        "sample_id": "d03",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.852845+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 41.8,
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 224,
+          "total_tokens": 601
+        },
+        "cost_usd": 0.0006731,
+        "request_id": "run-1-4",
+        "sample_id": "d04",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.893009+00:00",
+        "event": "llm_call",
+        "status": "ok",
+        "kind": null,
+        "duration_ms": 29.975,
+        "usage": {
+          "prompt_tokens": 253,
+          "completion_tokens": 115,
+          "total_tokens": 368
+        },
+        "cost_usd": 0.0003634,
+        "request_id": "run-1-5",
+        "sample_id": "d05",
+        "provider": "mock",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "attempt": 1,
+        "fallback": false
+      },
+      {
+        "time": "2026-12-06T15:26:58.898601+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-6",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.899608+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-7",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.900551+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-8",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.901466+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-9",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.902374+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-10",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.903254+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-11",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.904129+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-12",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.905010+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-13",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.905886+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-14",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.906769+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-15",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.907676+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-16",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.908572+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-17",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.909446+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-18",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.910316+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-19",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      },
+      {
+        "time": "2026-12-06T15:26:58.911192+00:00",
+        "event": "cache_hit",
+        "request_id": "run-1-20",
+        "model": "mock-v1",
+        "prompt_version": "1",
+        "cost_usd": 0.0
+      }
+    ],
+    "rows": [
+      {
+        "id": "d01",
+        "elapsed": 0.04848709999350831,
+        "cached": false,
+        "cost": 0.0005339
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.04197710001608357,
+        "cached": false,
+        "cost": 0.000456
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.04341280000517145,
+        "cached": false,
+        "cost": 0.0005143999999999999
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.05164580000564456,
+        "cached": false,
+        "cost": 0.0006731
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.04077059996780008,
+        "cached": false,
+        "cost": 0.0003634
+      },
+      {
+        "id": "d01",
+        "elapsed": 0.001626300043426454,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.0009559000027365983,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.0009077999857254326,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.0008919000392779708,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.0008857999928295612,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d01",
+        "elapsed": 0.0008569000056013465,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.0008597000269219279,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.0008624999900348485,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.0008541999850422144,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.0008701999904587865,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d01",
+        "elapsed": 0.0009101000032387674,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d02",
+        "elapsed": 0.0008560999995097518,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d03",
+        "elapsed": 0.0008476999937556684,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d04",
+        "elapsed": 0.0008578000124543905,
+        "cached": true,
+        "cost": 0.0
+      },
+      {
+        "id": "d05",
+        "elapsed": 0.0008798000053502619,
+        "cached": true,
+        "cost": 0.0
+      }
+    ],
+    "budget": {
+      "spent_usd": 0.0025408,
+      "reserved_usd": 0.0,
+      "limit_usd": 1.0,
+      "remaining_usd": 0.9974592,
+      "resets_at": "2026-12-07T00:00:00Z",
+      "warn": false,
+      "exceeded": false
+    }
+  }
+]
