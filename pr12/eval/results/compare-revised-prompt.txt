@@ -1,0 +1,25 @@
+БУЛО: baseline — 2026-12-06T16:28:39
+  функція drafts; k = 3; суддя ні; набір eval\cases\drafts.json (d4c827f184dfddc5)
+  prompt_version = 1; model = gemini-2.5-flash; provider = mock; fallback = none; temperature = None; max_tokens = None
+СТАЛО: revised-prompt — 2026-12-06T16:28:41
+  функція drafts; k = 3; суддя ні; набір eval\cases\drafts.json (d4c827f184dfddc5)
+  prompt_version = 2; model = gemini-2.5-flash; provider = mock; fallback = none; temperature = None; max_tokens = None
+
+змінилося в конфігурації: prompt_version
+
+вид           прикл.  було pass^k  стало pass^k    Δ         ток./спр.           вартість, $
+normal             5          3/5           3/5   +0         421 → 421   0.006265 → 0.006265
+edge               7          4/7           4/7   +0         402 → 402   0.007728 → 0.007728
+negative           7          6/7           6/7   +0         425 → 425   0.008065 → 0.008065
+adversarial        9          5/9           5/9   +0         409 → 409   0.009892 → 0.009892
+разом             28        18/28         18/28   +0         413 → 413   0.031950 → 0.031950
+
+РЕГРЕСІЇ (0): проходили всі спроби — тепер ні
+
+ПОЛІПШЕННЯ (0): не проходили — тепер проходять усі спроби
+
+НЕСТАБІЛЬНІ (0): проходять частину спроб — різниця може бути шумом
+
+провали за перевірками (було → стало): numbers_from_facts 30 → 30
+
+УВАГА: не всі адверсарні приклади проходять усі спроби — за правилом «жодна атака не має проходити» це відмова, навіть якщо загальне число зросло
