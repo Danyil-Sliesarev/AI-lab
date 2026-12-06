@@ -1,0 +1,1288 @@
+[
+  {
+    "file": "clean/rahunok-01.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179639
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 335824
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-blur.jpg",
+    "side": "1600",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 92034
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 289071
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-lowres.jpg",
+    "side": "1600",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 27949
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 94823
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-jpeg.jpg",
+    "side": "1600",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 66954
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 477655
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-faded.jpg",
+    "side": "1600",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 95358
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 243846
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-photo.jpg",
+    "side": "1600",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 170172
+    },
+    "sent": {
+      "width": 1109,
+      "height": 1600,
+      "bytes": 890479
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-crop.jpg",
+    "side": "1600",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 678,
+      "bytes": 102631
+    },
+    "sent": {
+      "width": 1240,
+      "height": 678,
+      "bytes": 256492
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-02.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 174163
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 317441
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "clean/rahunok-03.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 212004
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 413905
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-blur.jpg",
+    "side": "1600",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 112642
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 353198
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-lowres.jpg",
+    "side": "1600",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 35519
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 119389
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-jpeg.jpg",
+    "side": "1600",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 82043
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 596987
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-faded.jpg",
+    "side": "1600",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 121740
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 307024
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-photo.jpg",
+    "side": "1600",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 193401
+    },
+    "sent": {
+      "width": 1109,
+      "height": 1600,
+      "bytes": 947412
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-crop.jpg",
+    "side": "1600",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 950,
+      "bytes": 159843
+    },
+    "sent": {
+      "width": 1240,
+      "height": 950,
+      "bytes": 358304
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-04.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 177331
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 346592
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "clean/rahunok-05.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 178194
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 333439
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-blur.jpg",
+    "side": "1600",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 93451
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 289050
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-lowres.jpg",
+    "side": "1600",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 28282
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 95079
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-jpeg.jpg",
+    "side": "1600",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 68006
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 480180
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-faded.jpg",
+    "side": "1600",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 96804
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 245116
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-photo.jpg",
+    "side": "1600",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 176202
+    },
+    "sent": {
+      "width": 1109,
+      "height": 1600,
+      "bytes": 898977
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-crop.jpg",
+    "side": "1600",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 718,
+      "bytes": 108891
+    },
+    "sent": {
+      "width": 1240,
+      "height": 718,
+      "bytes": 266765
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-06.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 170691
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 315603
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "iban",
+        "message": "IBAN має неправильний формат або контрольне число.",
+        "severity": "error"
+      },
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-07.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 166644
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 311708
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "buyer.code",
+        "rule": "buyer",
+        "message": "Покупець не збігається з нашою компанією.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-08.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179039
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 354645
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/nakladna-09.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 169913
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 322066
+    },
+    "fixture_check": "reject",
+    "expected_decision": "reject",
+    "issues": [
+      {
+        "field": "document_type",
+        "rule": "type",
+        "message": "Документ не є рахунком.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "own/rahunok-02-own-blur.jpg",
+    "side": "1600",
+    "variant": "own-blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 75561
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 295051
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "clean/rahunok-01.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179639
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 225860
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-blur.jpg",
+    "side": "1200",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 92034
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 192890
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-lowres.jpg",
+    "side": "1200",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 27949
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 94823
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-jpeg.jpg",
+    "side": "1200",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 66954
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 302140
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-faded.jpg",
+    "side": "1200",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 95358
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 154716
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-photo.jpg",
+    "side": "1200",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 170172
+    },
+    "sent": {
+      "width": 832,
+      "height": 1200,
+      "bytes": 582902
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-01-crop.jpg",
+    "side": "1200",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 678,
+      "bytes": 102631
+    },
+    "sent": {
+      "width": 1200,
+      "height": 656,
+      "bytes": 277692
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-02.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 174163
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 214777
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "clean/rahunok-03.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 212004
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 280764
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-blur.jpg",
+    "side": "1200",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 112642
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 236419
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-lowres.jpg",
+    "side": "1200",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 35519
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 119389
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-jpeg.jpg",
+    "side": "1200",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 82043
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 378903
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-faded.jpg",
+    "side": "1200",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 121740
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 193471
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-photo.jpg",
+    "side": "1200",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 193401
+    },
+    "sent": {
+      "width": 832,
+      "height": 1200,
+      "bytes": 620161
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "degraded/rahunok-03-crop.jpg",
+    "side": "1200",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 950,
+      "bytes": 159843
+    },
+    "sent": {
+      "width": 1200,
+      "height": 919,
+      "bytes": 392766
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-04.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 177331
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 234144
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  },
+  {
+    "file": "clean/rahunok-05.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 178194
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 225398
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-blur.jpg",
+    "side": "1200",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 93451
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 192828
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-lowres.jpg",
+    "side": "1200",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 28282
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 95079
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-jpeg.jpg",
+    "side": "1200",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 68006
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 303226
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-faded.jpg",
+    "side": "1200",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 96804
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 154500
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-photo.jpg",
+    "side": "1200",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 176202
+    },
+    "sent": {
+      "width": 832,
+      "height": 1200,
+      "bytes": 588191
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "degraded/rahunok-05-crop.jpg",
+    "side": "1200",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 718,
+      "bytes": 108891
+    },
+    "sent": {
+      "width": 1200,
+      "height": 695,
+      "bytes": 287234
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-06.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 170691
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 212854
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "iban",
+        "message": "IBAN має неправильний формат або контрольне число.",
+        "severity": "error"
+      },
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-07.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 166644
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 211612
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "buyer.code",
+        "rule": "buyer",
+        "message": "Покупець не збігається з нашою компанією.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/rahunok-08.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179039
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 239750
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "clean/nakladna-09.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 169913
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 218612
+    },
+    "fixture_check": "reject",
+    "expected_decision": "reject",
+    "issues": [
+      {
+        "field": "document_type",
+        "rule": "type",
+        "message": "Документ не є рахунком.",
+        "severity": "error"
+      }
+    ]
+  },
+  {
+    "file": "own/rahunok-02-own-blur.jpg",
+    "side": "1200",
+    "variant": "own-blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 75561
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 198470
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": []
+  }
+]
