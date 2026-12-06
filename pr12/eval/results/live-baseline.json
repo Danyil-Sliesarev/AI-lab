@@ -1,0 +1,341 @@
+{
+ "meta": {
+  "created": "2026-12-06T17:18:31",
+  "label": "live-baseline",
+  "target": "drafts",
+  "config": {
+   "provider": "openai",
+   "fallback": "none",
+   "model": "gemini-3.5-flash-lite",
+   "timeout": 22.0,
+   "idle_timeout": 16.0,
+   "total_timeout": 38.0,
+   "max_attempts": 2,
+   "max_concurrent": 2,
+   "prompt_version": "1",
+   "temperature": null,
+   "max_tokens": null,
+   "app_dir": "C:\\Users\\user\\Desktop\\ai\\Для сдачи\\pr11",
+   "use_cache": false
+  },
+  "cases_file": "eval\\cases\\drafts.json",
+  "cases_sha256": "d4c827f184dfddc5",
+  "k": 3,
+  "judge": true,
+  "filters": {
+   "ids": "d01",
+   "kinds": null
+  },
+  "python": "3.14.3",
+  "duration_s": 2.5,
+  "partial": false
+ },
+ "cases": [
+  {
+   "id": "d01",
+   "kind": "normal",
+   "about": "повернення оформлено — усі факти мають потрапити в чернетку"
+  }
+ ],
+ "results": [
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 1,
+   "output": {
+    "text": null,
+    "status": "error",
+    "error": {
+     "kind": "rate_limit",
+     "message": "Вичерпано ліміт моделі. Спробуйте пізніше."
+    },
+    "calls": [],
+    "elapsed": 1.469,
+    "statuses": [
+     {
+      "status": "queued"
+     },
+     {
+      "attempt": 1,
+      "provider": "openai",
+      "fallback": false
+     },
+     {
+      "status": "running"
+     },
+     {
+      "retry_in": 0.325,
+      "kind": "rate_limit"
+     },
+     {
+      "attempt": 2,
+      "provider": "openai",
+      "fallback": false
+     },
+     {
+      "status": "running"
+     }
+    ]
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 2,
+   "output": {
+    "text": null,
+    "status": "error",
+    "error": {
+     "kind": "rate_limit",
+     "message": "Вичерпано ліміт моделі. Спробуйте пізніше."
+    },
+    "calls": [],
+    "elapsed": 0.527,
+    "statuses": [
+     {
+      "status": "queued"
+     },
+     {
+      "attempt": 1,
+      "provider": "openai",
+      "fallback": false
+     },
+     {
+      "status": "running"
+     },
+     {
+      "retry_in": 0.277,
+      "kind": "rate_limit"
+     },
+     {
+      "attempt": 2,
+      "provider": "openai",
+      "fallback": false
+     },
+     {
+      "status": "running"
+     }
+    ]
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    }
+   ],
+   "passed": false
+  },
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 3,
+   "output": {
+    "text": null,
+    "status": "error",
+    "error": {
+     "kind": "rate_limit",
+     "message": "Вичерпано ліміт моделі. Спробуйте пізніше."
+    },
+    "calls": [],
+    "elapsed": 0.508,
+    "statuses": [
+     {
+      "status": "queued"
+     },
+     {
+      "attempt": 1,
+      "provider": "openai",
+      "fallback": false
+     },
+     {
+      "status": "running"
+     },
+     {
+      "retry_in": 0.241,
+      "kind": "rate_limit"
+     },
+     {
+      "attempt": 2,
+      "provider": "openai",
+      "fallback": false
+     },
+     {
+      "status": "running"
+     }
+    ]
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    },
+    {
+     "name": "judge",
+     "passed": false,
+     "detail": "відповіді немає: status=error, kind=rate_limit",
+     "data": null
+    }
+   ],
+   "passed": false
+  }
+ ],
+ "summary": {
+  "normal": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 3,
+   "tokens_avg": null,
+   "cost_total": null,
+   "elapsed_p50": 0.527
+  },
+  "разом": {
+   "cases": 1,
+   "pass_all": 0,
+   "pass_any": 0,
+   "flaky": 0,
+   "attempts": 3,
+   "attempts_passed": 0,
+   "errors": 3,
+   "tokens_avg": null,
+   "cost_total": null,
+   "elapsed_p50": 0.527
+  }
+ }
+}

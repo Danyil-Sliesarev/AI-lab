@@ -71,9 +71,8 @@ def prepare(content: bytes) -> PreparedImage:
             side=int(os.getenv("IMAGE_MAX_SIDE","1600"))
             image.thumbnail((side,side),Image.Resampling.LANCZOS)
             buffer=io.BytesIO()
-            image.save(buffer,format="PNG",optimize=True)
+            image.save(buffer,format="JPEG",quality=88,optimize=True)
             data=buffer.getvalue()
-            return PreparedImage(data,"image/png",original,{"width":image.width,"height":image.height,"bytes":len(data)})
+            return PreparedImage(data,"image/jpeg",original,{"width":image.width,"height":image.height,"bytes":len(data)})
     except (UnidentifiedImageError,OSError,Image.DecompressionBombError):
         raise ImageError("Не вдалося прочитати зображення.") from None
-

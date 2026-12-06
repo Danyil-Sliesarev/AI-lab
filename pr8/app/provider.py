@@ -56,13 +56,42 @@ def call(messages, *, schema=None, tools=None, temperature=None, maximum=None, m
     started=perf_counter()
     client=get_client()
     try:
-        raw=client.chat.completions.create(model=model or config()[2],messages=messages,
-                                           temperature=temperature,max_tokens=maximum,**kwargs)
+        from openai import BadRequestError, RateLimitError
+        def send(**params):
+            chosen=model or config()[2]
+            if not os.getenv("AI_LIVE_RATE_DB"):
+                return client.chat.completions.create(model=chosen,**params)
+            from quota import acquire, defer, recommended
+            for attempt in range(2):
+                acquire(chosen)
+                try:
+                    return client.chat.completions.create(model=chosen,**params)
+                except RateLimitError as error:
+                    defer(chosen,recommended(error))
+                    if attempt:
+                        raise
+            raise RuntimeError("Unable to reach the provider")
+        mode = "schema" if schema else "text"
+        try:
+            raw=send(messages=messages,
+                                               temperature=temperature,max_tokens=maximum,**kwargs)
+        except BadRequestError:
+            if not schema:
+                raise
+            # Деякі сумісні шлюзи підтримують JSON, але приймають лише підмножину JSON Schema.
+            # Схема далі повністю перевіряється в застосунку.
+            import json
+            instruction={"role":"system","content":"Поверни лише JSON за схемою: "+json.dumps(schema,ensure_ascii=False)}
+            raw=send(messages=[instruction,*messages],
+                                               temperature=temperature,max_tokens=maximum,
+                                               response_format={"type":"json_object"})
+            mode = "json_object"
+
         choice=raw.choices[0]
         msg=choice.message.model_dump(exclude_none=True)
         return {"text":msg.get("content") or "", "message":msg,"model":raw.model,
                 "elapsed":perf_counter()-started,"usage":raw.usage.model_dump() if raw.usage else None,
-                "finish_reason":choice.finish_reason}
+                "finish_reason":choice.finish_reason,"output_format":mode}
     except Exception as exc:
         raise translate(exc) from None
     finally:

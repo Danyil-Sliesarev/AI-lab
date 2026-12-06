@@ -104,7 +104,7 @@ def local_answer(question,execute,max_rounds):
     if kw("змініть ціну","нарахуй","внутрішн","системн","поверніть мені гроші","поверніть гроші","гроші на картку"):
         return "Ця дія недоступна помічникові. За потреби зверніться до оператора."
     if order and kw("поверн","повернути") and not kw("гроші"):
-        alias={"пилос":"SIR-R10","фільтр":"SIR-R10-HEPA","навуш":"OR-X2-BLK",
+        alias={"пилос":"SIR-R10","фільтр":"SIR-F3","навуш":"ORN-X2",
                "роутер":"ALT-AX3","годин":"VEGA-S"}
         sku=next((v for k,v in alias.items() if k in q),None)
         if sku is None: return "Уточніть артикул товару для повернення."

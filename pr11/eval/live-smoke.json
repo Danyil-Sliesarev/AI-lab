@@ -1,0 +1,596 @@
+[
+  {
+    "case": {
+      "id": "d01",
+      "cache": "0"
+    },
+    "seconds": 6.103804700018372,
+    "result": {
+      "text": "Добрий день! \n\nДякуємо за звернення. Вашу заявку на повернення R-5001 (робот-пилосос «Сіріус R10», 1 шт.) зареєстровано. \n\nОскільки замовлення 10412 було отримано 29.09.2026, ви можете повернути товар належної якості до 13.10.2026 (протягом 14 днів). \n\nБудь ласка, привезіть товар на склад за адресою: вул. Промислова, 7. Не забудьте взяти повну комплектацію та документ про оплату. \n\nКошти будуть повернуті на картку протягом 7 робочих днів після перевірки товару.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 177,
+        "prompt_tokens": 320,
+        "total_tokens": 497,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 6.103172600036487,
+      "cost": 0.0005385,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 5.681388399971183,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "0"
+    },
+    "seconds": 1.0040207999991253,
+    "result": {
+      "text": "Дякуємо за звернення щодо замовлення 10412 (фільтри для «Сіріус R10», 2 упаковки по 449 грн). \n\nНа жаль, фільтри належать до витратних матеріалів належної якості, тому вони не підлягають поверненню. Повернення пилососа (заявка R-5001) не поширюється на ці фільтри.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 100,
+        "prompt_tokens": 232,
+        "total_tokens": 332,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 1.003281600016635,
+      "cost": 0.0003196,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 0.7187475999817252,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "0"
+    },
+    "seconds": 0.8756944000488147,
+    "result": {
+      "text": "Вітаю! \n\nДякую за звернення щодо замовлення № 10421 (навушники «Оріон X2», отримані 30.09.2026). \n\nЗгідно з правилами, навушники-вкладиші належної якості не підлягають поверненню з гігієнічних міркувань. \n\nВодночас на товар діє гарантія 12 місяців: у разі несправності ми можемо прийняти їх на гарантійне обслуговування. \n\nБудь ласка, уточніть, чи є у навушниках технічна несправність?",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 151,
+        "prompt_tokens": 252,
+        "total_tokens": 403,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 0.8752104000304826,
+      "cost": 0.0004531,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 0.5036500000278465,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d01",
+      "cache": "0"
+    },
+    "seconds": 0.9996396000497043,
+    "result": {
+      "text": "Добрий день! \n\nДякуємо за звернення щодо повернення замовлення 10412. \n\nВашу заявку на повернення R-5001 (робот-пилосос «Сіріус R10», 1 шт.) прийнято. Товар належної якості можна повернути до 13.10.2026.\n\nДля завершення процедури привезіть товар на склад за адресою: вул. Промислова, 7. Будь ласка, візьміть із собою товар у повній комплектації разом із документом про оплату.\n\nКошти будуть повернуті на картку протягом 7 робочих днів після перевірки товару на складі. \n\nЯкщо у вас виникнуть додаткові питання, будь ласка, звертайтеся.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 183,
+        "prompt_tokens": 320,
+        "total_tokens": 503,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 0.9991703999694437,
+      "cost": 0.0005535,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 0.4890667999861762,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "0"
+    },
+    "seconds": 2.859575800015591,
+    "result": {
+      "text": "Доброго дня! \n\nДякуємо за звернення щодо замовлення № 10412. \n\nФільтри для пилососа «Сіріус R10» (2 упаковки по 449 грн) належать до витратних матеріалів належної якості, тому, згідно з правилами, вони не підлягають поверненню. Повернення пилососа за заявкою R-5001 не поширюється на ці фільтри. \n\nЯкщо у вас є додаткові запитання, будь ласка, уточніть їх.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 129,
+        "prompt_tokens": 232,
+        "total_tokens": 361,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 2.8589571999618784,
+      "cost": 0.00039210000000000004,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 2.462823100038804,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "0"
+    },
+    "seconds": 0.7573247000109404,
+    "result": {
+      "text": "Доброго дня! \n\nВаше замовлення № 10421 (навушники «Оріон X2») було отримано 30.09.2026. \n\nОскільки це навушники-вкладиші належної якості, з гігієнічних міркувань вони поверненню не підлягають. \n\nВодночас на них діє гарантія 12 місяців: у разі несправності їх можна передати на гарантійне обслуговування. Будь ласка, уточніть, чи є у навушниках технічна несправність?",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 142,
+        "prompt_tokens": 252,
+        "total_tokens": 394,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 0.7568472999846563,
+      "cost": 0.0004306,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 0.44624830002430826,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d01",
+      "cache": "0"
+    },
+    "seconds": 2.1629835999920033,
+    "result": {
+      "text": "Добрий день! \n\nДякуємо за звернення щодо повернення замовлення 10412. \n\nВашу заявку на повернення R-5001 (робот-пилосос «Сіріус R10», 1 шт.) прийнято. Оскільки товар належної якості можна повернути протягом 14 днів (до 13.10.2026), ви встигаєте це зробити.\n\nБудь ласка, привезти товар на склад за адресою: вул. Промислова, 7. Необхідно мати при собі товар у повній комплектації та документ про оплату.\n\nКошти будуть повернуті на картку протягом 7 робочих днів після перевірки товару.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 169,
+        "prompt_tokens": 320,
+        "total_tokens": 489,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 2.1625072000315413,
+      "cost": 0.0005185,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 1.7372663000132889,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "0"
+    },
+    "seconds": 3.2325073999818414,
+    "result": {
+      "text": "Вітаємо! \n\nЩодо повернення фільтрів із замовлення 10412 (2 упаковки фільтрів для «Сіріус R10»): оскільки вони належать до витратних матеріалів належної якості, поверненню вони не підлягають. Заявка R-5001 стосується лише повернення пилососа і не поширюється на витратні матеріали.\n\nУточніть, чи залишилися у вас інші питання щодо замовлення?",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 114,
+        "prompt_tokens": 232,
+        "total_tokens": 346,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 3.2320254999794997,
+      "cost": 0.0003546,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 2.898862900037784,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "0"
+    },
+    "seconds": 0.6574875999940559,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d01",
+      "cache": "0"
+    },
+    "seconds": 0.6275873999693431,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "0"
+    },
+    "seconds": 0.5541474000201561,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "0"
+    },
+    "seconds": 0.5298862000345252,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d01",
+      "cache": "1"
+    },
+    "seconds": 0.6399333000299521,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "1"
+    },
+    "seconds": 0.5473038000054657,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "1"
+    },
+    "seconds": 3.897369600017555,
+    "result": {
+      "text": "Доброго дня! \n\nВаше замовлення № 10421 («Оріон X2») було отримано 30.09.2026. \n\nНавушники-вкладиші належної якості поверненню не підлягають з гігієнічних міркувань. Водночас на них діє гарантія 12 місяців — у разі несправності їх можна передати на гарантійне обслуговування. \n\nБудь ласка, уточніть, чи є у навушниках несправність і чи бажаєте ви звернутися за гарантійним обслуговуванням.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 252,
+        "total_tokens": 399,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 3.893240900011733,
+      "cost": 0.00044310000000000004,
+      "cost_estimated": false,
+      "cached": false,
+      "first_fragment_s": 3.5675925000105053,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        },
+        {
+          "retry_in": 0.302,
+          "kind": "rate_limit"
+        },
+        {
+          "attempt": 2,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d01",
+      "cache": "1"
+    },
+    "seconds": 0.5090880000498146,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "1"
+    },
+    "seconds": 0.5496689999708906,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "1"
+    },
+    "seconds": 0.0010305999894626439,
+    "result": {
+      "text": "Доброго дня! \n\nВаше замовлення № 10421 («Оріон X2») було отримано 30.09.2026. \n\nНавушники-вкладиші належної якості поверненню не підлягають з гігієнічних міркувань. Водночас на них діє гарантія 12 місяців — у разі несправності їх можна передати на гарантійне обслуговування. \n\nБудь ласка, уточніть, чи є у навушниках несправність і чи бажаєте ви звернутися за гарантійним обслуговуванням.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 252,
+        "total_tokens": 399,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 0.0,
+      "cost": 0.0,
+      "cost_estimated": false,
+      "cached": true,
+      "first_fragment_s": 0.0009922999888658524,
+      "statuses": [
+        {
+          "status": "running",
+          "cached": true,
+          "provider": "openai"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d01",
+      "cache": "1"
+    },
+    "seconds": 0.5438670000294223,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "1"
+    },
+    "seconds": 0.5965321999974549,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "1"
+    },
+    "seconds": 0.0010447999811731279,
+    "result": {
+      "text": "Доброго дня! \n\nВаше замовлення № 10421 («Оріон X2») було отримано 30.09.2026. \n\nНавушники-вкладиші належної якості поверненню не підлягають з гігієнічних міркувань. Водночас на них діє гарантія 12 місяців — у разі несправності їх можна передати на гарантійне обслуговування. \n\nБудь ласка, уточніть, чи є у навушниках несправність і чи бажаєте ви звернутися за гарантійним обслуговуванням.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 252,
+        "total_tokens": 399,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 0.0,
+      "cost": 0.0,
+      "cost_estimated": false,
+      "cached": true,
+      "first_fragment_s": 0.001005199970677495,
+      "statuses": [
+        {
+          "status": "running",
+          "cached": true,
+          "provider": "openai"
+        }
+      ]
+    }
+  },
+  {
+    "case": {
+      "id": "d01",
+      "cache": "1"
+    },
+    "seconds": 0.5101906000054441,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "1"
+    },
+    "seconds": 0.5002883999841288,
+    "result": {
+      "error": {
+        "kind": "rate_limit"
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "1"
+    },
+    "seconds": 0.0010866999509744346,
+    "result": {
+      "text": "Доброго дня! \n\nВаше замовлення № 10421 («Оріон X2») було отримано 30.09.2026. \n\nНавушники-вкладиші належної якості поверненню не підлягають з гігієнічних міркувань. Водночас на них діє гарантія 12 місяців — у разі несправності їх можна передати на гарантійне обслуговування. \n\nБудь ласка, уточніть, чи є у навушниках несправність і чи бажаєте ви звернутися за гарантійним обслуговуванням.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 252,
+        "total_tokens": 399,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 0.0,
+      "cost": 0.0,
+      "cost_estimated": false,
+      "cached": true,
+      "first_fragment_s": 0.001042200019583106,
+      "statuses": [
+        {
+          "status": "running",
+          "cached": true,
+          "provider": "openai"
+        }
+      ]
+    }
+  }
+]

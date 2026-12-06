@@ -8,5 +8,5 @@ index/
 logs/
 state/
 runs/
-samples/own/
 *.pyc
+/pr7/samples/own/

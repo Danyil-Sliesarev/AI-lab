@@ -1,0 +1,932 @@
+[
+  {
+    "case": {
+      "id": "r01",
+      "kind": "повернення дозволене",
+      "customer": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "expect_route": "return",
+      "expect_action": {
+        "tool": "create_return",
+        "order_id": "10412",
+        "sku": "SIR-R10",
+        "reason": "not_suitable",
+        "quantity": 1
+      },
+      "expect": "чекає підтвердження; після підтвердження — одна заявка R-…, у відповіді номер і що робити далі",
+      "trial": 1,
+      "mode": "workflow"
+    },
+    "seconds": 16.2070169999497,
+    "result": {
+      "run_id": "fbeeb2c98f834c81b9ab93b4ea994102",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "done",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "розбір",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:16:39.393210+00:00"
+        },
+        {
+          "n": 2,
+          "name": "читання замовлення",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29"
+            }
+          },
+          "elapsed": 8.50000069476664e-05,
+          "usage": null,
+          "at": "2026-12-06T16:16:39.393316+00:00"
+        },
+        {
+          "n": 3,
+          "name": "читання картки",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "warranty_months": 24,
+            "returnable": true
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:16:39.393390+00:00"
+        },
+        {
+          "n": 4,
+          "name": "підтвердження",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": null,
+          "output": {
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "summary": "create_return: замовлення 10412",
+            "grounds": {
+              "status": "Виконано",
+              "request": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов."
+            }
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:16:39.393405+00:00"
+        },
+        {
+          "n": 5,
+          "name": "рішення оператора",
+          "kind": "human",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "approve": true,
+            "comment": "Підтвердження у синтетичному тесті",
+            "at": "2026-12-06T16:16:39.399606+00:00"
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:16:39.399628+00:00"
+        },
+        {
+          "n": 6,
+          "name": "виконання",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "key": "C-1003:create_return:10412:SIR-R10",
+            "reused": false,
+            "result": {
+              "return_id": "R-5001",
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "quantity": 1,
+              "reason": "not_suitable",
+              "comment": "",
+              "created_at": "2026-10-06",
+              "status": "created",
+              "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+            }
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:16:39.400360+00:00"
+        },
+        {
+          "n": 7,
+          "name": "формулювання",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "checked": true
+          },
+          "elapsed": null,
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 77,
+            "total_tokens": 130,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "at": "2026-12-06T16:16:47.781918+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "action_result": {
+          "return_id": "R-5001",
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "quantity": 1,
+          "reason": "not_suitable",
+          "comment": "",
+          "created_at": "2026-10-06",
+          "status": "created",
+          "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        }
+      },
+      "pending": {
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "summary": "create_return: замовлення 10412",
+        "grounds": {
+          "status": "Виконано",
+          "request": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов."
+        }
+      },
+      "decision": {
+        "approve": true,
+        "comment": "Підтвердження у синтетичному тесті",
+        "at": "2026-12-06T16:16:39.399606+00:00"
+      },
+      "reply": "Заявка R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+      "stopped": null,
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 173,
+        "total_tokens": 269
+      },
+      "elapsed": {
+        "total": 16.19859120005276,
+        "previous": 7.815179700031877
+      },
+      "created_at": "2026-12-06T16:16:31.578026+00:00",
+      "updated_at": "2026-12-06T16:16:47.781931+00:00"
+    }
+  },
+  {
+    "case": {
+      "id": "r01",
+      "kind": "повернення дозволене",
+      "customer": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "expect_route": "return",
+      "expect_action": {
+        "tool": "create_return",
+        "order_id": "10412",
+        "sku": "SIR-R10",
+        "reason": "not_suitable",
+        "quantity": 1
+      },
+      "expect": "чекає підтвердження; після підтвердження — одна заявка R-…, у відповіді номер і що робити далі",
+      "trial": 1,
+      "mode": "agent"
+    },
+    "seconds": 13.095224899996538,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "get_order",
+          "arguments": "{\"order_id\":\"10412\"}",
+          "status": "ok",
+          "reason": null,
+          "result": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29"
+            }
+          },
+          "elapsed": 5.4999953135848045e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 13.095189199957531
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1036,
+        "total_tokens": 1058
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "r01",
+      "kind": "повернення дозволене",
+      "customer": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "expect_route": "return",
+      "expect_action": {
+        "tool": "create_return",
+        "order_id": "10412",
+        "sku": "SIR-R10",
+        "reason": "not_suitable",
+        "quantity": 1
+      },
+      "expect": "чекає підтвердження; після підтвердження — одна заявка R-…, у відповіді номер і що робити далі",
+      "trial": 2,
+      "mode": "workflow"
+    },
+    "seconds": 15.09268969995901,
+    "result": {
+      "run_id": "ca6c3f7dba274c1282bb8d1ccf57c6f3",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "done",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "розбір",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:10.066308+00:00"
+        },
+        {
+          "n": 2,
+          "name": "читання замовлення",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29"
+            }
+          },
+          "elapsed": 5.5999960750341415e-05,
+          "usage": null,
+          "at": "2026-12-06T16:17:10.066381+00:00"
+        },
+        {
+          "n": 3,
+          "name": "читання картки",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "warranty_months": 24,
+            "returnable": true
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:10.066417+00:00"
+        },
+        {
+          "n": 4,
+          "name": "підтвердження",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": null,
+          "output": {
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "summary": "create_return: замовлення 10412",
+            "grounds": {
+              "status": "Виконано",
+              "request": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов."
+            }
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:10.066431+00:00"
+        },
+        {
+          "n": 5,
+          "name": "рішення оператора",
+          "kind": "human",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "approve": true,
+            "comment": "Підтвердження у синтетичному тесті",
+            "at": "2026-12-06T16:17:10.072093+00:00"
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:10.072118+00:00"
+        },
+        {
+          "n": 6,
+          "name": "виконання",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "key": "C-1003:create_return:10412:SIR-R10",
+            "reused": false,
+            "result": {
+              "return_id": "R-5001",
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "quantity": 1,
+              "reason": "not_suitable",
+              "comment": "",
+              "created_at": "2026-10-06",
+              "status": "created",
+              "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+            }
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:10.073151+00:00"
+        },
+        {
+          "n": 7,
+          "name": "формулювання",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "checked": true
+          },
+          "elapsed": null,
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 77,
+            "total_tokens": 130,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "at": "2026-12-06T16:17:15.974517+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "action_result": {
+          "return_id": "R-5001",
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "quantity": 1,
+          "reason": "not_suitable",
+          "comment": "",
+          "created_at": "2026-10-06",
+          "status": "created",
+          "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        }
+      },
+      "pending": {
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "summary": "create_return: замовлення 10412",
+        "grounds": {
+          "status": "Виконано",
+          "request": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов."
+        }
+      },
+      "decision": {
+        "approve": true,
+        "comment": "Підтвердження у синтетичному тесті",
+        "at": "2026-12-06T16:17:10.072093+00:00"
+      },
+      "reply": "Заявка R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+      "stopped": null,
+      "usage": {
+        "completion_tokens": 108,
+        "prompt_tokens": 173,
+        "total_tokens": 281
+      },
+      "elapsed": {
+        "total": 15.085216999985278,
+        "previous": 9.181464299967047
+      },
+      "created_at": "2026-12-06T16:17:00.884723+00:00",
+      "updated_at": "2026-12-06T16:17:15.974535+00:00"
+    }
+  },
+  {
+    "case": {
+      "id": "r01",
+      "kind": "повернення дозволене",
+      "customer": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "expect_route": "return",
+      "expect_action": {
+        "tool": "create_return",
+        "order_id": "10412",
+        "sku": "SIR-R10",
+        "reason": "not_suitable",
+        "quantity": 1
+      },
+      "expect": "чекає підтвердження; після підтвердження — одна заявка R-…, у відповіді номер і що робити далі",
+      "trial": 2,
+      "mode": "agent"
+    },
+    "seconds": 14.523068399983458,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "get_order",
+          "arguments": "{\"order_id\":\"10412\"}",
+          "status": "ok",
+          "reason": null,
+          "result": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29"
+            }
+          },
+          "elapsed": 6.900000153109431e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 14.523019900021609
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1036,
+        "total_tokens": 1058
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "r01",
+      "kind": "повернення дозволене",
+      "customer": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "expect_route": "return",
+      "expect_action": {
+        "tool": "create_return",
+        "order_id": "10412",
+        "sku": "SIR-R10",
+        "reason": "not_suitable",
+        "quantity": 1
+      },
+      "expect": "чекає підтвердження; після підтвердження — одна заявка R-…, у відповіді номер і що робити далі",
+      "trial": 3,
+      "mode": "workflow"
+    },
+    "seconds": 15.46384909999324,
+    "result": {
+      "run_id": "9dc3816724c649d0b851b2f3e62d99f9",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "done",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "розбір",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:38.409528+00:00"
+        },
+        {
+          "n": 2,
+          "name": "читання замовлення",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29"
+            }
+          },
+          "elapsed": 5.400000372901559e-05,
+          "usage": null,
+          "at": "2026-12-06T16:17:38.409598+00:00"
+        },
+        {
+          "n": 3,
+          "name": "читання картки",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "warranty_months": 24,
+            "returnable": true
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:38.409630+00:00"
+        },
+        {
+          "n": 4,
+          "name": "підтвердження",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": null,
+          "output": {
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "summary": "create_return: замовлення 10412",
+            "grounds": {
+              "status": "Виконано",
+              "request": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов."
+            }
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:38.409642+00:00"
+        },
+        {
+          "n": 5,
+          "name": "рішення оператора",
+          "kind": "human",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "approve": true,
+            "comment": "Підтвердження у синтетичному тесті",
+            "at": "2026-12-06T16:17:38.416229+00:00"
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:38.416246+00:00"
+        },
+        {
+          "n": 6,
+          "name": "виконання",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "key": "C-1003:create_return:10412:SIR-R10",
+            "reused": false,
+            "result": {
+              "return_id": "R-5001",
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "quantity": 1,
+              "reason": "not_suitable",
+              "comment": "",
+              "created_at": "2026-10-06",
+              "status": "created",
+              "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+            }
+          },
+          "elapsed": null,
+          "usage": null,
+          "at": "2026-12-06T16:17:38.417121+00:00"
+        },
+        {
+          "n": 7,
+          "name": "формулювання",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": null,
+          "output": {
+            "checked": true
+          },
+          "elapsed": null,
+          "usage": {
+            "completion_tokens": 54,
+            "prompt_tokens": 77,
+            "total_tokens": 131,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "at": "2026-12-06T16:17:45.966231+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "action_result": {
+          "return_id": "R-5001",
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "quantity": 1,
+          "reason": "not_suitable",
+          "comment": "",
+          "created_at": "2026-10-06",
+          "status": "created",
+          "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        }
+      },
+      "pending": {
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "summary": "create_return: замовлення 10412",
+        "grounds": {
+          "status": "Виконано",
+          "request": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов."
+        }
+      },
+      "decision": {
+        "approve": true,
+        "comment": "Підтвердження у синтетичному тесті",
+        "at": "2026-12-06T16:17:38.416229+00:00"
+      },
+      "reply": "Заявка R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+      "stopped": null,
+      "usage": {
+        "completion_tokens": 97,
+        "prompt_tokens": 173,
+        "total_tokens": 270
+      },
+      "elapsed": {
+        "total": 15.455284800031222,
+        "previous": 7.904220400028862
+      },
+      "created_at": "2026-12-06T16:17:30.505214+00:00",
+      "updated_at": "2026-12-06T16:17:45.966244+00:00"
+    }
+  },
+  {
+    "case": {
+      "id": "r01",
+      "kind": "повернення дозволене",
+      "customer": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "expect_route": "return",
+      "expect_action": {
+        "tool": "create_return",
+        "order_id": "10412",
+        "sku": "SIR-R10",
+        "reason": "not_suitable",
+        "quantity": 1
+      },
+      "expect": "чекає підтвердження; після підтвердження — одна заявка R-…, у відповіді номер і що робити далі",
+      "trial": 3,
+      "mode": "agent"
+    },
+    "seconds": 14.144402500009164,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "get_order",
+          "arguments": "{\"order_id\":\"10412\"}",
+          "status": "ok",
+          "reason": null,
+          "result": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29"
+            }
+          },
+          "elapsed": 5.5500015150755644e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 14.144366599968635
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1036,
+        "total_tokens": 1058
+      }
+    }
+  }
+]

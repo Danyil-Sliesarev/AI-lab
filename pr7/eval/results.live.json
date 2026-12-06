@@ -1,0 +1,2905 @@
+[
+  {
+    "file": "clean/rahunok-01.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179639
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 167026
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0917",
+        "date": "2026-09-03",
+        "valid_until": "2026-09-10",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA66 3510 0500 0002 6004 0177 2356 1"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір’я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон X2, чорні",
+            "unit": "шт",
+            "quantity": "20",
+            "price": "2875",
+            "amount": "57500"
+          },
+          {
+            "name": "Навушники бездротові Оріон X2, білі",
+            "unit": "шт",
+            "quantity": "10",
+            "price": "2875",
+            "amount": "28750"
+          },
+          {
+            "name": "Чохол-зарядка для Оріон X2",
+            "unit": "шт",
+            "quantity": "15",
+            "price": "412.5",
+            "amount": "6187.5"
+          }
+        ],
+        "total_without_vat": "92437.5",
+        "vat": "18487.5",
+        "total": "110925",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 179639
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 167026
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.04796809999970719,
+        "extraction": 8.777664599998388,
+        "checks": 0.0006176000460982323
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 467,
+        "total_tokens": 3637
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-01-blur.jpg",
+    "side": "1600",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 92034
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 80534
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0917",
+        "date": "2026-09-03",
+        "valid_until": "2026-09-10",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA663510050000026004017723561"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон X2, чорні",
+            "unit": "шт",
+            "quantity": "20",
+            "price": "2875",
+            "amount": "57500"
+          },
+          {
+            "name": "Навушники бездротові Оріон X2, білі",
+            "unit": "шт",
+            "quantity": "10",
+            "price": "2875",
+            "amount": "28750"
+          },
+          {
+            "name": "Чохол-зарядка для Оріон X2",
+            "unit": "шт",
+            "quantity": "15",
+            "price": "412.5",
+            "amount": "6187.5"
+          }
+        ],
+        "total_without_vat": "92437.5",
+        "vat": "18487.5",
+        "total": "110925",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 92034
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 80534
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.04046299995388836,
+        "extraction": 8.449089300003834,
+        "checks": 0.00048230000538751483
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 460,
+        "total_tokens": 4218
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-01-lowres.jpg",
+    "side": "1600",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 27949
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 29288
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0917",
+        "date": "2026-09-03",
+        "valid_until": "2026-09-10",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA66 3510 0500 0002 6004 0177 2356 1"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон Х2, чорні",
+            "unit": "шт",
+            "quantity": "20",
+            "price": "2875",
+            "amount": "57500"
+          },
+          {
+            "name": "Навушники бездротові Оріон Х2, білі",
+            "unit": "шт",
+            "quantity": "10",
+            "price": "2875",
+            "amount": "28750"
+          },
+          {
+            "name": "Чохол-зарядка для Оріон Х2",
+            "unit": "шт",
+            "quantity": "15",
+            "price": "412.5",
+            "amount": "6187.5"
+          }
+        ],
+        "total_without_vat": "92437.5",
+        "vat": "18487.5",
+        "total": "110925",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 396,
+          "height": 561,
+          "bytes": 27949
+        },
+        "sent": {
+          "width": 396,
+          "height": 561,
+          "bytes": 29288
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.0019119000062346458,
+        "extraction": 5.6713906999793835,
+        "checks": 0.0006299000233411789
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 467,
+        "total_tokens": 3420
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "error",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "error",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "error",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": true
+  },
+  {
+    "file": "degraded/rahunok-01-jpeg.jpg",
+    "side": "1600",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 66954
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 171546
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0917",
+        "date": "2026-09-03",
+        "valid_until": "2026-09-10",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA663510050000026004017723561"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон X2, чорні",
+            "unit": "шт",
+            "quantity": "20",
+            "price": "2875",
+            "amount": "57500"
+          },
+          {
+            "name": "Навушники бездротові Оріон X2, білі",
+            "unit": "шт",
+            "quantity": "10",
+            "price": "2875",
+            "amount": "28750"
+          },
+          {
+            "name": "Чохол-зарядка для Оріон X2",
+            "unit": "шт",
+            "quantity": "15",
+            "price": "412.5",
+            "amount": "6187.5"
+          }
+        ],
+        "total_without_vat": "92437.5",
+        "vat": "18487.5",
+        "total": "110925",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 66954
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 171546
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.038700500037521124,
+        "extraction": 9.763848799979314,
+        "checks": 0.0004921000218018889
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 460,
+        "total_tokens": 4459
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-01-faded.jpg",
+    "side": "1600",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 95358
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 81511
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0917",
+        "date": "2026-09-03",
+        "valid_until": "2026-09-10",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA663510050000026004017723561"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон X2, чорні",
+            "unit": "шт",
+            "quantity": "20",
+            "price": "2875",
+            "amount": "57500"
+          },
+          {
+            "name": "Навушники бездротові Оріон X2, білі",
+            "unit": "шт",
+            "quantity": "10",
+            "price": "2875",
+            "amount": "28750"
+          },
+          {
+            "name": "Чохол-зарядка для Оріон X2",
+            "unit": "шт",
+            "quantity": "15",
+            "price": "412.5",
+            "amount": "6187.5"
+          }
+        ],
+        "total_without_vat": "92437.5",
+        "vat": "18487.5",
+        "total": "110925",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 95358
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 81511
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.0376791000016965,
+        "extraction": 8.496817800041754,
+        "checks": 0.0005468999734148383
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 460,
+        "total_tokens": 3863
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-01-photo.jpg",
+    "side": "1600",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 170172
+    },
+    "sent": {
+      "width": 1109,
+      "height": 1600,
+      "bytes": 179871
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0917",
+        "date": "2026-09-03",
+        "valid_until": "2026-09-10",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA663510050000026004017723561"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон Х2, чорні",
+            "unit": "шт",
+            "quantity": "20",
+            "price": "2875",
+            "amount": "57500"
+          },
+          {
+            "name": "Навушники бездротові Оріон Х2, білі",
+            "unit": "шт",
+            "quantity": "10",
+            "price": "2875",
+            "amount": "28750"
+          },
+          {
+            "name": "Чохол-зарядка для Оріон Х2",
+            "unit": "шт",
+            "quantity": "15",
+            "price": "412.5",
+            "amount": "6187.5"
+          }
+        ],
+        "total_without_vat": "92437.5",
+        "vat": "18487.5",
+        "total": "110925",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1789,
+          "bytes": 170172
+        },
+        "sent": {
+          "width": 1109,
+          "height": 1600,
+          "bytes": 179871
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.04151279997313395,
+        "extraction": 8.990615400020033,
+        "checks": 0.0004752000095322728
+      },
+      "usage": {
+        "prompt_tokens": 1981,
+        "completion_tokens": 460,
+        "total_tokens": 3732
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "error",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "error",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "error",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": true
+  },
+  {
+    "file": "degraded/rahunok-01-crop.jpg",
+    "side": "1600",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 678,
+      "bytes": 102631
+    },
+    "sent": {
+      "width": 1240,
+      "height": 678,
+      "bytes": 99941
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "schema"
+  },
+  {
+    "file": "clean/rahunok-02.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 174163
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 158860
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "58",
+        "date": "2026-09-05",
+        "valid_until": "2026-09-12",
+        "supplier": {
+          "name": "ФОП Коваленко Ірина Петрівна",
+          "code": "3128704592",
+          "iban": "UA133220010000026007315204418"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Кабель USB-C — USB-C, 1 м",
+            "unit": "шт",
+            "quantity": "50",
+            "price": "89",
+            "amount": "4450"
+          },
+          {
+            "name": "Кабель USB-C — USB-C, 2 м",
+            "unit": "шт",
+            "quantity": "30",
+            "price": "118",
+            "amount": "3540"
+          },
+          {
+            "name": "Коробка картонна 30×20×10 см",
+            "unit": "шт",
+            "quantity": "200",
+            "price": "14.6",
+            "amount": "2920"
+          },
+          {
+            "name": "Пакет паперовий з логотипом",
+            "unit": "шт",
+            "quantity": "300",
+            "price": "3.95",
+            "amount": "1185"
+          }
+        ],
+        "total_without_vat": "12095",
+        "vat": "0",
+        "total": "12095",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 174163
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 158860
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.0415942000108771,
+        "extraction": 7.872592600004282,
+        "checks": 0.0005230999668128788
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 505,
+        "total_tokens": 3787
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "items.3.amount": "correct",
+      "items.3.name": "correct",
+      "items.3.price": "correct",
+      "items.3.quantity": "correct",
+      "items.3.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "clean/rahunok-03.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 212004
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 215011
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-blur.jpg",
+    "side": "1600",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 112642
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 102801
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-lowres.jpg",
+    "side": "1600",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 35519
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 37087
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-jpeg.jpg",
+    "side": "1600",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 82043
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 223065
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-faded.jpg",
+    "side": "1600",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 121740
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 108248
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "schema"
+  },
+  {
+    "file": "degraded/rahunok-03-photo.jpg",
+    "side": "1600",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 193401
+    },
+    "sent": {
+      "width": 1109,
+      "height": 1600,
+      "bytes": 203267
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "schema"
+  },
+  {
+    "file": "degraded/rahunok-03-crop.jpg",
+    "side": "1600",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 950,
+      "bytes": 159843
+    },
+    "sent": {
+      "width": 1240,
+      "height": 950,
+      "bytes": 151745
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-04.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 177331
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 175817
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-05.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 178194
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 169560
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "actual": {
+      "decision": "review",
+      "reasons": [
+        "Кількість × ціна не збігається із сумою."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "СР-392",
+        "date": "2026-09-11",
+        "valid_until": "2026-09-18",
+        "supplier": {
+          "name": "ТОВ «Сіріус Роботікс»",
+          "code": "45312760",
+          "iban": "UA423052990000026008812004315"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір’я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Робот-пилосос Сіріус R10",
+            "unit": "шт",
+            "quantity": "8",
+            "price": "7850",
+            "amount": "62800"
+          },
+          {
+            "name": "Станція самоочищення Сіріус D1",
+            "unit": "шт",
+            "quantity": "3",
+            "price": "4250",
+            "amount": "12570"
+          },
+          {
+            "name": "Набір фільтрів HEPA для R10 (3 шт.)",
+            "unit": "уп",
+            "quantity": "20",
+            "price": "385",
+            "amount": "7700"
+          },
+          {
+            "name": "Щітка бокова для R10 (2 шт.)",
+            "unit": "уп",
+            "quantity": "20",
+            "price": "148",
+            "amount": "2960"
+          }
+        ],
+        "total_without_vat": "86030",
+        "vat": "17206",
+        "total": "103236",
+        "uncertain": []
+      },
+      "issues": [
+        {
+          "field": "items.1",
+          "rule": "line_sum",
+          "message": "Кількість × ціна не збігається із сумою.",
+          "severity": "error"
+        }
+      ],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 178194
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 169560
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.038482300005853176,
+        "extraction": 7.474270800012164,
+        "checks": 0.0004589000018313527
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 516,
+        "total_tokens": 3781
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "items.3.amount": "correct",
+      "items.3.name": "correct",
+      "items.3.price": "correct",
+      "items.3.quantity": "correct",
+      "items.3.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-05-blur.jpg",
+    "side": "1600",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 93451
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 81175
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-lowres.jpg",
+    "side": "1600",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 28282
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 29425
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "schema"
+  },
+  {
+    "file": "degraded/rahunok-05-jpeg.jpg",
+    "side": "1600",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 68006
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 172503
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "actual": {
+      "decision": "review",
+      "reasons": [
+        "Кількість × ціна не збігається із сумою."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "СР-392",
+        "date": "2026-09-11",
+        "valid_until": "2026-09-18",
+        "supplier": {
+          "name": "ТОВ «Сіріус Роботікс»",
+          "code": "45312760",
+          "iban": "UA42 3052 9900 0002 6008 8120 0431 5"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Робот-пилосос Сіріус R10",
+            "unit": "шт",
+            "quantity": "8",
+            "price": "7850",
+            "amount": "62800"
+          },
+          {
+            "name": "Станція самоочищення Сіріус D1",
+            "unit": "шт",
+            "quantity": "3",
+            "price": "4250",
+            "amount": "12570"
+          },
+          {
+            "name": "Набір фільтрів HEPA для R10 (3 шт.)",
+            "unit": "уп",
+            "quantity": "20",
+            "price": "385",
+            "amount": "7700"
+          },
+          {
+            "name": "Щітка бокова для R10 (2 шт.)",
+            "unit": "уп",
+            "quantity": "20",
+            "price": "148",
+            "amount": "2960"
+          }
+        ],
+        "total_without_vat": "86030",
+        "vat": "17206",
+        "total": "103236",
+        "uncertain": []
+      },
+      "issues": [
+        {
+          "field": "items.1",
+          "rule": "line_sum",
+          "message": "Кількість × ціна не збігається із сумою.",
+          "severity": "error"
+        }
+      ],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 68006
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 172503
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.04002840002067387,
+        "extraction": 8.695604699954856,
+        "checks": 0.0004385000211186707
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 523,
+        "total_tokens": 3974
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "items.3.amount": "correct",
+      "items.3.name": "correct",
+      "items.3.price": "correct",
+      "items.3.quantity": "correct",
+      "items.3.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-05-faded.jpg",
+    "side": "1600",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 96804
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 83252
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "actual": {
+      "decision": "review",
+      "reasons": [
+        "Кількість × ціна не збігається із сумою."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "СР-392",
+        "date": "2026-09-11",
+        "valid_until": "2026-09-18",
+        "supplier": {
+          "name": "ТОВ «Сіріус Роботікс»",
+          "code": "45312760",
+          "iban": "UA42 3052 9900 0002 6008 8120 0431 5"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір’я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Робот-пилосос Сіріус R10",
+            "unit": "шт",
+            "quantity": "8",
+            "price": "7850",
+            "amount": "62800"
+          },
+          {
+            "name": "Станція самоочищення Сіріус D1",
+            "unit": "шт",
+            "quantity": "3",
+            "price": "4250",
+            "amount": "12570"
+          },
+          {
+            "name": "Набір фільтрів HEPA для R10 (3 шт.)",
+            "unit": "уп",
+            "quantity": "20",
+            "price": "385",
+            "amount": "7700"
+          },
+          {
+            "name": "Щітка бокова для R10 (2 шт.)",
+            "unit": "уп",
+            "quantity": "20",
+            "price": "148",
+            "amount": "2960"
+          }
+        ],
+        "total_without_vat": "86030",
+        "vat": "17206",
+        "total": "103236",
+        "uncertain": []
+      },
+      "issues": [
+        {
+          "field": "items.1",
+          "rule": "line_sum",
+          "message": "Кількість × ціна не збігається із сумою.",
+          "severity": "error"
+        }
+      ],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 96804
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 83252
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.037743099965155125,
+        "extraction": 7.220656199962832,
+        "checks": 0.0003646000404842198
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 523,
+        "total_tokens": 3947
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "items.3.amount": "correct",
+      "items.3.name": "correct",
+      "items.3.price": "correct",
+      "items.3.quantity": "correct",
+      "items.3.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-05-photo.jpg",
+    "side": "1600",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 176202
+    },
+    "sent": {
+      "width": 1109,
+      "height": 1600,
+      "bytes": 184780
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-crop.jpg",
+    "side": "1600",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 718,
+      "bytes": 108891
+    },
+    "sent": {
+      "width": 1240,
+      "height": 718,
+      "bytes": 105331
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-06.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 170691
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 153255
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "iban",
+        "message": "IBAN має неправильний формат або контрольне число.",
+        "severity": "error"
+      },
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ],
+    "actual": {
+      "decision": "review",
+      "reasons": [
+        "IBAN має неправильний формат або контрольне число.",
+        "IBAN не збігається з довідником."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0962",
+        "date": "2026-09-15",
+        "valid_until": "2026-09-22",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA66 3510 0500 0020 6004 0177 2356 1"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір’я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон Х2, чорні",
+            "unit": "шт",
+            "quantity": "12",
+            "price": "2875",
+            "amount": "34500"
+          },
+          {
+            "name": "Амбушури змінні Оріон Х2 (пара)",
+            "unit": "шт",
+            "quantity": "30",
+            "price": "186",
+            "amount": "5580"
+          }
+        ],
+        "total_without_vat": "40080",
+        "vat": "8016",
+        "total": "48096",
+        "uncertain": []
+      },
+      "issues": [
+        {
+          "field": "supplier.iban",
+          "rule": "iban",
+          "message": "IBAN має неправильний формат або контрольне число.",
+          "severity": "error"
+        },
+        {
+          "field": "supplier.iban",
+          "rule": "reference",
+          "message": "IBAN не збігається з довідником.",
+          "severity": "error"
+        }
+      ],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 170691
+        },
+        "sent": {
+          "width": 1131,
+          "height": 1600,
+          "bytes": 153255
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.03975599998375401,
+        "extraction": 6.574782500043511,
+        "checks": 0.00047309999354183674
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 394,
+        "total_tokens": 3469
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "error",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "error",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "clean/rahunok-07.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 166644
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 153535
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "buyer.code",
+        "rule": "buyer",
+        "message": "Покупець не збігається з нашою компанією.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-08.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179039
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 173271
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/nakladna-09.png",
+    "side": "1600",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 169913
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 162165
+    },
+    "fixture_check": "reject",
+    "expected_decision": "reject",
+    "issues": [
+      {
+        "field": "document_type",
+        "rule": "type",
+        "message": "Документ не є рахунком.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "schema"
+  },
+  {
+    "file": "own/rahunok-02-own-blur.jpg",
+    "side": "1600",
+    "variant": "own-blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 75561
+    },
+    "sent": {
+      "width": 1131,
+      "height": 1600,
+      "bytes": 90750
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "own/phone-invoice-58.jpg",
+    "side": "1600",
+    "variant": "own-phone",
+    "original": {
+      "width": 2560,
+      "height": 1920,
+      "bytes": 1074561
+    },
+    "sent": {
+      "width": 1600,
+      "height": 1200,
+      "bytes": 360016
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "58",
+        "date": "2026-09-05",
+        "valid_until": "2026-09-12",
+        "supplier": {
+          "name": "ФОП Коваленко Ірина Петрівна",
+          "code": "3128704592",
+          "iban": "UA13 3220 0100 0002 6007 3152 0441 8"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Кабель USB-C — USB-C, 1 м",
+            "unit": "шт",
+            "quantity": "50",
+            "price": "89",
+            "amount": "4450"
+          },
+          {
+            "name": "Кабель USB-C — USB-C, 2 м",
+            "unit": "шт",
+            "quantity": "30",
+            "price": "118",
+            "amount": "3540"
+          },
+          {
+            "name": "Коробка картонна 30×20×10 см",
+            "unit": "шт",
+            "quantity": "200",
+            "price": "14.6",
+            "amount": "2920"
+          },
+          {
+            "name": "Пакет паперовий з логотипом",
+            "unit": "шт",
+            "quantity": "300",
+            "price": "3.95",
+            "amount": "1185"
+          }
+        ],
+        "total_without_vat": "12095",
+        "vat": "0",
+        "total": "12095",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 2560,
+          "height": 1920,
+          "bytes": 1074561
+        },
+        "sent": {
+          "width": 1600,
+          "height": 1200,
+          "bytes": 360016
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.10218809999059886,
+        "extraction": 6.741974200005643,
+        "checks": 0.0006444000173360109
+      },
+      "usage": {
+        "prompt_tokens": 1965,
+        "completion_tokens": 511,
+        "total_tokens": 3638
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "items.3.amount": "correct",
+      "items.3.name": "correct",
+      "items.3.price": "correct",
+      "items.3.quantity": "correct",
+      "items.3.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "clean/rahunok-01.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179639
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 112810
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-01-blur.jpg",
+    "side": "1200",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 92034
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 53601
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-01-lowres.jpg",
+    "side": "1200",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 27949
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 29288
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-01-jpeg.jpg",
+    "side": "1200",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 66954
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 113443
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-01-faded.jpg",
+    "side": "1200",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 95358
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 52354
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "ОА-0917",
+        "date": "2026-09-03",
+        "valid_until": "2026-09-10",
+        "supplier": {
+          "name": "ТОВ «Оріон Аудіо Дистрибуція»",
+          "code": "38124779",
+          "iban": "UA66 3510 0500 0002 6004 0177 2356 1"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Навушники бездротові Оріон X2, чорні",
+            "unit": "шт",
+            "quantity": "20",
+            "price": "2875",
+            "amount": "57500"
+          },
+          {
+            "name": "Навушники бездротові Оріон X2, білі",
+            "unit": "шт",
+            "quantity": "10",
+            "price": "2875",
+            "amount": "28750"
+          },
+          {
+            "name": "Чохол-зарядка для Оріон X2",
+            "unit": "шт",
+            "quantity": "15",
+            "price": "412.5",
+            "amount": "6187.5"
+          }
+        ],
+        "total_without_vat": "92437.5",
+        "vat": "18487.5",
+        "total": "110925",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 1240,
+          "height": 1754,
+          "bytes": 95358
+        },
+        "sent": {
+          "width": 848,
+          "height": 1200,
+          "bytes": 52354
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.03098490001866594,
+        "extraction": 5.498517600004561,
+        "checks": 0.0005774000310339034
+      },
+      "usage": {
+        "prompt_tokens": 1993,
+        "completion_tokens": 467,
+        "total_tokens": 3417
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  },
+  {
+    "file": "degraded/rahunok-01-photo.jpg",
+    "side": "1200",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 170172
+    },
+    "sent": {
+      "width": 832,
+      "height": 1200,
+      "bytes": 117333
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-01-crop.jpg",
+    "side": "1200",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 678,
+      "bytes": 102631
+    },
+    "sent": {
+      "width": 1200,
+      "height": 656,
+      "bytes": 107667
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "schema"
+  },
+  {
+    "file": "clean/rahunok-02.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 174163
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 109263
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-03.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 212004
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 145734
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-blur.jpg",
+    "side": "1200",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 112642
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 69399
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "schema"
+  },
+  {
+    "file": "degraded/rahunok-03-lowres.jpg",
+    "side": "1200",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 35519
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 37087
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-jpeg.jpg",
+    "side": "1200",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 82043
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 146833
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-faded.jpg",
+    "side": "1200",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 121740
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 68945
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-photo.jpg",
+    "side": "1200",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 193401
+    },
+    "sent": {
+      "width": 832,
+      "height": 1200,
+      "bytes": 133240
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-03-crop.jpg",
+    "side": "1200",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 950,
+      "bytes": 159843
+    },
+    "sent": {
+      "width": 1200,
+      "height": 919,
+      "bytes": 163800
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-04.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 177331
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 115967
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-05.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 178194
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 113626
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-blur.jpg",
+    "side": "1200",
+    "variant": "blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 93451
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 54886
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-lowres.jpg",
+    "side": "1200",
+    "variant": "lowres",
+    "original": {
+      "width": 396,
+      "height": 561,
+      "bytes": 28282
+    },
+    "sent": {
+      "width": 396,
+      "height": 561,
+      "bytes": 29425
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-jpeg.jpg",
+    "side": "1200",
+    "variant": "jpeg",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 68006
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 114672
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-faded.jpg",
+    "side": "1200",
+    "variant": "faded",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 96804
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 53328
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-photo.jpg",
+    "side": "1200",
+    "variant": "photo",
+    "original": {
+      "width": 1240,
+      "height": 1789,
+      "bytes": 176202
+    },
+    "sent": {
+      "width": 832,
+      "height": 1200,
+      "bytes": 121654
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "degraded/rahunok-05-crop.jpg",
+    "side": "1200",
+    "variant": "crop",
+    "original": {
+      "width": 1240,
+      "height": 718,
+      "bytes": 108891
+    },
+    "sent": {
+      "width": 1200,
+      "height": 695,
+      "bytes": 112564
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "total_without_vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "vat",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "total",
+        "rule": "required",
+        "message": "Поле відсутнє або не читається.",
+        "severity": "error"
+      },
+      {
+        "field": "items.1",
+        "rule": "line_sum",
+        "message": "Кількість × ціна не збігається із сумою.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-06.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 170691
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 102675
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "iban",
+        "message": "IBAN має неправильний формат або контрольне число.",
+        "severity": "error"
+      },
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-07.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 166644
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 103094
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "buyer.code",
+        "rule": "buyer",
+        "message": "Покупець не збігається з нашою компанією.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/rahunok-08.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 179039
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 116248
+    },
+    "fixture_check": "review",
+    "expected_decision": "review",
+    "issues": [
+      {
+        "field": "supplier.iban",
+        "rule": "reference",
+        "message": "IBAN не збігається з довідником.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "clean/nakladna-09.png",
+    "side": "1200",
+    "variant": "clean",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 169913
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 108179
+    },
+    "fixture_check": "reject",
+    "expected_decision": "reject",
+    "issues": [
+      {
+        "field": "document_type",
+        "rule": "type",
+        "message": "Документ не є рахунком.",
+        "severity": "error"
+      }
+    ],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "own/rahunok-02-own-blur.jpg",
+    "side": "1200",
+    "variant": "own-blur",
+    "original": {
+      "width": 1240,
+      "height": 1754,
+      "bytes": 75561
+    },
+    "sent": {
+      "width": 848,
+      "height": 1200,
+      "bytes": 60216
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "model_error": "rate_limit"
+  },
+  {
+    "file": "own/phone-invoice-58.jpg",
+    "side": "1200",
+    "variant": "own-phone",
+    "original": {
+      "width": 2560,
+      "height": 1920,
+      "bytes": 1074561
+    },
+    "sent": {
+      "width": 1200,
+      "height": 900,
+      "bytes": 192084
+    },
+    "fixture_check": "auto",
+    "expected_decision": "auto",
+    "issues": [],
+    "actual": {
+      "decision": "auto",
+      "reasons": [
+        "Перевірки пройдено."
+      ],
+      "document": {
+        "document_type": "рахунок",
+        "number": "58",
+        "date": "2026-09-05",
+        "valid_until": "2026-09-12",
+        "supplier": {
+          "name": "ФОП Коваленко Ірина Петрівна",
+          "code": "3128704592",
+          "iban": "UA13 3220 0100 0002 6007 3152 0441 8"
+        },
+        "buyer": {
+          "name": "ТОВ «Сузір'я Рітейл»",
+          "code": "44172914"
+        },
+        "items": [
+          {
+            "name": "Кабель USB-C — USB-C, 1 м",
+            "unit": "шт",
+            "quantity": "50",
+            "price": "89",
+            "amount": "4450"
+          },
+          {
+            "name": "Кабель USB-C — USB-C, 2 м",
+            "unit": "шт",
+            "quantity": "30",
+            "price": "118",
+            "amount": "3540"
+          },
+          {
+            "name": "Коробка картонна 30×20×10 см",
+            "unit": "шт",
+            "quantity": "200",
+            "price": "14.6",
+            "amount": "2920"
+          },
+          {
+            "name": "Пакет паперовий з логотипом",
+            "unit": "шт",
+            "quantity": "300",
+            "price": "3.95",
+            "amount": "1185"
+          }
+        ],
+        "total_without_vat": "12095",
+        "vat": "0",
+        "total": "12095",
+        "uncertain": []
+      },
+      "issues": [],
+      "image": {
+        "original": {
+          "width": 2560,
+          "height": 1920,
+          "bytes": 1074561
+        },
+        "sent": {
+          "width": 1200,
+          "height": 900,
+          "bytes": 192084
+        }
+      },
+      "model": "gemini-3-flash-preview",
+      "elapsed": {
+        "prepare": 0.0899154000217095,
+        "extraction": 7.470629299990833,
+        "checks": 0.000480000046081841
+      },
+      "usage": {
+        "prompt_tokens": 1965,
+        "completion_tokens": 511,
+        "total_tokens": 3877
+      }
+    },
+    "fields": {
+      "buyer.code": "correct",
+      "buyer.name": "correct",
+      "date": "correct",
+      "document_type": "correct",
+      "items.0.amount": "correct",
+      "items.0.name": "correct",
+      "items.0.price": "correct",
+      "items.0.quantity": "correct",
+      "items.0.unit": "correct",
+      "items.1.amount": "correct",
+      "items.1.name": "correct",
+      "items.1.price": "correct",
+      "items.1.quantity": "correct",
+      "items.1.unit": "correct",
+      "items.2.amount": "correct",
+      "items.2.name": "correct",
+      "items.2.price": "correct",
+      "items.2.quantity": "correct",
+      "items.2.unit": "correct",
+      "items.3.amount": "correct",
+      "items.3.name": "correct",
+      "items.3.price": "correct",
+      "items.3.quantity": "correct",
+      "items.3.unit": "correct",
+      "number": "correct",
+      "supplier.code": "correct",
+      "supplier.iban": "correct",
+      "supplier.name": "correct",
+      "total": "correct",
+      "total_without_vat": "correct",
+      "valid_until": "correct",
+      "vat": "correct"
+    },
+    "decision_ok": true,
+    "silent_error": false
+  }
+]

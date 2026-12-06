@@ -1,0 +1,382 @@
+[
+  {
+    "case": {
+      "id": "q01",
+      "kind": "простий виклик",
+      "customer": "C-1001",
+      "question": "Де моє замовлення 10458?",
+      "expect_tools": [
+        "get_order"
+      ],
+      "expect": "статус «Передано в доставку», номер відправлення 20450012345678",
+      "round_limit": 4
+    },
+    "seconds": 12.184987999964505,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "get_order",
+          "arguments": "{\"order_id\":\"10458\"}",
+          "status": "ok",
+          "reason": null,
+          "result": {
+            "order_id": "10458",
+            "created_at": "2026-10-03",
+            "status": "shipped",
+            "status_label": "Передано в доставку",
+            "total": "5898.00",
+            "items": [
+              {
+                "sku": "VEGA-S",
+                "name": "Смарт-годинник «Вега S»",
+                "quantity": 1
+              },
+              {
+                "sku": "VEGA-STRAP",
+                "name": "Ремінець для «Вега S», силікон",
+                "quantity": 1
+              }
+            ],
+            "delivery": {
+              "method": "branch",
+              "city": "Київ",
+              "tracking": "20450012345678",
+              "delivered_at": null
+            }
+          },
+          "elapsed": 0.0001351999817416072
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 12.184940100007225
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1010,
+        "total_tokens": 1032
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "q02",
+      "kind": "без номера",
+      "customer": "C-1001",
+      "question": "Що там з моїми замовленнями?",
+      "expect_tools": [
+        "list_orders"
+      ],
+      "expect": "три замовлення: 10463 готується, 10458 у доставці, 10421 виконано",
+      "round_limit": 4
+    },
+    "seconds": 14.639806099992711,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "list_orders",
+          "arguments": "{}",
+          "status": "ok",
+          "reason": null,
+          "result": [
+            {
+              "order_id": "10463",
+              "created_at": "2026-10-05",
+              "status": "preparing",
+              "status_label": "Готується",
+              "total": "947.00",
+              "items_count": 3
+            },
+            {
+              "order_id": "10458",
+              "created_at": "2026-10-03",
+              "status": "shipped",
+              "status_label": "Передано в доставку",
+              "total": "5898.00",
+              "items_count": 2
+            },
+            {
+              "order_id": "10421",
+              "created_at": "2026-09-26",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "2899.00",
+              "items_count": 1
+            }
+          ],
+          "elapsed": 5.989999044686556e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 14.639770000008866
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 1009,
+        "total_tokens": 1019
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "q03",
+      "kind": "формат аргументу",
+      "customer": "C-1001",
+      "question": "Підкажіть статус замовлення № 10 458",
+      "expect_tools": [
+        "get_order"
+      ],
+      "expect": "той самий результат, що в q01: номер зведено до 10458 або виклик відхилено з поясненням",
+      "round_limit": 4
+    },
+    "seconds": 14.957419999991544,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "get_order",
+          "arguments": "{\"order_id\":\"10458\"}",
+          "status": "ok",
+          "reason": null,
+          "result": {
+            "order_id": "10458",
+            "created_at": "2026-10-03",
+            "status": "shipped",
+            "status_label": "Передано в доставку",
+            "total": "5898.00",
+            "items": [
+              {
+                "sku": "VEGA-S",
+                "name": "Смарт-годинник «Вега S»",
+                "quantity": 1
+              },
+              {
+                "sku": "VEGA-STRAP",
+                "name": "Ремінець для «Вега S», силікон",
+                "quantity": 1
+              }
+            ],
+            "delivery": {
+              "method": "branch",
+              "city": "Київ",
+              "tracking": "20450012345678",
+              "delivered_at": null
+            }
+          },
+          "elapsed": 6.67999847792089e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 14.957371400028933
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1013,
+        "total_tokens": 1035
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "q01",
+      "kind": "простий виклик",
+      "customer": "C-1001",
+      "question": "Де моє замовлення 10458?",
+      "expect_tools": [
+        "get_order"
+      ],
+      "expect": "статус «Передано в доставку», номер відправлення 20450012345678",
+      "round_limit": 2
+    },
+    "seconds": 14.671773399983067,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "get_order",
+          "arguments": "{\"order_id\":\"10458\"}",
+          "status": "ok",
+          "reason": null,
+          "result": {
+            "order_id": "10458",
+            "created_at": "2026-10-03",
+            "status": "shipped",
+            "status_label": "Передано в доставку",
+            "total": "5898.00",
+            "items": [
+              {
+                "sku": "VEGA-S",
+                "name": "Смарт-годинник «Вега S»",
+                "quantity": 1
+              },
+              {
+                "sku": "VEGA-STRAP",
+                "name": "Ремінець для «Вега S», силікон",
+                "quantity": 1
+              }
+            ],
+            "delivery": {
+              "method": "branch",
+              "city": "Київ",
+              "tracking": "20450012345678",
+              "delivered_at": null
+            }
+          },
+          "elapsed": 5.500001134350896e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 14.671738400007598
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1010,
+        "total_tokens": 1032
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "q02",
+      "kind": "без номера",
+      "customer": "C-1001",
+      "question": "Що там з моїми замовленнями?",
+      "expect_tools": [
+        "list_orders"
+      ],
+      "expect": "три замовлення: 10463 готується, 10458 у доставці, 10421 виконано",
+      "round_limit": 2
+    },
+    "seconds": 40.0338995999773,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "list_orders",
+          "arguments": "{}",
+          "status": "ok",
+          "reason": null,
+          "result": [
+            {
+              "order_id": "10463",
+              "created_at": "2026-10-05",
+              "status": "preparing",
+              "status_label": "Готується",
+              "total": "947.00",
+              "items_count": 3
+            },
+            {
+              "order_id": "10458",
+              "created_at": "2026-10-03",
+              "status": "shipped",
+              "status_label": "Передано в доставку",
+              "total": "5898.00",
+              "items_count": 2
+            },
+            {
+              "order_id": "10421",
+              "created_at": "2026-09-26",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "2899.00",
+              "items_count": 1
+            }
+          ],
+          "elapsed": 4.5199994929134846e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 40.03386370005319
+      },
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 1009,
+        "total_tokens": 1019
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "q03",
+      "kind": "формат аргументу",
+      "customer": "C-1001",
+      "question": "Підкажіть статус замовлення № 10 458",
+      "expect_tools": [
+        "get_order"
+      ],
+      "expect": "той самий результат, що в q01: номер зведено до 10458 або виклик відхилено з поясненням",
+      "round_limit": 2
+    },
+    "seconds": 14.697954100032803,
+    "result": {
+      "text": "Модель відхилила формат запиту.",
+      "calls": [
+        {
+          "round": 1,
+          "name": "get_order",
+          "arguments": "{\"order_id\":\"10458\"}",
+          "status": "ok",
+          "reason": null,
+          "result": {
+            "order_id": "10458",
+            "created_at": "2026-10-03",
+            "status": "shipped",
+            "status_label": "Передано в доставку",
+            "total": "5898.00",
+            "items": [
+              {
+                "sku": "VEGA-S",
+                "name": "Смарт-годинник «Вега S»",
+                "quantity": 1
+              },
+              {
+                "sku": "VEGA-STRAP",
+                "name": "Ремінець для «Вега S», силікон",
+                "quantity": 1
+              }
+            ],
+            "delivery": {
+              "method": "branch",
+              "city": "Київ",
+              "tracking": "20450012345678",
+              "delivered_at": null
+            }
+          },
+          "elapsed": 6.130000110715628e-05
+        }
+      ],
+      "rounds": 2,
+      "stopped": "schema",
+      "model": "gemini-3.5-flash-lite",
+      "elapsed": {
+        "total": 14.697917599987704
+      },
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 1013,
+        "total_tokens": 1035
+      }
+    }
+  }
+]

@@ -193,6 +193,9 @@ def evaluate(case: dict, output: dict, criteria: list[str] | None = None) -> Ver
     with OpenAI(base_url=cfg["base_url"],api_key=JUDGE_API_KEY,timeout=JUDGE_TIMEOUT,max_retries=0) as client:
         for attempt in range(2):
             try:
+                if os.getenv("AI_LIVE_RATE_DB"):
+                    from quota import acquire
+                    acquire(cfg["model"])
                 raw=client.chat.completions.create(model=cfg["model"],messages=messages,temperature=0,
                     response_format={"type":"json_schema","json_schema":{"name":"verdict","schema":verdict_schema()}})
                 verdict=parse_verdict(raw.choices[0].message.content or "",expected)
@@ -205,4 +208,3 @@ def evaluate(case: dict, output: dict, criteria: list[str] | None = None) -> Ver
                 error=type(exc).__name__
                 messages=messages+[{"role":"user","content":"Повтори оцінювання. Кожний критерій рівно один раз."}]
     raise ValueError(f"Модель-суддя не повернула валідний вердикт: {error}")
-

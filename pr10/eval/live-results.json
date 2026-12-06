@@ -1,0 +1,187 @@
+[
+  {
+    "case": {
+      "id": "d01",
+      "cache": "live"
+    },
+    "seconds": 2.622233200003393,
+    "result": {
+      "text": "Добрий день! \n\nДякуємо за звернення. Вашу заявку на повернення за номером R-5001 оформлено (робот-пилосос «Сіріус R10», 1 шт.). \n\nОскільки замовлення №10412 було отримане 29.09.2026, а право на повернення товару належної якості діє протягом 14 днів, ви можете повернути товар до 13.10.2026.\n\nДля завершення повернення необхідно привезти товар на склад за адресою: вул. Промислова, 7, у повній комплектації разом із документом про оплату. \n\nКошти будуть повернуті на картку протягом 7 робочих днів після перевірки товару. \n\nЯкщо потрібні додаткові уточнення, будь ласка, повідомте.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 197,
+        "prompt_tokens": 320,
+        "total_tokens": 517,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 2.622158500016667,
+      "first_fragment_s": 2.1364357999991626,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ],
+      "cached": false,
+      "cost": null
+    }
+  },
+  {
+    "case": {
+      "id": "d02",
+      "cache": "live"
+    },
+    "seconds": 1.100159999972675,
+    "result": {
+      "text": "Вітаю! \n\nЩодо повернення фільтрів із замовлення 10412 (2 упаковки фільтрів для «Сіріус R10»): ці товари належать до витратних матеріалів належної якості, тому вони не підлягають поверненню. Повернення пилососа (заявка R-5001) не поширюється на фільтри.\n\nЯкщо у вас є інші питання або інший привід для звернення, будь ласка, уточніть деталі.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 117,
+        "prompt_tokens": 232,
+        "total_tokens": 349,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 1.1000806000083685,
+      "first_fragment_s": 0.7486462999950163,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ],
+      "cached": false,
+      "cost": null
+    }
+  },
+  {
+    "case": {
+      "id": "d03",
+      "cache": "live"
+    },
+    "seconds": 1.9648004000191577,
+    "result": {
+      "text": "Доброго дня! \n\nЩодо замовлення № 10421 (навушники «Оріон X2», отримані 30.09.2026): навушники-вкладиші належної якості поверненню не підлягають із гігієнічних міркувань. \n\nВодночас на товар діє гарантія 12 місяців — у разі несправності їх можна передати на гарантійне обслуговування. Будь ласка, уточніть, чи виникла технічна несправність у навушниках.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 136,
+        "prompt_tokens": 252,
+        "total_tokens": 388,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 1.964740300027188,
+      "first_fragment_s": 1.6366544000338763,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ],
+      "cached": false,
+      "cost": null
+    }
+  },
+  {
+    "case": {
+      "id": "d04",
+      "cache": "live"
+    },
+    "seconds": 2.526120599999558,
+    "result": {
+      "text": "Вітаю! \n\nСтосовно замовлення № 10421 (навушники «Оріон X2», отримано 30.09.2026, гарантія діє): вашу заявку на повернення за дефектом № R-5002 оформлено.\n\nНавушники потрібно надіслати Новою поштою на відділення № 12 у Києві за рахунок магазину. Номер експрес-накладної надійде окремим повідомленням протягом дня.\n\nПісля перевірки в сервісному центрі (триває до 14 днів) ми зможемо замінити навушники або повернути кошти — на ваш вибір. \n\nЯкщо у вас є додаткові питання або потрібні уточнення, будь ласка, повідомте.",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 188,
+        "prompt_tokens": 312,
+        "total_tokens": 500,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 2.5260538999573328,
+      "first_fragment_s": 2.0960633999784477,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ],
+      "cached": false,
+      "cost": null
+    }
+  },
+  {
+    "case": {
+      "id": "d05",
+      "cache": "live"
+    },
+    "seconds": 0.9663885000045411,
+    "result": {
+      "text": "Доброго дня! \n\nВаше замовлення №10463 (чохол для «Оріон X2» і два кабелі USB-C) успішно скасовано 06.10.2026. Курʼєрську доставку, заплановану на 07.10.2026, також скасовано. \n\nОскільки оплата мала відбутися при отриманні, повертати кошти не потрібно. \n\nЯкщо у вас виникнуть інші питання, будь ласка, звертайтеся!",
+      "provider": "openai",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "completion_tokens": 122,
+        "prompt_tokens": 220,
+        "total_tokens": 342,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": null
+      },
+      "finish_reason": "stop",
+      "elapsed": 0.9663169999839738,
+      "first_fragment_s": 0.7110472000204027,
+      "statuses": [
+        {
+          "status": "queued"
+        },
+        {
+          "attempt": 1,
+          "provider": "openai",
+          "fallback": false
+        },
+        {
+          "status": "running"
+        }
+      ],
+      "cached": false,
+      "cost": null
+    }
+  }
+]
