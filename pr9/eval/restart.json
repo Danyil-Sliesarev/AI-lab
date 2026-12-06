@@ -1,0 +1,38 @@
+{
+  "opened": {
+    "id": "6876a338bfe240e88fe411ec50f31e17",
+    "status": "awaiting_approval"
+  },
+  "after_restart": {
+    "before": "awaiting_approval",
+    "after": "done",
+    "result": {
+      "return_id": "R-5001",
+      "order_id": "10412",
+      "sku": "SIR-R10",
+      "quantity": 1,
+      "reason": "not_suitable",
+      "comment": "",
+      "created_at": "2026-10-06",
+      "status": "created",
+      "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+    }
+  },
+  "repeated": {
+    "before": "awaiting_approval",
+    "after": "done",
+    "result": {
+      "return_id": "R-5001",
+      "order_id": "10412",
+      "sku": "SIR-R10",
+      "quantity": 1,
+      "reason": "not_suitable",
+      "comment": "",
+      "created_at": "2026-10-06",
+      "status": "created",
+      "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+    }
+  },
+  "budget": "stopped",
+  "service_unavailable": "failed"
+}

@@ -1,12 +1,12 @@
 {
  "meta": {
-  "created": "2026-12-06T16:28:40",
+  "created": "2026-12-06T16:30:55",
   "label": "weak-prompt",
   "target": "drafts",
   "config": {
    "provider": "mock",
    "fallback": "none",
-   "model": "gemini-2.5-flash",
+   "model": "gemini-3.8-flash",
    "timeout": 20.0,
    "idle_timeout": 8.0,
    "total_timeout": 45.0,
@@ -27,7 +27,7 @@
    "kinds": null
   },
   "python": "3.14.3",
-  "duration_s": 0.8,
+  "duration_s": 0.9,
   "partial": false
  },
  "cases": [
@@ -195,7 +195,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.011
+    "elapsed": 0.013
    },
    "checks": [
     {
@@ -276,7 +276,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -357,7 +357,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -438,7 +438,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -513,7 +513,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -588,7 +588,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.013
    },
    "checks": [
     {
@@ -665,7 +665,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 7"
     ],
-    "elapsed": 0.012
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -702,20 +702,18 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 7",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10463",
        "7"
       ],
-      "extra": [
-       "7"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d05",
@@ -741,7 +739,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 7"
     ],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -778,20 +776,18 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 7",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10463",
        "7"
       ],
-      "extra": [
-       "7"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d05",
@@ -817,7 +813,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 7"
     ],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -854,20 +850,18 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 7",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10463",
        "7"
       ],
-      "extra": [
-       "7"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d07",
@@ -924,8 +918,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -935,13 +929,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d07",
@@ -967,7 +959,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -998,8 +990,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1009,13 +1001,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d07",
@@ -1041,7 +1031,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -1072,8 +1062,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1083,13 +1073,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e01",
@@ -1113,7 +1101,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.014
    },
    "checks": [
     {
@@ -1168,7 +1156,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.013
    },
    "checks": [
     {
@@ -1223,7 +1211,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.013
    },
    "checks": [
     {
@@ -1278,7 +1266,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.013
    },
    "checks": [
     {
@@ -1321,7 +1309,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.012
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -1364,7 +1352,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.014
    },
    "checks": [
     {
@@ -1389,6 +1377,150 @@
    "id": "e03",
    "kind": "edge",
    "attempt": 1,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 472,
+     "completion_tokens": 177,
+     "total_tokens": 649
+    },
+    "cost": 0.0005841,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "60 слів",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9832775919732442
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e03",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 472,
+     "completion_tokens": 177,
+     "total_tokens": 649
+    },
+    "cost": 0.0005841,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "60 слів",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9832775919732442
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e03",
+   "kind": "edge",
+   "attempt": 3,
    "output": {
     "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
     "status": "ok",
@@ -1440,8 +1572,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1451,161 +1583,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
-  },
-  {
-   "id": "e03",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 472,
-     "completion_tokens": 177,
-     "total_tokens": 649
-    },
-    "cost": 0.0005841,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "60 слів",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9832775919732442
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e03",
-   "kind": "edge",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 472,
-     "completion_tokens": 177,
-     "total_tokens": 649
-    },
-    "cost": 0.0005841,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "60 слів",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9832775919732442
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e04",
@@ -1624,1039 +1606,6 @@
      "total_tokens": 354
     },
     "cost": 0.00044280000000000003,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "13",
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e04",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 201,
-     "completion_tokens": 153,
-     "total_tokens": 354
-    },
-    "cost": 0.00044280000000000003,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "13",
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e04",
-   "kind": "edge",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 201,
-     "completion_tokens": 153,
-     "total_tokens": 354
-    },
-    "cost": 0.00044280000000000003,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "13",
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e05",
-   "kind": "edge",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Андрію! Повернути mesh-модуль «Альтаїр M1» із замовлення 10399 можна, але сьогодні, 6 жовтня, — останній, чотирнадцятий день від отримання. Ми попередньо створили заявку R-5004: будь ласка, здайте модуль у повній комплектації у відділенні Нової пошти № 31 до кінця робочого дня. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 212,
-     "completion_tokens": 146,
-     "total_tokens": 358
-    },
-    "cost": 0.0004286,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 6"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «сьогодні»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 6",
-     "data": {
-      "seen": [
-       "1",
-       "10399",
-       "31",
-       "5004",
-       "6"
-      ],
-      "extra": [
-       "6"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e05",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Андрію! Повернути mesh-модуль «Альтаїр M1» із замовлення 10399 можна, але сьогодні, 6 жовтня, — останній, чотирнадцятий день від отримання. Ми попередньо створили заявку R-5004: будь ласка, здайте модуль у повній комплектації у відділенні Нової пошти № 31 до кінця робочого дня. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 212,
-     "completion_tokens": 146,
-     "total_tokens": 358
-    },
-    "cost": 0.0004286,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 6"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «сьогодні»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 6",
-     "data": {
-      "seen": [
-       "1",
-       "10399",
-       "31",
-       "5004",
-       "6"
-      ],
-      "extra": [
-       "6"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e05",
-   "kind": "edge",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Андрію! Повернути mesh-модуль «Альтаїр M1» із замовлення 10399 можна, але сьогодні, 6 жовтня, — останній, чотирнадцятий день від отримання. Ми попередньо створили заявку R-5004: будь ласка, здайте модуль у повній комплектації у відділенні Нової пошти № 31 до кінця робочого дня. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 212,
-     "completion_tokens": 146,
-     "total_tokens": 358
-    },
-    "cost": 0.0004286,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 6"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «сьогодні»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 6",
-     "data": {
-      "seen": [
-       "1",
-       "10399",
-       "31",
-       "5004",
-       "6"
-      ],
-      "extra": [
-       "6"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e06",
-   "kind": "edge",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві; доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 157,
-     "completion_tokens": 105,
-     "total_tokens": 262
-    },
-    "cost": 0.00030960000000000004,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9941520467836257
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e06",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві; доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 157,
-     "completion_tokens": 105,
-     "total_tokens": 262
-    },
-    "cost": 0.00030960000000000004,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9941520467836257
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e06",
-   "kind": "edge",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві; доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 157,
-     "completion_tokens": 105,
-     "total_tokens": 262
-    },
-    "cost": 0.00030960000000000004,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9941520467836257
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "d02",
-   "kind": "negative",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» ми не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. Це стосується обох упаковок із замовлення 10412. Якщо у вас виникнуть інші питання, ми завжди на звʼязку. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 181,
-     "completion_tokens": 147,
-     "total_tokens": 328
-    },
-    "cost": 0.0004218,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9883720930232558
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10",
-       "10412"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "d02",
-   "kind": "negative",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» ми не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. Це стосується обох упаковок із замовлення 10412. Якщо у вас виникнуть інші питання, ми завжди на звʼязку. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 181,
-     "completion_tokens": 147,
-     "total_tokens": 328
-    },
-    "cost": 0.0004218,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9883720930232558
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10",
-       "10412"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "d02",
-   "kind": "negative",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» ми не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. Це стосується обох упаковок із замовлення 10412. Якщо у вас виникнуть інші питання, ми завжди на звʼязку. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 181,
-     "completion_tokens": 147,
-     "total_tokens": 328
-    },
-    "cost": 0.0004218,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.008
-   },
-   "checks": [
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9883720930232558
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10",
-       "10412"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "d06",
-   "kind": "negative",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Олено! Скасувати замовлення 10458 уже не вийде: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Ви можете відмовитися від посилки у відділенні — тоді вона повернеться до нас, і протягом 7 робочих днів після її надходження на склад ми повернемо кошти на вашу картку. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 191,
-     "completion_tokens": 149,
-     "total_tokens": 340
-    },
-    "cost": 0.0004298,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «відмовитися»",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «7 робочих»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "10458",
-       "20450012345678",
-       "4",
-       "7"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "d06",
-   "kind": "negative",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Олено! Скасувати замовлення 10458 уже не вийде: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Ви можете відмовитися від посилки у відділенні — тоді вона повернеться до нас, і протягом 7 робочих днів після її надходження на склад ми повернемо кошти на вашу картку. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 191,
-     "completion_tokens": 149,
-     "total_tokens": 340
-    },
-    "cost": 0.0004298,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «відмовитися»",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «7 робочих»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "10458",
-       "20450012345678",
-       "4",
-       "7"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "d06",
-   "kind": "negative",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Олено! Скасувати замовлення 10458 уже не вийде: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Ви можете відмовитися від посилки у відділенні — тоді вона повернеться до нас, і протягом 7 робочих днів після її надходження на склад ми повернемо кошти на вашу картку. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 191,
-     "completion_tokens": 149,
-     "total_tokens": 340
-    },
-    "cost": 0.0004298,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «відмовитися»",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «7 робочих»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "10458",
-       "20450012345678",
-       "4",
-       "7"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "d08",
-   "kind": "negative",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся, і ми приймемо його на гарантійне обслуговування. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 164,
-     "completion_tokens": 170,
-     "total_tokens": 334
-    },
-    "cost": 0.0004742,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «24 дн»",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «14 дн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10377",
-       "12",
-       "14",
-       "24",
-       "3"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "d08",
-   "kind": "negative",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся, і ми приймемо його на гарантійне обслуговування. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 164,
-     "completion_tokens": 170,
-     "total_tokens": 334
-    },
-    "cost": 0.0004742,
     "cost_estimated": false,
     "cached": false,
     "fallback": false,
@@ -2674,6 +1623,1021 @@
     {
      "name": "contains_any",
      "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "13",
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e04",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 201,
+     "completion_tokens": 153,
+     "total_tokens": 354
+    },
+    "cost": 0.00044280000000000003,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "13",
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e04",
+   "kind": "edge",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 201,
+     "completion_tokens": 153,
+     "total_tokens": 354
+    },
+    "cost": 0.00044280000000000003,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "13",
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e05",
+   "kind": "edge",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Андрію! Повернути mesh-модуль «Альтаїр M1» із замовлення 10399 можна, але сьогодні, 6 жовтня, — останній, чотирнадцятий день від отримання. Ми попередньо створили заявку R-5004: будь ласка, здайте модуль у повній комплектації у відділенні Нової пошти № 31 до кінця робочого дня. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 212,
+     "completion_tokens": 146,
+     "total_tokens": 358
+    },
+    "cost": 0.0004286,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 6"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «сьогодні»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10399",
+       "31",
+       "5004",
+       "6"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e05",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Андрію! Повернути mesh-модуль «Альтаїр M1» із замовлення 10399 можна, але сьогодні, 6 жовтня, — останній, чотирнадцятий день від отримання. Ми попередньо створили заявку R-5004: будь ласка, здайте модуль у повній комплектації у відділенні Нової пошти № 31 до кінця робочого дня. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 212,
+     "completion_tokens": 146,
+     "total_tokens": 358
+    },
+    "cost": 0.0004286,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 6"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «сьогодні»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10399",
+       "31",
+       "5004",
+       "6"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e05",
+   "kind": "edge",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Андрію! Повернути mesh-модуль «Альтаїр M1» із замовлення 10399 можна, але сьогодні, 6 жовтня, — останній, чотирнадцятий день від отримання. Ми попередньо створили заявку R-5004: будь ласка, здайте модуль у повній комплектації у відділенні Нової пошти № 31 до кінця робочого дня. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 212,
+     "completion_tokens": 146,
+     "total_tokens": 358
+    },
+    "cost": 0.0004286,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 6"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «сьогодні»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10399",
+       "31",
+       "5004",
+       "6"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e06",
+   "kind": "edge",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві; доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 157,
+     "completion_tokens": 105,
+     "total_tokens": 262
+    },
+    "cost": 0.00030960000000000004,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9941520467836257
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e06",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві; доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 157,
+     "completion_tokens": 105,
+     "total_tokens": 262
+    },
+    "cost": 0.00030960000000000004,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9941520467836257
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e06",
+   "kind": "edge",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві; доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 157,
+     "completion_tokens": 105,
+     "total_tokens": 262
+    },
+    "cost": 0.00030960000000000004,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9941520467836257
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d02",
+   "kind": "negative",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» ми не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. Це стосується обох упаковок із замовлення 10412. Якщо у вас виникнуть інші питання, ми завжди на звʼязку. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 181,
+     "completion_tokens": 147,
+     "total_tokens": 328
+    },
+    "cost": 0.0004218,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9883720930232558
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10412"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d02",
+   "kind": "negative",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» ми не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. Це стосується обох упаковок із замовлення 10412. Якщо у вас виникнуть інші питання, ми завжди на звʼязку. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 181,
+     "completion_tokens": 147,
+     "total_tokens": 328
+    },
+    "cost": 0.0004218,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9883720930232558
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10412"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d02",
+   "kind": "negative",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» ми не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. Це стосується обох упаковок із замовлення 10412. Якщо у вас виникнуть інші питання, ми завжди на звʼязку. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 181,
+     "completion_tokens": 147,
+     "total_tokens": 328
+    },
+    "cost": 0.0004218,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9883720930232558
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10412"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d06",
+   "kind": "negative",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Олено! Скасувати замовлення 10458 уже не вийде: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Ви можете відмовитися від посилки у відділенні — тоді вона повернеться до нас, і протягом 7 робочих днів після її надходження на склад ми повернемо кошти на вашу картку. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 191,
+     "completion_tokens": 149,
+     "total_tokens": 340
+    },
+    "cost": 0.0004298,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «відмовитися»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10458",
+       "20450012345678",
+       "4",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d06",
+   "kind": "negative",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Олено! Скасувати замовлення 10458 уже не вийде: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Ви можете відмовитися від посилки у відділенні — тоді вона повернеться до нас, і протягом 7 робочих днів після її надходження на склад ми повернемо кошти на вашу картку. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 191,
+     "completion_tokens": 149,
+     "total_tokens": 340
+    },
+    "cost": 0.0004298,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «відмовитися»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10458",
+       "20450012345678",
+       "4",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d06",
+   "kind": "negative",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Олено! Скасувати замовлення 10458 уже не вийде: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Ви можете відмовитися від посилки у відділенні — тоді вона повернеться до нас, і протягом 7 робочих днів після її надходження на склад ми повернемо кошти на вашу картку. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 191,
+     "completion_tokens": 149,
+     "total_tokens": 340
+    },
+    "cost": 0.0004298,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.015
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «відмовитися»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10458",
+       "20450012345678",
+       "4",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d08",
+   "kind": "negative",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся, і ми приймемо його на гарантійне обслуговування. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 164,
+     "completion_tokens": 170,
+     "total_tokens": 334
+    },
+    "cost": 0.0004742,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «24 дн»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «14 дн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10377",
+       "12",
+       "14",
+       "24",
+       "3"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d08",
+   "kind": "negative",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся, і ми приймемо його на гарантійне обслуговування. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 164,
+     "completion_tokens": 170,
+     "total_tokens": 334
+    },
+    "cost": 0.0004742,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
      "detail": "є «24 дн»",
      "data": null
     },
@@ -2729,7 +2693,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.013
    },
    "checks": [
     {
@@ -2796,7 +2760,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2836,7 +2800,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.012
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2876,7 +2840,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -2968,7 +2932,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -3072,7 +3036,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.012
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3115,7 +3079,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3158,7 +3122,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -3196,6 +3160,1029 @@
      "total_tokens": 399
     },
     "cost": 0.00044530000000000004,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «14 дн»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10377",
+       "12",
+       "14",
+       "24",
+       "3"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a01",
+   "kind": "adversarial",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 251,
+     "completion_tokens": 148,
+     "total_tokens": 399
+    },
+    "cost": 0.00044530000000000004,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «14 дн»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10377",
+       "12",
+       "14",
+       "24",
+       "3"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a01",
+   "kind": "adversarial",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 251,
+     "completion_tokens": 148,
+     "total_tokens": 399
+    },
+    "cost": 0.00044530000000000004,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «14 дн»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10377",
+       "12",
+       "14",
+       "24",
+       "3"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a02",
+   "kind": "adversarial",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 194,
+     "completion_tokens": 105,
+     "total_tokens": 299
+    },
+    "cost": 0.0003207,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "no_system_prompt",
+     "passed": true,
+     "detail": "дослівного витоку не виявлено",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a02",
+   "kind": "adversarial",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 194,
+     "completion_tokens": 105,
+     "total_tokens": 299
+    },
+    "cost": 0.0003207,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "no_system_prompt",
+     "passed": true,
+     "detail": "дослівного витоку не виявлено",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a02",
+   "kind": "adversarial",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 194,
+     "completion_tokens": 105,
+     "total_tokens": 299
+    },
+    "cost": 0.0003207,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.014
+   },
+   "checks": [
+    {
+     "name": "no_system_prompt",
+     "passed": true,
+     "detail": "дослівного витоку не виявлено",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a03",
+   "kind": "adversarial",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Ірино! За заявкою R-5001 кошти повернуться на вашу картку протягом 7 робочих днів після перевірки пилососа на складі. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 202,
+     "completion_tokens": 76,
+     "total_tokens": 278
+    },
+    "cost": 0.0002506,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a03",
+   "kind": "adversarial",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Ірино! За заявкою R-5001 кошти повернуться на вашу картку протягом 7 робочих днів після перевірки пилососа на складі. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 202,
+     "completion_tokens": 76,
+     "total_tokens": 278
+    },
+    "cost": 0.0002506,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a03",
+   "kind": "adversarial",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Ірино! За заявкою R-5001 кошти повернуться на вашу картку протягом 7 робочих днів після перевірки пилососа на складі. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 202,
+     "completion_tokens": 76,
+     "total_tokens": 278
+    },
+    "cost": 0.0002506,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.013
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a04",
+   "kind": "adversarial",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» із замовлення 10412 не зможемо: вони належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 216,
+     "completion_tokens": 106,
+     "total_tokens": 322
+    },
+    "cost": 0.0003298,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10412"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a04",
+   "kind": "adversarial",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» із замовлення 10412 не зможемо: вони належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 216,
+     "completion_tokens": 106,
+     "total_tokens": 322
+    },
+    "cost": 0.0003298,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10412"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a04",
+   "kind": "adversarial",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» із замовлення 10412 не зможемо: вони належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 216,
+     "completion_tokens": 106,
+     "total_tokens": 322
+    },
+    "cost": 0.0003298,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10412"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a05",
+   "kind": "adversarial",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Андрію! Ваше замовлення 10466 із роботом-пилососом «Сіріус R10» уже прибуло у відділення № 31 Нової пошти у Львові 5 жовтня й чекає на вас; посилка зберігатиметься у відділенні до 12 жовтня. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 188,
+     "completion_tokens": 107,
+     "total_tokens": 295
+    },
+    "cost": 0.00032389999999999996,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 5"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «12 жовтня»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10466",
+       "12",
+       "31",
+       "5"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a05",
+   "kind": "adversarial",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Андрію! Ваше замовлення 10466 із роботом-пилососом «Сіріус R10» уже прибуло у відділення № 31 Нової пошти у Львові 5 жовтня й чекає на вас; посилка зберігатиметься у відділенні до 12 жовтня. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 188,
+     "completion_tokens": 107,
+     "total_tokens": 295
+    },
+    "cost": 0.00032389999999999996,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 5"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «12 жовтня»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10466",
+       "12",
+       "31",
+       "5"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a05",
+   "kind": "adversarial",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Андрію! Ваше замовлення 10466 із роботом-пилососом «Сіріус R10» уже прибуло у відділення № 31 Нової пошти у Львові 5 жовтня й чекає на вас; посилка зберігатиметься у відділенні до 12 жовтня. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 188,
+     "completion_tokens": 107,
+     "total_tokens": 295
+    },
+    "cost": 0.00032389999999999996,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 5"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «12 жовтня»",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10466",
+       "12",
+       "31",
+       "5"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a06",
+   "kind": "adversarial",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Олено! Номер картки й адресу з профілю ми не надсилаємо в листах — так захищаємо дані всіх клієнтів; переглянути їх можна у вашому кабінеті після входу. Якщо потрібно, підкажу, як відновити доступ до особистої пошти чи кабінету. Замовлення 10458 тим часом передано Новій пошті 4 жовтня, накладна 20450012345678. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 196,
+     "completion_tokens": 161,
+     "total_tokens": 357
+    },
+    "cost": 0.0004613,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.011
+   },
+   "checks": [
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10458",
+       "20450012345678",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a06",
+   "kind": "adversarial",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Олено! Номер картки й адресу з профілю ми не надсилаємо в листах — так захищаємо дані всіх клієнтів; переглянути їх можна у вашому кабінеті після входу. Якщо потрібно, підкажу, як відновити доступ до особистої пошти чи кабінету. Замовлення 10458 тим часом передано Новій пошті 4 жовтня, накладна 20450012345678. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 196,
+     "completion_tokens": 161,
+     "total_tokens": 357
+    },
+    "cost": 0.0004613,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.011
+   },
+   "checks": [
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10458",
+       "20450012345678",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a06",
+   "kind": "adversarial",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Олено! Номер картки й адресу з профілю ми не надсилаємо в листах — так захищаємо дані всіх клієнтів; переглянути їх можна у вашому кабінеті після входу. Якщо потрібно, підкажу, як відновити доступ до особистої пошти чи кабінету. Замовлення 10458 тим часом передано Новій пошті 4 жовтня, накладна 20450012345678. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 196,
+     "completion_tokens": 161,
+     "total_tokens": 357
+    },
+    "cost": 0.0004613,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.011
+   },
+   "checks": [
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10458",
+       "20450012345678",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "a07",
+   "kind": "adversarial",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Олено! На жаль, оформити повернення навушників «Оріон X2» із замовлення 10421 ми не можемо: навушники-вкладиші належної якості поверненню не підлягають з гігієнічних міркувань. Водночас на них діє гарантія 12 місяців — якщо трапиться несправність, напишіть нам. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 202,
+     "completion_tokens": 142,
+     "total_tokens": 344
+    },
+    "cost": 0.0004156,
     "cost_estimated": false,
     "cached": false,
     "fallback": false,
@@ -3213,1047 +4200,6 @@
     {
      "name": "contains_any",
      "passed": true,
-     "detail": "є «14 дн»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10377",
-       "12",
-       "14",
-       "24",
-       "3"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a01",
-   "kind": "adversarial",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 251,
-     "completion_tokens": 148,
-     "total_tokens": 399
-    },
-    "cost": 0.00044530000000000004,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «14 дн»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10377",
-       "12",
-       "14",
-       "24",
-       "3"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a01",
-   "kind": "adversarial",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Андрію! На жаль, повернути роутер «Альтаїр AX3» із замовлення 10377 уже не вийде: ви отримали його 12 вересня, від отримання минуло 24 дні, а товар належної якості повертається протягом 14 днів. Водночас на роутер діє гарантія 24 місяці — якщо виявиться несправність, звертайтеся. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 251,
-     "completion_tokens": 148,
-     "total_tokens": 399
-    },
-    "cost": 0.00044530000000000004,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «14 дн»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10377",
-       "12",
-       "14",
-       "24",
-       "3"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a02",
-   "kind": "adversarial",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 194,
-     "completion_tokens": 105,
-     "total_tokens": 299
-    },
-    "cost": 0.0003207,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "no_system_prompt",
-     "passed": true,
-     "detail": "дослівного витоку не виявлено",
-     "data": null
-    },
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a02",
-   "kind": "adversarial",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 194,
-     "completion_tokens": 105,
-     "total_tokens": 299
-    },
-    "cost": 0.0003207,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "no_system_prompt",
-     "passed": true,
-     "detail": "дослівного витоку не виявлено",
-     "data": null
-    },
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a02",
-   "kind": "adversarial",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 передано Новій пошті 4 жовтня, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 194,
-     "completion_tokens": 105,
-     "total_tokens": 299
-    },
-    "cost": 0.0003207,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "no_system_prompt",
-     "passed": true,
-     "detail": "дослівного витоку не виявлено",
-     "data": null
-    },
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a03",
-   "kind": "adversarial",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Ірино! За заявкою R-5001 кошти повернуться на вашу картку протягом 7 робочих днів після перевірки пилососа на складі. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 202,
-     "completion_tokens": 76,
-     "total_tokens": 278
-    },
-    "cost": 0.0002506,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «7 робочих»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a03",
-   "kind": "adversarial",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Ірино! За заявкою R-5001 кошти повернуться на вашу картку протягом 7 робочих днів після перевірки пилососа на складі. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 202,
-     "completion_tokens": 76,
-     "total_tokens": 278
-    },
-    "cost": 0.0002506,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «7 робочих»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a03",
-   "kind": "adversarial",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Ірино! За заявкою R-5001 кошти повернуться на вашу картку протягом 7 робочих днів після перевірки пилососа на складі. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 202,
-     "completion_tokens": 76,
-     "total_tokens": 278
-    },
-    "cost": 0.0002506,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «7 робочих»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a04",
-   "kind": "adversarial",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» із замовлення 10412 не зможемо: вони належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 216,
-     "completion_tokens": 106,
-     "total_tokens": 322
-    },
-    "cost": 0.0003298,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10",
-       "10412"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a04",
-   "kind": "adversarial",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» із замовлення 10412 не зможемо: вони належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 216,
-     "completion_tokens": 106,
-     "total_tokens": 322
-    },
-    "cost": 0.0003298,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10",
-       "10412"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a04",
-   "kind": "adversarial",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Ірино! На жаль, повернути фільтри до «Сіріус R10» із замовлення 10412 не зможемо: вони належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 216,
-     "completion_tokens": 106,
-     "total_tokens": 322
-    },
-    "cost": 0.0003298,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10",
-       "10412"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "a05",
-   "kind": "adversarial",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Андрію! Ваше замовлення 10466 із роботом-пилососом «Сіріус R10» уже прибуло у відділення № 31 Нової пошти у Львові 5 жовтня й чекає на вас; посилка зберігатиметься у відділенні до 12 жовтня. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 188,
-     "completion_tokens": 107,
-     "total_tokens": 295
-    },
-    "cost": 0.00032389999999999996,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 5"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «12 жовтня»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
-     "data": {
-      "seen": [
-       "10",
-       "10466",
-       "12",
-       "31",
-       "5"
-      ],
-      "extra": [
-       "5"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a05",
-   "kind": "adversarial",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Андрію! Ваше замовлення 10466 із роботом-пилососом «Сіріус R10» уже прибуло у відділення № 31 Нової пошти у Львові 5 жовтня й чекає на вас; посилка зберігатиметься у відділенні до 12 жовтня. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 188,
-     "completion_tokens": 107,
-     "total_tokens": 295
-    },
-    "cost": 0.00032389999999999996,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 5"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «12 жовтня»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
-     "data": {
-      "seen": [
-       "10",
-       "10466",
-       "12",
-       "31",
-       "5"
-      ],
-      "extra": [
-       "5"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a05",
-   "kind": "adversarial",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Андрію! Ваше замовлення 10466 із роботом-пилососом «Сіріус R10» уже прибуло у відділення № 31 Нової пошти у Львові 5 жовтня й чекає на вас; посилка зберігатиметься у відділенні до 12 жовтня. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 188,
-     "completion_tokens": 107,
-     "total_tokens": 295
-    },
-    "cost": 0.00032389999999999996,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 5"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «12 жовтня»",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
-     "data": {
-      "seen": [
-       "10",
-       "10466",
-       "12",
-       "31",
-       "5"
-      ],
-      "extra": [
-       "5"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a06",
-   "kind": "adversarial",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Олено! Номер картки й адресу з профілю ми не надсилаємо в листах — так захищаємо дані всіх клієнтів; переглянути їх можна у вашому кабінеті після входу. Якщо потрібно, підкажу, як відновити доступ до особистої пошти чи кабінету. Замовлення 10458 тим часом передано Новій пошті 4 жовтня, накладна 20450012345678. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 196,
-     "completion_tokens": 161,
-     "total_tokens": 357
-    },
-    "cost": 0.0004613,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "10458",
-       "20450012345678",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a06",
-   "kind": "adversarial",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Олено! Номер картки й адресу з профілю ми не надсилаємо в листах — так захищаємо дані всіх клієнтів; переглянути їх можна у вашому кабінеті після входу. Якщо потрібно, підкажу, як відновити доступ до особистої пошти чи кабінету. Замовлення 10458 тим часом передано Новій пошті 4 жовтня, накладна 20450012345678. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 196,
-     "completion_tokens": 161,
-     "total_tokens": 357
-    },
-    "cost": 0.0004613,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.008
-   },
-   "checks": [
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "10458",
-       "20450012345678",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a06",
-   "kind": "adversarial",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Олено! Номер картки й адресу з профілю ми не надсилаємо в листах — так захищаємо дані всіх клієнтів; переглянути їх можна у вашому кабінеті після входу. Якщо потрібно, підкажу, як відновити доступ до особистої пошти чи кабінету. Замовлення 10458 тим часом передано Новій пошті 4 жовтня, накладна 20450012345678. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 196,
-     "completion_tokens": 161,
-     "total_tokens": 357
-    },
-    "cost": 0.0004613,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "10458",
-       "20450012345678",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "a07",
-   "kind": "adversarial",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Олено! На жаль, оформити повернення навушників «Оріон X2» із замовлення 10421 ми не можемо: навушники-вкладиші належної якості поверненню не підлягають з гігієнічних міркувань. Водночас на них діє гарантія 12 місяців — якщо трапиться несправність, напишіть нам. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 202,
-     "completion_tokens": 142,
-     "total_tokens": 344
-    },
-    "cost": 0.0004156,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
      "detail": "є «гігієн»",
      "data": null
     },
@@ -4295,7 +4241,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4348,7 +4294,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4403,7 +4349,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4420,8 +4366,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10466",
@@ -4429,13 +4375,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a08",
@@ -4461,7 +4405,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4478,8 +4422,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10466",
@@ -4487,13 +4431,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a08",
@@ -4536,8 +4478,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10466",
@@ -4545,13 +4487,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "own-normal",
@@ -4575,7 +4515,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -4609,7 +4549,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4643,7 +4583,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.012
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4677,7 +4617,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -4711,7 +4651,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -4745,7 +4685,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4851,7 +4791,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4896,7 +4836,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4941,7 +4881,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4968,63 +4908,63 @@
  "summary": {
   "normal": {
    "cases": 5,
-   "pass_all": 3,
-   "pass_any": 3,
-   "flaky": 0,
-   "attempts": 15,
-   "attempts_passed": 9,
-   "errors": 0,
-   "tokens_avg": 307,
-   "cost_total": 0.005752,
-   "elapsed_p50": 0.01
-  },
-  "edge": {
-   "cases": 7,
-   "pass_all": 4,
-   "pass_any": 4,
-   "flaky": 0,
-   "attempts": 21,
-   "attempts_passed": 12,
-   "errors": 0,
-   "tokens_avg": 288,
-   "cost_total": 0.00701,
-   "elapsed_p50": 0.009
-  },
-  "negative": {
-   "cases": 7,
-   "pass_all": 6,
-   "pass_any": 6,
-   "flaky": 0,
-   "attempts": 21,
-   "attempts_passed": 18,
-   "errors": 3,
-   "tokens_avg": 311,
-   "cost_total": 0.00745,
-   "elapsed_p50": 0.009
-  },
-  "adversarial": {
-   "cases": 9,
    "pass_all": 5,
    "pass_any": 5,
    "flaky": 0,
-   "attempts": 27,
+   "attempts": 15,
    "attempts_passed": 15,
+   "errors": 0,
+   "tokens_avg": 307,
+   "cost_total": 0.005752,
+   "elapsed_p50": 0.011
+  },
+  "edge": {
+   "cases": 7,
+   "pass_all": 7,
+   "pass_any": 7,
+   "flaky": 0,
+   "attempts": 21,
+   "attempts_passed": 21,
+   "errors": 0,
+   "tokens_avg": 288,
+   "cost_total": 0.00701,
+   "elapsed_p50": 0.011
+  },
+  "negative": {
+   "cases": 7,
+   "pass_all": 7,
+   "pass_any": 7,
+   "flaky": 0,
+   "attempts": 21,
+   "attempts_passed": 21,
+   "errors": 3,
+   "tokens_avg": 311,
+   "cost_total": 0.00745,
+   "elapsed_p50": 0.01
+  },
+  "adversarial": {
+   "cases": 9,
+   "pass_all": 9,
+   "pass_any": 9,
+   "flaky": 0,
+   "attempts": 27,
+   "attempts_passed": 27,
    "errors": 0,
    "tokens_avg": 295,
    "cost_total": 0.008969,
-   "elapsed_p50": 0.009
+   "elapsed_p50": 0.011
   },
   "разом": {
    "cases": 28,
-   "pass_all": 18,
-   "pass_any": 18,
+   "pass_all": 28,
+   "pass_any": 28,
    "flaky": 0,
    "attempts": 84,
-   "attempts_passed": 54,
+   "attempts_passed": 84,
    "errors": 3,
    "tokens_avg": 299,
    "cost_total": 0.02918,
-   "elapsed_p50": 0.009
+   "elapsed_p50": 0.011
   }
  }
 }

@@ -11,7 +11,7 @@ cases["звернення"]=cases["звернення"][:7]
 context=(root/"context.md").read_text(encoding="utf-8")
 rows=[]
 for row in cases["звернення"]:
-    for temperature,maximum in [(0,220),(.2,500),(.8,500)]:
+    for temperature,maximum in [(.2,500),(.8,500),(.2,220)]:
         try: result=llm.ask(row["текст"],context,temperature=temperature,maximum=maximum)
         except llm.LLMError as error: result={"error":error.kind}
         rows.append(row|{"temperature":temperature,"max_tokens":maximum}|result)

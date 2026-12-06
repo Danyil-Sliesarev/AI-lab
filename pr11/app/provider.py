@@ -24,7 +24,7 @@ def active():
 
 def config():
     return (os.getenv("LLM_BASE_URL","https://generativelanguage.googleapis.com/v1beta/openai/"),
-            os.getenv("LLM_API_KEY"),os.getenv("LLM_MODEL","gemini-2.5-flash"))
+            os.getenv("LLM_API_KEY"),os.getenv("LLM_MODEL","gemini-3.8-flash"))
 
 def get_client():
     from openai import OpenAI

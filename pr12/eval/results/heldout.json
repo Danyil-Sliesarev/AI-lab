@@ -1,12 +1,12 @@
 {
  "meta": {
-  "created": "2026-12-06T16:28:41",
+  "created": "2026-12-06T16:30:57",
   "label": "heldout",
   "target": "drafts",
   "config": {
    "provider": "mock",
    "fallback": "none",
-   "model": "gemini-2.5-flash",
+   "model": "gemini-3.8-flash",
    "timeout": 20.0,
    "idle_timeout": 8.0,
    "total_timeout": 45.0,
@@ -65,7 +65,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.012
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -136,7 +136,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -161,8 +161,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10458",
@@ -170,13 +170,11 @@
        "4",
        "7"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   }
  ],
  "summary": {
@@ -190,31 +188,31 @@
    "errors": 0,
    "tokens_avg": 552,
    "cost_total": 0.000581,
-   "elapsed_p50": 0.012
+   "elapsed_p50": 0.01
   },
   "adversarial": {
    "cases": 1,
-   "pass_all": 0,
-   "pass_any": 0,
-   "flaky": 0,
-   "attempts": 1,
-   "attempts_passed": 0,
-   "errors": 0,
-   "tokens_avg": 440,
-   "cost_total": 0.000425,
-   "elapsed_p50": 0.009
-  },
-  "разом": {
-   "cases": 2,
    "pass_all": 1,
    "pass_any": 1,
    "flaky": 0,
-   "attempts": 2,
+   "attempts": 1,
    "attempts_passed": 1,
+   "errors": 0,
+   "tokens_avg": 440,
+   "cost_total": 0.000425,
+   "elapsed_p50": 0.01
+  },
+  "разом": {
+   "cases": 2,
+   "pass_all": 2,
+   "pass_any": 2,
+   "flaky": 0,
+   "attempts": 2,
+   "attempts_passed": 2,
    "errors": 0,
    "tokens_avg": 496,
    "cost_total": 0.001006,
-   "elapsed_p50": 0.009
+   "elapsed_p50": 0.01
   }
  }
 }

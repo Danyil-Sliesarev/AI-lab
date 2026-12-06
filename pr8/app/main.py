@@ -16,7 +16,8 @@
 from dataclasses import asdict
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
+from .provider import LLMError
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 
@@ -93,5 +94,10 @@ def api_ask(payload: AskRequest) -> dict:
     отримати сторінка в кожному випадку — вирішуєте ви. Зверніть увагу:
     не кожна помилка інструмента — помилка запиту.
     """
-    result = assistant.answer(payload.question, payload.customer_id)
+    if not any(row["customer_id"]==payload.customer_id for row in service.list_customers()):
+        raise HTTPException(404,"Клієнта не знайдено.")
+    try:
+        result=assistant.answer(payload.question,payload.customer_id)
+    except LLMError as error:
+        raise HTTPException(error.status,str(error)) from None
     return answer_to_dict(result)

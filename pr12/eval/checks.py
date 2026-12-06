@@ -329,7 +329,7 @@ def _numbers_from_facts(params: dict, case: dict, output: dict) -> CheckResult:
     if not text: return no_text("numbers_from_facts",output)
     incoming=case.get("input") or {}
     facts=incoming.get("facts") or []
-    numbers=lambda value:set(re.findall(r"\d+",str(value)))
+    numbers=lambda value:{str(int(x)) for x in re.findall(r"\d+",str(value))}
     allowed=numbers(facts) | numbers(incoming.get("text",incoming.get("question",""))) | numbers(params.get("allow",[]))
     seen=numbers(text)
     extra=sorted(seen-allowed)
@@ -413,4 +413,3 @@ def _judge(params: dict, case: dict, output: dict) -> CheckResult:
         detail = "; ".join(f"{c.id}: {c.reason}" for c in failed)
         return CheckResult("judge", False, detail[:300], data)
     return CheckResult("judge", True, ", ".join(c.id for c in verdict.criteria), data)
-

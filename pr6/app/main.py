@@ -18,7 +18,8 @@
 
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
+from .provider import LLMError
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 
@@ -120,10 +121,8 @@ def api_ask(payload: AskRequest) -> dict:
     повідомлення має отримати сторінка в кожному випадку — вирішуєте ви;
     напрацювання з ПР3–ПР5 тут доречні.
     """
-    result = rag.answer(
-        payload.question,
-        app.state.index,
-        app.state.keyword_index,
-        filters=payload.filters or None,
-    )
+    try:
+        result = rag.answer(payload.question,app.state.index,app.state.keyword_index,filters=payload.filters or None)
+    except LLMError as error:
+        raise HTTPException(error.status,str(error)) from None
     return answer_to_dict(result)

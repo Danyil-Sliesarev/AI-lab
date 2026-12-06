@@ -171,6 +171,9 @@ def generate(request,on_delta,on_status,is_cancelled):
             on_status({"status":"running","cached":True,"provider":saved.provider})
             on_delta(saved.text)
             return saved
+        accounting.log("cache_miss",request_id=request.metadata.get("trace_id"),prompt_version=version)
+    else:
+        accounting.log("cache_bypass",request_id=request.metadata.get("trace_id"),prompt_version=version)
     def status(change):
         if change.get("retry_in") is not None:
             accounting.log("llm_retry",request_id=request.metadata.get("trace_id"),kind=change.get("kind"),delay_s=change["retry_in"],prompt_version=version)

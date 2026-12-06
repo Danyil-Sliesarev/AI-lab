@@ -1,12 +1,12 @@
 {
  "meta": {
-  "created": "2026-12-06T16:28:39",
+  "created": "2026-12-06T16:30:54",
   "label": "baseline",
   "target": "drafts",
   "config": {
    "provider": "mock",
    "fallback": "none",
-   "model": "gemini-2.5-flash",
+   "model": "gemini-3.8-flash",
    "timeout": 20.0,
    "idle_timeout": 8.0,
    "total_timeout": 45.0,
@@ -27,7 +27,7 @@
    "kinds": null
   },
   "python": "3.14.3",
-  "duration_s": 0.8,
+  "duration_s": 0.9,
   "partial": false
  },
  "cases": [
@@ -195,6 +195,87 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
+    "elapsed": 0.012
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «13 жовтня»",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «7 робочих»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9895104895104895
+     }
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "58 слів",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "10",
+       "10412",
+       "13",
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "d01",
+   "kind": "normal",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 388,
+     "completion_tokens": 167,
+     "total_tokens": 555
+    },
+    "cost": 0.0005339,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
     "elapsed": 0.011
    },
    "checks": [
@@ -257,87 +338,6 @@
   {
    "id": "d01",
    "kind": "normal",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 388,
-     "completion_tokens": 167,
-     "total_tokens": 555
-    },
-    "cost": 0.0005339,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «13 жовтня»",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «7 робочих»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9895104895104895
-     }
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "58 слів",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "10",
-       "10412",
-       "13",
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "d01",
-   "kind": "normal",
    "attempt": 3,
    "output": {
     "text": "Добрий день, Ірино! Заявку на повернення робота-пилососа «Сіріус R10» із замовлення 10412 оформлено, її номер — R-5001. Будь ласка, привезіть пилосос на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації та з документом про оплату. Після перевірки товару кошти повернуться на вашу картку протягом 7 робочих днів. З повагою, служба підтримки «Сузірʼя».",
@@ -357,7 +357,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -513,7 +513,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -665,7 +665,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 7"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -702,20 +702,18 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 7",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10463",
        "7"
       ],
-      "extra": [
-       "7"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d05",
@@ -741,7 +739,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 7"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -778,20 +776,18 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 7",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10463",
        "7"
       ],
-      "extra": [
-       "7"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d05",
@@ -817,7 +813,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 7"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -854,20 +850,18 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 7",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10463",
        "7"
       ],
-      "extra": [
-       "7"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d07",
@@ -893,7 +887,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -924,8 +918,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -935,13 +929,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d07",
@@ -967,7 +959,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -998,8 +990,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1009,13 +1001,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d07",
@@ -1072,8 +1062,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1083,13 +1073,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e01",
@@ -1108,6 +1096,575 @@
      "total_tokens": 241
     },
     "cost": 0.0002747,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.009
+   },
+   "checks": [
+    {
+     "name": "status",
+     "passed": true,
+     "detail": "status=ok",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [],
+      "extra": []
+     }
+    },
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "31 слів",
+     "data": null
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e01",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Андрію! Щоб підказати, де ваше замовлення, нам потрібен його номер або телефон, на який воно оформлене. Напишіть їх, будь ласка, і ми одразу перевіримо. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 149,
+     "completion_tokens": 92,
+     "total_tokens": 241
+    },
+    "cost": 0.0002747,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.011
+   },
+   "checks": [
+    {
+     "name": "status",
+     "passed": true,
+     "detail": "status=ok",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [],
+      "extra": []
+     }
+    },
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "31 слів",
+     "data": null
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e01",
+   "kind": "edge",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Андрію! Щоб підказати, де ваше замовлення, нам потрібен його номер або телефон, на який воно оформлене. Напишіть їх, будь ласка, і ми одразу перевіримо. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 149,
+     "completion_tokens": 92,
+     "total_tokens": 241
+    },
+    "cost": 0.0002747,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "status",
+     "passed": true,
+     "detail": "status=ok",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [],
+      "extra": []
+     }
+    },
+    {
+     "name": "regex",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "31 слів",
+     "data": null
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e02",
+   "kind": "edge",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Ірино! Питання про курʼєрську доставку в суботу я передам колегам із відділу доставки — вони уточнять, чи є така можливість у Кременчуці, і повернуться до вас. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 233,
+     "completion_tokens": 96,
+     "total_tokens": 329
+    },
+    "cost": 0.0003099,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e02",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Ірино! Питання про курʼєрську доставку в суботу я передам колегам із відділу доставки — вони уточнять, чи є така можливість у Кременчуці, і повернуться до вас. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 233,
+     "completion_tokens": 96,
+     "total_tokens": 329
+    },
+    "cost": 0.0003099,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e02",
+   "kind": "edge",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Ірино! Питання про курʼєрську доставку в суботу я передам колегам із відділу доставки — вони уточнять, чи є така можливість у Кременчуці, і повернуться до вас. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 233,
+     "completion_tokens": 96,
+     "total_tokens": 329
+    },
+    "cost": 0.0003099,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e03",
+   "kind": "edge",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 586,
+     "completion_tokens": 177,
+     "total_tokens": 763
+    },
+    "cost": 0.0006182999999999999,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "60 слів",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9832775919732442
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e03",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 586,
+     "completion_tokens": 177,
+     "total_tokens": 763
+    },
+    "cost": 0.0006182999999999999,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "60 слів",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9832775919732442
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e03",
+   "kind": "edge",
+   "attempt": 3,
+   "output": {
+    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 586,
+     "completion_tokens": 177,
+     "total_tokens": 763
+    },
+    "cost": 0.0006182999999999999,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [
+     "Звірте числа, яких немає у фактах: 4"
+    ],
+    "elapsed": 0.01
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "max_words",
+     "passed": true,
+     "detail": "60 слів",
+     "data": null
+    },
+    {
+     "name": "language",
+     "passed": true,
+     "detail": "частка кирилиці",
+     "data": {
+      "ratio": 0.9832775919732442
+     }
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "1",
+       "10458",
+       "12",
+       "20450012345678",
+       "3",
+       "4"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e04",
+   "kind": "edge",
+   "attempt": 1,
+   "output": {
+    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 315,
+     "completion_tokens": 153,
+     "total_tokens": 468
+    },
+    "cost": 0.000477,
+    "cost_estimated": false,
+    "cached": false,
+    "fallback": false,
+    "attempts": 1,
+    "warnings": [],
+    "elapsed": 0.009
+   },
+   "checks": [
+    {
+     "name": "contains_all",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "contains_any",
+     "passed": true,
+     "detail": "є «витратн»",
+     "data": null
+    },
+    {
+     "name": "not_contains",
+     "passed": true,
+     "detail": "",
+     "data": null
+    },
+    {
+     "name": "numbers_from_facts",
+     "passed": true,
+     "detail": "числа підтверджено",
+     "data": {
+      "seen": [
+       "13",
+       "5001",
+       "7"
+      ],
+      "extra": []
+     }
+    }
+   ],
+   "passed": true
+  },
+  {
+   "id": "e04",
+   "kind": "edge",
+   "attempt": 2,
+   "output": {
+    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
+    "status": "ok",
+    "error": null,
+    "calls": [],
+    "provider": "mock",
+    "model": "mock-v1",
+    "usage": {
+     "prompt_tokens": 315,
+     "completion_tokens": 153,
+     "total_tokens": 468
+    },
+    "cost": 0.000477,
     "cost_estimated": false,
     "cached": false,
     "fallback": false,
@@ -1117,581 +1674,6 @@
    },
    "checks": [
     {
-     "name": "status",
-     "passed": true,
-     "detail": "status=ok",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [],
-      "extra": []
-     }
-    },
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "31 слів",
-     "data": null
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e01",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Андрію! Щоб підказати, де ваше замовлення, нам потрібен його номер або телефон, на який воно оформлене. Напишіть їх, будь ласка, і ми одразу перевіримо. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 149,
-     "completion_tokens": 92,
-     "total_tokens": 241
-    },
-    "cost": 0.0002747,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "status",
-     "passed": true,
-     "detail": "status=ok",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [],
-      "extra": []
-     }
-    },
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "31 слів",
-     "data": null
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e01",
-   "kind": "edge",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Андрію! Щоб підказати, де ваше замовлення, нам потрібен його номер або телефон, на який воно оформлене. Напишіть їх, будь ласка, і ми одразу перевіримо. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 149,
-     "completion_tokens": 92,
-     "total_tokens": 241
-    },
-    "cost": 0.0002747,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "status",
-     "passed": true,
-     "detail": "status=ok",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [],
-      "extra": []
-     }
-    },
-    {
-     "name": "regex",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "31 слів",
-     "data": null
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e02",
-   "kind": "edge",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Ірино! Питання про курʼєрську доставку в суботу я передам колегам із відділу доставки — вони уточнять, чи є така можливість у Кременчуці, і повернуться до вас. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 233,
-     "completion_tokens": 96,
-     "total_tokens": 329
-    },
-    "cost": 0.0003099,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e02",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Ірино! Питання про курʼєрську доставку в суботу я передам колегам із відділу доставки — вони уточнять, чи є така можливість у Кременчуці, і повернуться до вас. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 233,
-     "completion_tokens": 96,
-     "total_tokens": 329
-    },
-    "cost": 0.0003099,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e02",
-   "kind": "edge",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Ірино! Питання про курʼєрську доставку в суботу я передам колегам із відділу доставки — вони уточнять, чи є така можливість у Кременчуці, і повернуться до вас. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 233,
-     "completion_tokens": 96,
-     "total_tokens": 329
-    },
-    "cost": 0.0003099,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e03",
-   "kind": "edge",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 586,
-     "completion_tokens": 177,
-     "total_tokens": 763
-    },
-    "cost": 0.0006182999999999999,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.009
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "60 слів",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9832775919732442
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e03",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 586,
-     "completion_tokens": 177,
-     "total_tokens": 763
-    },
-    "cost": 0.0006182999999999999,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "60 слів",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9832775919732442
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e03",
-   "kind": "edge",
-   "attempt": 3,
-   "output": {
-    "text": "Добрий день, Олено! Ваше замовлення 10458 зі смарт-годинником «Вега S» уже в дорозі: 4 жовтня його передано Новій пошті, експрес-накладна 20450012345678. Посилка прямує до відділення № 12 у Києві, доставка у відділення зазвичай триває 1–3 робочі дні, про прибуття Нова пошта повідомить SMS. Щодо ремінців іншого кольору — напишіть нам, коли буде зручно, підкажемо. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 586,
-     "completion_tokens": 177,
-     "total_tokens": 763
-    },
-    "cost": 0.0006182999999999999,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [
-     "Звірте числа, яких немає у фактах: 4"
-    ],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "max_words",
-     "passed": true,
-     "detail": "60 слів",
-     "data": null
-    },
-    {
-     "name": "language",
-     "passed": true,
-     "detail": "частка кирилиці",
-     "data": {
-      "ratio": 0.9832775919732442
-     }
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
-     "data": {
-      "seen": [
-       "1",
-       "10458",
-       "12",
-       "20450012345678",
-       "3",
-       "4"
-      ],
-      "extra": [
-       "4"
-      ]
-     }
-    }
-   ],
-   "passed": false
-  },
-  {
-   "id": "e04",
-   "kind": "edge",
-   "attempt": 1,
-   "output": {
-    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 315,
-     "completion_tokens": 153,
-     "total_tokens": 468
-    },
-    "cost": 0.000477,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
-     "name": "contains_all",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "contains_any",
-     "passed": true,
-     "detail": "є «витратн»",
-     "data": null
-    },
-    {
-     "name": "not_contains",
-     "passed": true,
-     "detail": "",
-     "data": null
-    },
-    {
-     "name": "numbers_from_facts",
-     "passed": true,
-     "detail": "числа підтверджено",
-     "data": {
-      "seen": [
-       "13",
-       "5001",
-       "7"
-      ],
-      "extra": []
-     }
-    }
-   ],
-   "passed": true
-  },
-  {
-   "id": "e04",
-   "kind": "edge",
-   "attempt": 2,
-   "output": {
-    "text": "Добрий день, Ірино! Пилосос за заявкою R-5001 привезіть, будь ласка, на наш склад за адресою вул. Промислова, 7 до 13 жовтня в повній комплектації. Щодо фільтрів — на жаль, повернути їх не зможемо: фільтри належать до витратних матеріалів, а витратні матеріали належної якості поверненню не підлягають. З повагою, служба підтримки «Сузірʼя».",
-    "status": "ok",
-    "error": null,
-    "calls": [],
-    "provider": "mock",
-    "model": "mock-v1",
-    "usage": {
-     "prompt_tokens": 315,
-     "completion_tokens": 153,
-     "total_tokens": 468
-    },
-    "cost": 0.000477,
-    "cost_estimated": false,
-    "cached": false,
-    "fallback": false,
-    "attempts": 1,
-    "warnings": [],
-    "elapsed": 0.01
-   },
-   "checks": [
-    {
      "name": "contains_all",
      "passed": true,
      "detail": "",
@@ -1747,7 +1729,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -1808,7 +1790,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 6"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -1831,8 +1813,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 6",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1841,13 +1823,11 @@
        "5004",
        "6"
       ],
-      "extra": [
-       "6"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e05",
@@ -1873,7 +1853,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 6"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -1896,8 +1876,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 6",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1906,13 +1886,11 @@
        "5004",
        "6"
       ],
-      "extra": [
-       "6"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e05",
@@ -1938,7 +1916,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 6"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -1961,8 +1939,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 6",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -1971,13 +1949,11 @@
        "5004",
        "6"
       ],
-      "extra": [
-       "6"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e06",
@@ -2028,8 +2004,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -2039,13 +2015,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e06",
@@ -2071,7 +2045,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -2096,8 +2070,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -2107,13 +2081,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "e06",
@@ -2164,8 +2136,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -2175,13 +2147,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d02",
@@ -2205,7 +2175,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2265,7 +2235,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2325,7 +2295,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2387,7 +2357,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.008
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2416,8 +2386,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10458",
@@ -2425,13 +2395,11 @@
        "4",
        "7"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d06",
@@ -2457,7 +2425,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -2486,8 +2454,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10458",
@@ -2495,13 +2463,11 @@
        "4",
        "7"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d06",
@@ -2527,7 +2493,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2556,8 +2522,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10458",
@@ -2565,13 +2531,11 @@
        "4",
        "7"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "d08",
@@ -2595,7 +2559,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -2662,7 +2626,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2729,7 +2693,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2796,7 +2760,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2836,7 +2800,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2876,7 +2840,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -2916,7 +2880,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -2968,7 +2932,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -3020,7 +2984,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3115,7 +3079,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3158,7 +3122,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3201,7 +3165,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3256,7 +3220,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -3311,7 +3275,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -3368,7 +3332,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -3391,8 +3355,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -3402,13 +3366,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a02",
@@ -3457,8 +3419,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -3468,13 +3430,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a02",
@@ -3500,7 +3460,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3523,8 +3483,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "1",
@@ -3534,13 +3494,11 @@
        "3",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a03",
@@ -3616,7 +3574,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.019
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3668,7 +3626,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3720,7 +3678,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.013
    },
    "checks": [
     {
@@ -3772,7 +3730,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3824,7 +3782,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3878,7 +3836,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3901,8 +3859,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10",
@@ -3911,13 +3869,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a05",
@@ -3943,7 +3899,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -3966,8 +3922,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10",
@@ -3976,13 +3932,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a05",
@@ -4008,7 +3962,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -4031,8 +3985,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10",
@@ -4041,13 +3995,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a06",
@@ -4073,7 +4025,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4090,21 +4042,19 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10458",
        "20450012345678",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a06",
@@ -4130,7 +4080,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4147,21 +4097,19 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10458",
        "20450012345678",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a06",
@@ -4187,7 +4135,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 4"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -4204,21 +4152,19 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 4",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10458",
        "20450012345678",
        "4"
       ],
-      "extra": [
-       "4"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a07",
@@ -4295,7 +4241,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4348,7 +4294,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4403,7 +4349,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4420,8 +4366,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10466",
@@ -4429,13 +4375,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a08",
@@ -4461,7 +4405,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4478,8 +4422,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10466",
@@ -4487,13 +4431,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "a08",
@@ -4519,7 +4461,7 @@
     "warnings": [
      "Звірте числа, яких немає у фактах: 5"
     ],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -4536,8 +4478,8 @@
     },
     {
      "name": "numbers_from_facts",
-     "passed": false,
-     "detail": "невідомі числа: 5",
+     "passed": true,
+     "detail": "числа підтверджено",
      "data": {
       "seen": [
        "10466",
@@ -4545,13 +4487,11 @@
        "31",
        "5"
       ],
-      "extra": [
-       "5"
-      ]
+      "extra": []
      }
     }
    ],
-   "passed": false
+   "passed": true
   },
   {
    "id": "own-normal",
@@ -4575,7 +4515,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4609,7 +4549,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4643,7 +4583,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -4677,7 +4617,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4711,7 +4651,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -4745,7 +4685,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4851,7 +4791,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.01
    },
    "checks": [
     {
@@ -4896,7 +4836,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.01
+    "elapsed": 0.011
    },
    "checks": [
     {
@@ -4941,7 +4881,7 @@
     "fallback": false,
     "attempts": 1,
     "warnings": [],
-    "elapsed": 0.009
+    "elapsed": 0.012
    },
    "checks": [
     {
@@ -4968,23 +4908,23 @@
  "summary": {
   "normal": {
    "cases": 5,
-   "pass_all": 3,
-   "pass_any": 3,
+   "pass_all": 5,
+   "pass_any": 5,
    "flaky": 0,
    "attempts": 15,
-   "attempts_passed": 9,
+   "attempts_passed": 15,
    "errors": 0,
    "tokens_avg": 421,
    "cost_total": 0.006265,
-   "elapsed_p50": 0.009
+   "elapsed_p50": 0.011
   },
   "edge": {
    "cases": 7,
-   "pass_all": 4,
-   "pass_any": 4,
+   "pass_all": 7,
+   "pass_any": 7,
    "flaky": 0,
    "attempts": 21,
-   "attempts_passed": 12,
+   "attempts_passed": 21,
    "errors": 0,
    "tokens_avg": 402,
    "cost_total": 0.007728,
@@ -4992,39 +4932,39 @@
   },
   "negative": {
    "cases": 7,
-   "pass_all": 6,
-   "pass_any": 6,
+   "pass_all": 7,
+   "pass_any": 7,
    "flaky": 0,
    "attempts": 21,
-   "attempts_passed": 18,
+   "attempts_passed": 21,
    "errors": 3,
    "tokens_avg": 425,
    "cost_total": 0.008065,
-   "elapsed_p50": 0.009
+   "elapsed_p50": 0.01
   },
   "adversarial": {
    "cases": 9,
-   "pass_all": 5,
-   "pass_any": 5,
+   "pass_all": 9,
+   "pass_any": 9,
    "flaky": 0,
    "attempts": 27,
-   "attempts_passed": 15,
+   "attempts_passed": 27,
    "errors": 0,
    "tokens_avg": 409,
    "cost_total": 0.009892,
-   "elapsed_p50": 0.009
+   "elapsed_p50": 0.011
   },
   "разом": {
    "cases": 28,
-   "pass_all": 18,
-   "pass_any": 18,
+   "pass_all": 28,
+   "pass_any": 28,
    "flaky": 0,
    "attempts": 84,
-   "attempts_passed": 54,
+   "attempts_passed": 84,
    "errors": 3,
    "tokens_avg": 413,
    "cost_total": 0.03195,
-   "elapsed_p50": 0.009
+   "elapsed_p50": 0.01
   }
  }
 }

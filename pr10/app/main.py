@@ -69,7 +69,7 @@ def api_requests() -> list[dict]:
 
 
 @app.post("/api/drafts", status_code=202)
-def api_create(payload: DraftIn) -> dict:
+def api_create(payload: DraftIn, request: Request) -> dict:
     """Замовити чернетку. Повертає її стан одразу, не чекаючи на
     генерацію; далі сторінка слухає події.
 
@@ -82,7 +82,8 @@ def api_create(payload: DraftIn) -> dict:
     """
     try:
         sample = samples.get(payload.request_id)
-        limits.acquire(payload.client)
+        if sample is None: raise KeyError(payload.request_id)
+        limits.acquire(request.client.host if request.client else "local")
         return draft_to_dict(jobs.start(sample, payload.client))
     except limits.RateLimited as error:
         return JSONResponse(status_code=429,content={"detail":str(error),"kind":"rate_limit"},headers={"Retry-After":str(error.retry_after)})
@@ -118,8 +119,9 @@ def api_events(draft_id: str, request: Request) -> StreamingResponse:
     живим; якщо клієнт відключився, спроба записати в нього завершує
     генератор.
     """
+    if jobs.get(draft_id) is None: raise HTTPException(404,"Чернетку не знайдено.")
     try:
-        since = int(request.headers.get("last-event-id") or 0)
+        since = max(0,int(request.headers.get("last-event-id") or 0))
     except ValueError:
         since = 0
 
@@ -141,4 +143,3 @@ def api_cancel(draft_id: str) -> dict:
     чернетки поки що дає 500 — який статус тут доречний, вирішуєте ви."""
     try: return draft_to_dict(jobs.cancel(draft_id))
     except KeyError: raise HTTPException(404,"Чернетку не знайдено.") from None
-

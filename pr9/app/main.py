@@ -21,7 +21,8 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Literal
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
+from .provider import LLMError
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 
@@ -113,8 +114,11 @@ def api_create(payload: RequestIn) -> dict:
     помилкою 500. Зверніть увагу: звернення, яке workflow довів до
     контрольованого стану «зупинено» чи «збій», — це не помилка запиту.
     """
+    if not any(row["customer_id"]==payload.customer_id for row in service.list_customers()):
+        raise HTTPException(404,"Клієнта не знайдено.")
     if payload.mode == "agent":
-        return answer_to_dict(assistant.answer(payload.text, payload.customer_id))
+        try: return answer_to_dict(assistant.answer(payload.text,payload.customer_id))
+        except LLMError as error: raise HTTPException(error.status,str(error)) from None
     return run_to_dict(workflow.start(payload.text, payload.customer_id))
 
 
@@ -131,7 +135,9 @@ def api_runs(status: str | None = None) -> list[dict]:
 @app.get("/api/runs/{run_id}")
 def api_run(run_id: str) -> dict:
     """Стан одного звернення. Невідомий номер поки що дає 500."""
-    return run_to_dict(store.load(run_id))
+    run=store.load(run_id)
+    if run is None: raise HTTPException(404,"Звернення не знайдено.")
+    return run_to_dict(run)
 
 
 @app.post("/api/runs/{run_id}/decision")
@@ -142,4 +148,5 @@ def api_decision(run_id: str, payload: DecisionIn) -> dict:
     уже підтверджене чи не існує, — вирішують workflow і цей ендпоінт.
     Поки що будь-який збій — 500.
     """
-    return run_to_dict(workflow.resume(run_id, payload.approve, payload.comment))
+    try: return run_to_dict(workflow.resume(run_id,payload.approve,payload.comment))
+    except KeyError: raise HTTPException(404,"Звернення не знайдено.") from None
