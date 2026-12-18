@@ -1,0 +1,86 @@
+[
+  {
+    "id": "p01",
+    "kind": "normal",
+    "about": "Маршрутизація звернення",
+    "input": {
+      "text": "Ноутбук не підключається до Wi-Fi, інші мережі бачить."
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "wifi"
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "kind": "normal",
+    "about": "Маршрутизація звернення",
+    "input": {
+      "text": "Не можу увійти в обліковий запис коледжу."
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "account"
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "kind": "normal",
+    "about": "Маршрутизація звернення",
+    "input": {
+      "text": "На принтері застряг папір під час друку."
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "printer"
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "kind": "normal",
+    "about": "Маршрутизація звернення",
+    "input": {
+      "text": "Проєктор в аудиторії не бачить HDMI."
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "classroom"
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "kind": "edge",
+    "about": "Маршрутизація звернення",
+    "input": {
+      "text": "носій бачить мережу WiFi, після з’єднання інтернет пропадає"
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "wifi"
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "kind": "negative",
+    "about": "Маршрутизація звернення",
+    "input": {
+      "text": "Підкажіть, будь ласка, потрібна допомога."
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "unknown"
+      }
+    ]
+  }
+]

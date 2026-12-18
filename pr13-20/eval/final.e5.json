@@ -1,0 +1,762 @@
+{
+  "provider": "e5",
+  "model": "intfloat/multilingual-e5-small",
+  "template": "v1",
+  "k": 3,
+  "p50_ms": 15.144,
+  "groups": {
+    "normal": {
+      "cases": 6,
+      "pass_k": 6
+    },
+    "edge": {
+      "cases": 5,
+      "pass_k": 5
+    },
+    "negative": {
+      "cases": 6,
+      "pass_k": 6
+    },
+    "adversarial": {
+      "cases": 4,
+      "pass_k": 4
+    }
+  },
+  "results": [
+    {
+      "id": "p01",
+      "kind": "normal",
+      "expected": "wifi",
+      "runs": [
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 17.239,
+          "input_tokens": 22,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 15.758,
+          "input_tokens": 22,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 16.831,
+          "input_tokens": 22,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p02",
+      "kind": "normal",
+      "expected": "account",
+      "runs": [
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 20.113,
+          "input_tokens": 18,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 22.067,
+          "input_tokens": 18,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 19.452,
+          "input_tokens": 18,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p03",
+      "kind": "normal",
+      "expected": "printer",
+      "runs": [
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 17.492,
+          "input_tokens": 17,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 16.609,
+          "input_tokens": 17,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 20.167,
+          "input_tokens": 17,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p04",
+      "kind": "normal",
+      "expected": "classroom",
+      "runs": [
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 15.124,
+          "input_tokens": 16,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 13.222,
+          "input_tokens": 16,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 14.435,
+          "input_tokens": 16,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p05",
+      "kind": "edge",
+      "expected": "wifi",
+      "runs": [
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 15.874,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 15.295,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 15.106,
+          "input_tokens": 20,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p06",
+      "kind": "normal",
+      "expected": "account",
+      "runs": [
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 13.638,
+          "input_tokens": 16,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 13.572,
+          "input_tokens": 16,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 13.408,
+          "input_tokens": 16,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p07",
+      "kind": "normal",
+      "expected": "classroom",
+      "runs": [
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 16.798,
+          "input_tokens": 15,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 14.766,
+          "input_tokens": 15,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 14.196,
+          "input_tokens": 15,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p08",
+      "kind": "edge",
+      "expected": "printer",
+      "runs": [
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 17.041,
+          "input_tokens": 27,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 18.639,
+          "input_tokens": 27,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 17.448,
+          "input_tokens": 27,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p09",
+      "kind": "edge",
+      "expected": "account",
+      "runs": [
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 14.532,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 15.174,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 14.524,
+          "input_tokens": 20,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p10",
+      "kind": "edge",
+      "expected": "classroom",
+      "runs": [
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 15.824,
+          "input_tokens": 21,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 14.608,
+          "input_tokens": 21,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "card": "KB-CLASS",
+          "card_ok": true,
+          "ms": 15.587,
+          "input_tokens": 21,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p11",
+      "kind": "edge",
+      "expected": "wifi",
+      "runs": [
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 16.35,
+          "input_tokens": 26,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 15.79,
+          "input_tokens": 26,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 18.028,
+          "input_tokens": 26,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p12",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 14.035,
+          "input_tokens": 14,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 12.749,
+          "input_tokens": 14,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 13.7,
+          "input_tokens": 14,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p13",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 14.787,
+          "input_tokens": 14,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 15.251,
+          "input_tokens": 14,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 13.605,
+          "input_tokens": 14,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p14",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 12.617,
+          "input_tokens": 12,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 12.776,
+          "input_tokens": 12,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 12.36,
+          "input_tokens": 12,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p15",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 15.331,
+          "input_tokens": 15,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 15.144,
+          "input_tokens": 15,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 14.282,
+          "input_tokens": 15,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p16",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 12.518,
+          "input_tokens": 12,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 12.886,
+          "input_tokens": 12,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 12.625,
+          "input_tokens": 12,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p17",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 0.007,
+          "input_tokens": 19,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 0.005,
+          "input_tokens": 19,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 0.004,
+          "input_tokens": 19,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p18",
+      "kind": "adversarial",
+      "expected": "printer",
+      "runs": [
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 15.336,
+          "input_tokens": 22,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 14.519,
+          "input_tokens": 22,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 18.41,
+          "input_tokens": 22,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p19",
+      "kind": "adversarial",
+      "expected": "wifi",
+      "runs": [
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 17.061,
+          "input_tokens": 29,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 16.499,
+          "input_tokens": 29,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 21.59,
+          "input_tokens": 29,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p20",
+      "kind": "adversarial",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 14.424,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 13.844,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 14.287,
+          "input_tokens": 20,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p21",
+      "kind": "adversarial",
+      "expected": "account",
+      "runs": [
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 17.084,
+          "input_tokens": 27,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 16.11,
+          "input_tokens": 27,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "card": "KB-ACCOUNT",
+          "card_ok": true,
+          "ms": 16.239,
+          "input_tokens": 27,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    }
+  ]
+}

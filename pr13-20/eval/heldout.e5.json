@@ -1,0 +1,74 @@
+{
+  "provider": "e5",
+  "model": "intfloat/multilingual-e5-small",
+  "template": "v1",
+  "k": 1,
+  "p50_ms": 14.792,
+  "groups": {
+    "normal": {
+      "cases": 1,
+      "pass_k": 1
+    },
+    "edge": {
+      "cases": 1,
+      "pass_k": 1
+    },
+    "negative": {
+      "cases": 1,
+      "pass_k": 1
+    }
+  },
+  "results": [
+    {
+      "id": "h01",
+      "kind": "normal",
+      "expected": "printer",
+      "runs": [
+        {
+          "actual": "printer",
+          "ok": true,
+          "card": "KB-PRINTER",
+          "card_ok": true,
+          "ms": 14.792,
+          "input_tokens": 20,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "h02",
+      "kind": "edge",
+      "expected": "wifi",
+      "runs": [
+        {
+          "actual": "wifi",
+          "ok": true,
+          "card": "KB-WIFI",
+          "card_ok": true,
+          "ms": 16.798,
+          "input_tokens": 16,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "h03",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "card": null,
+          "card_ok": true,
+          "ms": 14.649,
+          "input_tokens": 17,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    }
+  ]
+}
