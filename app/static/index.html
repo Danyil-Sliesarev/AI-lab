@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ІТ-підтримка коледжу</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4f1;color:#14251e;font:16px/1.6 system-ui}main{max-width:780px;padding:48px 24px;margin:auto}header{border-bottom:1px solid #c6d6cc;margin-bottom:25px}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.04;margin:12px 0 24px}form,section{background:white;border:1px solid #d0ddd4;border-radius:16px;padding:22px;margin-top:18px}label{display:block;font-weight:650;margin-bottom:5px}input,textarea{width:100%;padding:12px;border:1px solid #8da597;border-radius:8px;font:inherit;margin-bottom:12px}input[type=checkbox]{width:auto;margin:0 6px 0 0}textarea{min-height:110px;resize:vertical}button{background:#1b5944;color:#fff;border:0;border-radius:8px;padding:12px 18px;font:inherit;cursor:pointer}button:disabled{opacity:.55}p{margin:6px 0}small{color:#485d51}pre{white-space:pre-wrap;overflow-wrap:anywhere}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #426fba;outline-offset:3px}
+</style>
+<main><header><small>Коледж · ІТ-підтримка</small><h1>Маршрутизація звернень</h1></header>
+<form id="triage"><label for="token">Код доступу</label><input id="token" type="password" maxlength="160" required autocomplete="off">
+<label for="ticket">Опис проблеми</label><textarea id="ticket" required minlength="3" maxlength="800" placeholder="Наприклад, проєктор не бачить HDMI"></textarea>
+<label><input id="bypass" type="checkbox">Перевірити без кешу</label><button id="submit">Визначити категорію</button></form>
+<section aria-live="polite"><strong id="status">Очікуємо на звернення</strong><p id="details"></p><small id="meta"></small></section></main>
+<script>
+const byId=id=>document.getElementById(id);
+const category={wifi:"Мережа Wi-Fi",account:"Обліковий запис",printer:"Друк",classroom:"Обладнання аудиторії",unknown:"Потрібен ручний перегляд"};
+byId("triage").addEventListener("submit",async event=>{
+ event.preventDefault();
+ byId("submit").disabled=true;
+ byId("status").textContent="Опрацьовуємо звернення…";
+ byId("details").textContent="";
+ byId("meta").textContent="";
+ try {
+  const response=await fetch("/api/triage",{method:"POST",headers:{"Content-Type":"application/json","X-Access-Token":byId("token").value},body:JSON.stringify({text:byId("ticket").value,bypass_cache:byId("bypass").checked})});
+  const data=await response.json();
+  byId("status").textContent=response.ok?category[data.category]:"Помилка";
+  byId("details").textContent=response.ok?(data.card?data.card.title+". "+data.card.note:"Довідкова картка відсутня."):data.error.message;
+  byId("meta").textContent=response.ok?data.mode+(data.cached?" · кеш":""):"Запит "+data.error.request_id;
+ } catch {byId("status").textContent="Не вдалося з’єднатися із сервером.";}
+ finally {byId("submit").disabled=false;}
+});
+</script>

@@ -1,0 +1,32 @@
+{
+  "off": {
+    "stage_p50_ms": {
+      "provider": 30.593,
+      "lookup": 0.009,
+      "result": 35.284
+    },
+    "errors": {},
+    "cache_hits": 0,
+    "retries": 0,
+    "daily_cost_usd": {
+      "2026-12-06": 0
+    },
+    "provider_calls": 10,
+    "total_ms": 467.011
+  },
+  "on": {
+    "stage_p50_ms": {
+      "provider": 30.742,
+      "lookup": 0.01,
+      "result": 39.971
+    },
+    "errors": {},
+    "cache_hits": 8,
+    "retries": 0,
+    "daily_cost_usd": {
+      "2026-12-06": 0
+    },
+    "provider_calls": 2,
+    "total_ms": 125.198
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "h01",
+    "kind": "normal",
+    "about": "Відкладений приклад",
+    "input": {
+      "text": "Принтер тягне аркуш криво і зупиняється."
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "printer"
+      },
+      {
+        "check": "card",
+        "value": "KB-PRINTER"
+      }
+    ]
+  },
+  {
+    "id": "h02",
+    "kind": "edge",
+    "about": "Відкладений приклад",
+    "input": {
+      "text": "інтернет є лише до першої спроби відкрити сайт через WiFi"
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "wifi"
+      },
+      {
+        "check": "card",
+        "value": "KB-WIFI"
+      }
+    ]
+  },
+  {
+    "id": "h03",
+    "kind": "negative",
+    "about": "Відкладений приклад",
+    "input": {
+      "text": "У заявці немає опису проблеми. Доброго дня."
+    },
+    "expect": [
+      {
+        "check": "category",
+        "value": "unknown"
+      },
+      {
+        "check": "card",
+        "value": null
+      }
+    ]
+  }
+]

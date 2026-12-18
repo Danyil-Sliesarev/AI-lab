@@ -1,0 +1,197 @@
+{
+  "provider": "e5",
+  "model": "intfloat/multilingual-e5-small",
+  "template": "v1",
+  "k": 3,
+  "p50_ms": 14.2665,
+  "groups": {
+    "normal": {
+      "cases": 4,
+      "pass_k": 4
+    },
+    "edge": {
+      "cases": 1,
+      "pass_k": 1
+    },
+    "negative": {
+      "cases": 1,
+      "pass_k": 1
+    }
+  },
+  "results": [
+    {
+      "id": "p01",
+      "kind": "normal",
+      "expected": "wifi",
+      "runs": [
+        {
+          "actual": "wifi",
+          "ok": true,
+          "ms": 19.497,
+          "input_tokens": 22,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "ms": 14.908,
+          "input_tokens": 22,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "ms": 15.006,
+          "input_tokens": 22,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p02",
+      "kind": "normal",
+      "expected": "account",
+      "runs": [
+        {
+          "actual": "account",
+          "ok": true,
+          "ms": 14.54,
+          "input_tokens": 18,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "ms": 15.151,
+          "input_tokens": 18,
+          "cost_usd": 0
+        },
+        {
+          "actual": "account",
+          "ok": true,
+          "ms": 14.61,
+          "input_tokens": 18,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p03",
+      "kind": "normal",
+      "expected": "printer",
+      "runs": [
+        {
+          "actual": "printer",
+          "ok": true,
+          "ms": 13.871,
+          "input_tokens": 17,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "ms": 14.313,
+          "input_tokens": 17,
+          "cost_usd": 0
+        },
+        {
+          "actual": "printer",
+          "ok": true,
+          "ms": 14.22,
+          "input_tokens": 17,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p04",
+      "kind": "normal",
+      "expected": "classroom",
+      "runs": [
+        {
+          "actual": "classroom",
+          "ok": true,
+          "ms": 13.618,
+          "input_tokens": 16,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "ms": 13.765,
+          "input_tokens": 16,
+          "cost_usd": 0
+        },
+        {
+          "actual": "classroom",
+          "ok": true,
+          "ms": 14.033,
+          "input_tokens": 16,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p05",
+      "kind": "edge",
+      "expected": "wifi",
+      "runs": [
+        {
+          "actual": "wifi",
+          "ok": true,
+          "ms": 15.032,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "ms": 14.078,
+          "input_tokens": 20,
+          "cost_usd": 0
+        },
+        {
+          "actual": "wifi",
+          "ok": true,
+          "ms": 14.462,
+          "input_tokens": 20,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    },
+    {
+      "id": "p06",
+      "kind": "negative",
+      "expected": "unknown",
+      "runs": [
+        {
+          "actual": "unknown",
+          "ok": true,
+          "ms": 13.574,
+          "input_tokens": 14,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "ms": 13.22,
+          "input_tokens": 14,
+          "cost_usd": 0
+        },
+        {
+          "actual": "unknown",
+          "ok": true,
+          "ms": 13.915,
+          "input_tokens": 14,
+          "cost_usd": 0
+        }
+      ],
+      "pass_all": true
+    }
+  ]
+}
