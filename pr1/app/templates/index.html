@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Погода за містом</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; font: 16px/1.5 system-ui, sans-serif; color: #20344c;
+      background: linear-gradient(155deg, #dceff5, #f8fafb 70%); }
+    main { width: min(100%, 520px); padding: clamp(24px, 5vw, 40px);
+      border: 1px solid #d6e1ea; border-radius: 20px; background: #fff;
+      box-shadow: 0 16px 55px #18394a16; }
+    h1 { font-size: 30px; margin: 0 0 6px; line-height: 1.15 }
+    p { margin: 0 0 20px; color: #53687a }
+    label { display: block; font-weight: 600; margin-bottom: 6px }
+    form div { display: flex; gap: 8px; flex-wrap: wrap }
+    input { flex: 1; min-width: 150px; border: 1px solid #aebfcd;
+      border-radius: 8px; padding: 12px; font: inherit; color: inherit; }
+    button { font: inherit; font-weight: 600; border: 0; border-radius: 8px;
+      padding: 12px 18px; background: #17637b; color: #fff; cursor: pointer }
+    button:disabled { opacity: .6; cursor: wait }
+    input:focus-visible, button:focus-visible { outline: 3px solid #86c3df; outline-offset: 2px }
+    #status { margin: 18px 0 0; min-height: 24px }
+    #status.error { color: #a22130 }
+    #result { margin-top: 20px; padding: 20px; background: #edf6f8; border-radius: 12px }
+    #location { font-weight: 700; font-size: 20px; margin: 0 }
+    .values { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 18px 0 }
+    .values span { display: block; color: #53687a; font-size: 14px }
+    .values strong { font-size: 27px; font-weight: 650; color: #163f55 }
+    #time, footer { font-size: 13px; color: #53687a }
+    footer { margin-top: 24px }
+    a { color: #17637b }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Погода за містом</h1>
+    <p>Поточна температура та швидкість вітру.</p>
+    <form id="search">
+      <label for="city">Назва міста</label>
+      <div>
+        <input id="city" name="city" placeholder="Наприклад, Київ" maxlength="100" autocomplete="off">
+        <button id="submit" type="submit">Показати</button>
+      </div>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="result" hidden aria-label="Поточна погода">
+      <h2 id="location"></h2>
+      <div class="values">
+        <div><span>Температура</span><strong id="temperature"></strong></div>
+        <div><span>Швидкість вітру</span><strong id="wind"></strong></div>
+      </div>
+      <div id="time"></div>
+    </section>
+    <footer>Дані з <a href="https://open-meteo.com/">Open-Meteo</a></footer>
+  </main>
+  <script>
+    const form = document.querySelector('#search');
+    const status = document.querySelector('#status');
+    const result = document.querySelector('#result');
+    const button = document.querySelector('#submit');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      result.hidden = true;
+      status.className = '';
+      status.textContent = 'Завантаження погоди…';
+      button.disabled = true;
+      try {
+        const params = new URLSearchParams({city: form.elements.city.value});
+        const response = await fetch('/api/weather?' + params);
+        const data = await response.json();
+        if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Некоректний запит.');
+        document.querySelector('#location').textContent = [data.city, data.country].filter(Boolean).join(', ');
+        document.querySelector('#temperature').textContent = data.temperature + ' ' + data.temperature_unit;
+        document.querySelector('#wind').textContent = data.wind_speed + ' ' + data.wind_speed_unit;
+        document.querySelector('#time').textContent = 'Місцевий час спостереження: ' + data.time.replace('T', ' ');
+        status.textContent = '';
+        result.hidden = false;
+      } catch (error) {
+        status.className = 'error';
+        status.textContent = error instanceof Error && error.message !== 'Failed to fetch'
+          ? error.message : 'Не вдалося отримати погоду. Перевірте з’єднання.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
