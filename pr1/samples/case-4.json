@@ -1,0 +1,15 @@
+[
+  {
+    "url": "https://geocoding-api.open-meteo.com/v1/search",
+    "params": {
+      "name": "zzzz-no-such-city-12345",
+      "count": 1,
+      "language": "uk",
+      "format": "json"
+    },
+    "status": 200,
+    "body": {
+      "generationtime_ms": 0.049294
+    }
+  }
+]

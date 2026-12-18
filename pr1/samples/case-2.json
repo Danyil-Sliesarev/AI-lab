@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://geocoding-api.open-meteo.com/v1/search",
+    "params": {
+      "name": "Košice",
+      "count": 1,
+      "language": "uk",
+      "format": "json"
+    },
+    "status": 200,
+    "body": {
+      "results": [
+        {
+          "id": 724443,
+          "name": "Кошице",
+          "latitude": 48.71441,
+          "longitude": 21.25802,
+          "elevation": 205.0,
+          "feature_code": "PPLA",
+          "country_code": "SK",
+          "admin1_id": 865084,
+          "timezone": "Europe/Bratislava",
+          "population": 225044,
+          "country_id": 3057568,
+          "country": "Словаччина",
+          "admin1": "Кошицький край"
+        }
+      ],
+      "generationtime_ms": 0.149265
+    }
+  },
+  {
+    "url": "https://api.open-meteo.com/v1/forecast",
+    "params": {
+      "latitude": 48.71441,
+      "longitude": 21.25802,
+      "current": "temperature_2m,wind_speed_10m",
+      "temperature_unit": "celsius",
+      "wind_speed_unit": "kmh",
+      "timezone": "auto"
+    },
+    "status": 200,
+    "body": {
+      "latitude": 48.708065,
+      "longitude": 21.263504,
+      "generationtime_ms": 0.03147125244140625,
+      "utc_offset_seconds": 3600,
+      "timezone": "Europe/Bratislava",
+      "timezone_abbreviation": "GMT+1",
+      "elevation": 208.0,
+      "current_units": {
+        "time": "iso8601",
+        "interval": "seconds",
+        "temperature_2m": "°C",
+        "wind_speed_10m": "km/h"
+      },
+      "current": {
+        "time": "2026-12-18T18:15",
+        "interval": 900,
+        "temperature_2m": 2.5,
+        "wind_speed_10m": 5.4
+      }
+    }
+  }
+]

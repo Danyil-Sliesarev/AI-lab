@@ -1,0 +1,65 @@
+[
+  {
+    "url": "https://geocoding-api.open-meteo.com/v1/search",
+    "params": {
+      "name": "Kyiv",
+      "count": 1,
+      "language": "uk",
+      "format": "json"
+    },
+    "status": 200,
+    "body": {
+      "results": [
+        {
+          "id": 703448,
+          "name": "Київ",
+          "latitude": 50.45466,
+          "longitude": 30.5238,
+          "elevation": 187.0,
+          "feature_code": "PPLC",
+          "country_code": "UA",
+          "admin1_id": 703447,
+          "timezone": "Europe/Kyiv",
+          "population": 2952301,
+          "country_id": 690791,
+          "country": "Україна",
+          "admin1": "Місто Київ"
+        }
+      ],
+      "generationtime_ms": 0.395565
+    }
+  },
+  {
+    "url": "https://api.open-meteo.com/v1/forecast",
+    "params": {
+      "latitude": 50.45466,
+      "longitude": 30.5238,
+      "current": "temperature_2m,wind_speed_10m",
+      "temperature_unit": "celsius",
+      "wind_speed_unit": "kmh",
+      "timezone": "auto"
+    },
+    "status": 200,
+    "body": {
+      "latitude": 50.423317,
+      "longitude": 30.491209,
+      "generationtime_ms": 0.04208087921142578,
+      "utc_offset_seconds": 7200,
+      "timezone": "Europe/Kyiv",
+      "timezone_abbreviation": "GMT+2",
+      "elevation": 188.0,
+      "current_units": {
+        "time": "iso8601",
+        "interval": "seconds",
+        "temperature_2m": "°C",
+        "wind_speed_10m": "km/h"
+      },
+      "current": {
+        "time": "2026-12-18T19:15",
+        "interval": 900,
+        "temperature_2m": 1.4,
+        "wind_speed_10m": 7.3
+      }
+    }
+  }
+]

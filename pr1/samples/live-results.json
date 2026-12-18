@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-18T17:22:47.505734+00:00",
+  "checks": [
+    {
+      "city": "Kyiv",
+      "expected": 200,
+      "actual": 200,
+      "response": {
+        "city": "Київ",
+        "country": "Україна",
+        "temperature": 1.4,
+        "wind_speed": 7.3,
+        "temperature_unit": "°C",
+        "wind_speed_unit": "км/год",
+        "time": "2026-12-18T19:15"
+      }
+    },
+    {
+      "city": "Košice",
+      "expected": 200,
+      "actual": 200,
+      "response": {
+        "city": "Кошице",
+        "country": "Словаччина",
+        "temperature": 2.5,
+        "wind_speed": 5.4,
+        "temperature_unit": "°C",
+        "wind_speed_unit": "км/год",
+        "time": "2026-12-18T18:15"
+      }
+    },
+    {
+      "city": "Budapest",
+      "expected": 200,
+      "actual": 200,
+      "response": {
+        "city": "Будапешт",
+        "country": "Угорщина",
+        "temperature": 7.6,
+        "wind_speed": 10.1,
+        "temperature_unit": "°C",
+        "wind_speed_unit": "км/год",
+        "time": "2026-12-18T18:15"
+      }
+    },
+    {
+      "city": "zzzz-no-such-city-12345",
+      "expected": 404,
+      "actual": 404,
+      "response": {
+        "detail": "Місто не знайдено. Перевірте назву."
+      }
+    },
+    {
+      "city": "",
+      "expected": 400,
+      "actual": 400,
+      "response": {
+        "detail": "Введіть назву міста довжиною від 2 до 100 символів."
+      }
+    }
+  ]
+}
